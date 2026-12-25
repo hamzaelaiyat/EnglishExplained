@@ -1,0 +1,545 @@
+[
+    {
+        "id":  "sg-2e467f5789-damage-to-something",
+        "word":  "damage to something",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "harm done to it",
+        "keywords":  [
+
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027damage to something\u0027 means: harm done to it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027damage to something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "harm done to it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-a872f04a51-demand-for-something",
+        "word":  "demand for something",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "a request or need for it",
+        "keywords":  [
+                         "request"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027demand for something\u0027 means: a request or need for it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027demand for something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a request or need for it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-852ee2bc96-fed-up-with-something",
+        "word":  "fed up with something",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "annoyed or tired of it",
+        "keywords":  [
+                         "annoyed",
+                         "tired"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027fed up with something\u0027 means: annoyed or tired of it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027fed up with something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "annoyed or tired of it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-e594d28470-fond-of-something",
+        "word":  "fond of something",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "liking it",
+        "keywords":  [
+                         "liking"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027fond of something\u0027 means: liking it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027fond of something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "liking it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-25c4428f95-nice-to-someone",
+        "word":  "nice to someone",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "kind or pleasant toward them",
+        "keywords":  [
+                         "pleasant",
+                         "toward"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027nice to someone\u0027 means: kind or pleasant toward them",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027nice to someone\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "kind or pleasant toward them",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-ed768ac336-increase-in-something",
+        "word":  "increase in something",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "a rise in its amount or level",
+        "keywords":  [
+                         "amount",
+                         "level"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027increase in something\u0027 means: a rise in its amount or level",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027increase in something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a rise in its amount or level",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-c97170a815-pay-someone-for-something",
+        "word":  "pay someone for something",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "give money in exchange for it",
+        "keywords":  [
+                         "money",
+                         "exchange"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027pay someone for something\u0027 means: give money in exchange for it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027pay someone for something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "give money in exchange for it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-3620cca0bc-rely-on-someone-something",
+        "word":  "rely on someone/something",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "depend on it",
+        "keywords":  [
+                         "depend"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027rely on someone/something\u0027 means: depend on it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027rely on someone/something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "depend on it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-eebd7b3748-reaction-to-something",
+        "word":  "reaction to something",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "response to it",
+        "keywords":  [
+                         "response"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027reaction to something\u0027 means: response to it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027reaction to something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "response to it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-f568bad1d6-reason-for-something",
+        "word":  "reason for something",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "cause or explanation",
+        "keywords":  [
+                         "cause",
+                         "explanation"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027reason for something\u0027 means: cause or explanation",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027reason for something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "cause or explanation",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-2d3dff2f9a-scared-of-someone-something",
+        "word":  "scared of someone/something",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "afraid of it",
+        "keywords":  [
+                         "afraid"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027scared of someone/something\u0027 means: afraid of it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027scared of someone/something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "afraid of it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-471eebbd3a-rise-in-something",
+        "word":  "rise in something",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "an increase in it",
+        "keywords":  [
+                         "increase"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027rise in something\u0027 means: an increase in it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027rise in something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "an increase in it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-4594ef1ec4-set-aside",
+        "word":  "set aside",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "save or reserve for a purpose",
+        "keywords":  [
+                         "reserve",
+                         "purpose"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027set aside\u0027 means: save or reserve for a purpose",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027set aside\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "save or reserve for a purpose",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-9adb1f0ddf-set-someone-back",
+        "word":  "set someone back",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "cause a delay",
+        "keywords":  [
+                         "cause",
+                         "delay"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027set someone back\u0027 means: cause a delay",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027set someone back\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "cause a delay",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-1e321c7afa-set-off",
+        "word":  "set off",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "begin a journey; or cause something to start",
+        "keywords":  [
+                         "begin",
+                         "journey",
+                         "cause",
+                         "something"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027set off\u0027 means: begin a journey; or cause something to start",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027set off\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "begin a journey; or cause something to start",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-5291ff9d51-set-out",
+        "word":  "set out",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "begin a journey; or start trying to do something",
+        "keywords":  [
+                         "begin",
+                         "journey",
+                         "start",
+                         "trying"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027set out\u0027 means: begin a journey; or start trying to do something",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027set out\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "begin a journey; or start trying to do something",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-990cf6bd78-set-up",
+        "word":  "set up",
+        "pos":  "phrase",
+        "unit":  "Unit 12",
+        "source":  "Study guide: 7. Unit 12 language banks visible in the source (printed p.146)",
+        "meaning":  "start a business; or put a temporary structure together",
+        "keywords":  [
+                         "start",
+                         "business",
+                         "temporary",
+                         "structure"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027set up\u0027 means: start a business; or put a temporary structure together",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 12.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027set up\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "start a business; or put a temporary structure together",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    }
+]

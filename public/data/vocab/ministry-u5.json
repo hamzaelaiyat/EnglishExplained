@@ -1,0 +1,167 @@
+[
+  {
+    "id": "min-u5-1",
+    "word": "fluency",
+    "pos": "n",
+    "unit": "Unit 5",
+    "source": "Ministry G10 U5",
+    "meaning": "Ability to speak or write a language smoothly and easily.",
+    "keywords": [
+      "smoothness",
+      "skill",
+      "language"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Regular speaking practice builds fluency faster than cramming."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Listening to native speakers helps too."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "I want to improve my fluency."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Practise every day."
+      }
+    ]
+  },
+  {
+    "id": "min-u5-2",
+    "word": "multilingual",
+    "pos": "adj",
+    "unit": "Unit 5",
+    "source": "Ministry G10 U5",
+    "meaning": "Able to use several languages.",
+    "keywords": [
+      "languages",
+      "polyglot",
+      "global"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "A multilingual website helps students from different countries."
+      },
+      {
+        "speaker": "Omar",
+        "text": "It promotes cultural exchange."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "She is multilingual."
+      },
+      {
+        "speaker": "Omar",
+        "text": "She speaks three languages."
+      }
+    ]
+  },
+  {
+    "id": "min-u5-3",
+    "word": "worldview",
+    "pos": "n",
+    "unit": "Unit 5",
+    "source": "Ministry G10 U5",
+    "meaning": "A person's way of understanding the world.",
+    "keywords": [
+      "perspective",
+      "outlook",
+      "mindset"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "Learning a foreign language can broaden your worldview."
+      },
+      {
+        "speaker": "Hana",
+        "text": "You see things from another perspective."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "Travel changes your worldview."
+      },
+      {
+        "speaker": "Hana",
+        "text": "You learn so much."
+      }
+    ]
+  },
+  {
+    "id": "min-u5-4",
+    "word": "collaborate",
+    "pos": "v",
+    "unit": "Unit 5",
+    "source": "Ministry G10 U5",
+    "meaning": "Work jointly with others.",
+    "keywords": [
+      "cooperate",
+      "partner",
+      "team up"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "Students collaborated on a podcast using an audio platform."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Each person recorded a section."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "Let's collaborate on this project."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Sure, let's share tasks."
+      }
+    ]
+  },
+  {
+    "id": "min-u5-5",
+    "word": "enriching",
+    "pos": "adj",
+    "unit": "Unit 5",
+    "source": "Ministry G10 U5",
+    "meaning": "Improving life by adding knowledge, experience, or value.",
+    "keywords": [
+      "rewarding",
+      "valuable",
+      "meaningful"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "The exchange programme was an enriching experience."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "She made international friends."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "Reading is an enriching hobby."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "It teaches you a lot."
+      }
+    ]
+  }
+]

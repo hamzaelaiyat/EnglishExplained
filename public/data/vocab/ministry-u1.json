@@ -1,0 +1,398 @@
+[
+  {
+    "id": "min-u1-1",
+    "word": "heritage",
+    "pos": "n",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "History, traditions, and values passed down from earlier generations.",
+    "keywords": [
+      "tradition",
+      "culture",
+      "history"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Lina",
+        "text": "Protecting our cultural heritage connects the past with the future."
+      },
+      {
+        "speaker": "Tarek",
+        "text": "Museums and schools both play a role."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Lina",
+        "text": "Egypt has a rich heritage."
+      },
+      {
+        "speaker": "Tarek",
+        "text": "We are proud of it."
+      }
+    ]
+  },
+  {
+    "id": "min-u1-2",
+    "word": "in harmony",
+    "pos": "phrase",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "In agreement or a balanced relationship.",
+    "keywords": [
+      "balance",
+      "peace",
+      "agreement"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Sara",
+        "text": "The past and present meet in harmony in this neighbourhood."
+      },
+      {
+        "speaker": "Adel",
+        "text": "Modern buildings respect the old architecture."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Sara",
+        "text": "People live in harmony here."
+      },
+      {
+        "speaker": "Adel",
+        "text": "Everyone is friendly."
+      }
+    ]
+  },
+  {
+    "id": "min-u1-3",
+    "word": "significant",
+    "pos": "adj",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "Important or large enough to matter.",
+    "keywords": [
+      "important",
+      "major",
+      "notable"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Maya",
+        "text": "The discovery had a significant impact on historians."
+      },
+      {
+        "speaker": "Omar",
+        "text": "It changed how we understand trade routes."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Maya",
+        "text": "This is a significant event."
+      },
+      {
+        "speaker": "Omar",
+        "text": "Yes, it matters a lot."
+      }
+    ]
+  },
+  {
+    "id": "min-u1-4",
+    "word": "civilization",
+    "pos": "n",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "Developed society with institutions, knowledge, and culture.",
+    "keywords": [
+      "society",
+      "culture",
+      "empire"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Ancient Egyptian civilization thrived along the Nile."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Its achievements in medicine and writing still amaze us."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "We study ancient civilization."
+      },
+      {
+        "speaker": "Karim",
+        "text": "It is fascinating."
+      }
+    ]
+  },
+  {
+    "id": "min-u1-5",
+    "word": "inherit",
+    "pos": "v",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "Receive traditions, property, or qualities from predecessors.",
+    "keywords": [
+      "receive",
+      "pass down",
+      "legacy"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "We inherit valuable traditions from our ancestors."
+      },
+      {
+        "speaker": "Hana",
+        "text": "It is our duty to pass them on."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "Children inherit traits from parents."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Yes, like eye colour."
+      }
+    ]
+  },
+  {
+    "id": "min-u1-6",
+    "word": "crossroads",
+    "pos": "n",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "Place where roads meet; meeting point of routes or ideas.",
+    "keywords": [
+      "junction",
+      "hub",
+      "meeting point"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "Egypt was a crossroads for ancient trade and ideas."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Merchants travelled from many regions."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "The town is a crossroads."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Many roads meet here."
+      }
+    ]
+  },
+  {
+    "id": "min-u1-7",
+    "word": "hieroglyphs",
+    "pos": "plural n",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "Egyptian picture-based writing symbols.",
+    "keywords": [
+      "symbols",
+      "writing",
+      "ancient"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "Hieroglyphs record the stories of ancient temples."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "Scholars decoded them using the Rosetta Stone."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "Look at the hieroglyphs on the wall."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "They are picture words."
+      }
+    ]
+  },
+  {
+    "id": "min-u1-8",
+    "word": "national identity",
+    "pos": "n phrase",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "Shared sense of belonging to a nation.",
+    "keywords": [
+      "belonging",
+      "culture",
+      "pride"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "Preserving historic sites strengthens national identity."
+      },
+      {
+        "speaker": "Rami",
+        "text": "Young people feel connected to their roots."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "Language is part of national identity."
+      },
+      {
+        "speaker": "Rami",
+        "text": "It unites people."
+      }
+    ]
+  },
+  {
+    "id": "min-u1-9",
+    "word": "preservation",
+    "pos": "n",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "Keeping safe from damage or loss; maintaining.",
+    "keywords": [
+      "protection",
+      "care",
+      "conservation"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "Heritage preservation requires both funding and public awareness."
+      },
+      {
+        "speaker": "Ali",
+        "text": "Volunteers can help too."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "Preservation of old books is important."
+      },
+      {
+        "speaker": "Ali",
+        "text": "We must keep them safe."
+      }
+    ]
+  },
+  {
+    "id": "min-u1-10",
+    "word": "restore",
+    "pos": "v",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "Return something damaged to a good condition.",
+    "keywords": [
+      "repair",
+      "rebuild",
+      "renew"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "Experts are working to restore the old temple."
+      },
+      {
+        "speaker": "Fady",
+        "text": "They use traditional stone techniques."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "They will restore the old house."
+      },
+      {
+        "speaker": "Fady",
+        "text": "It will look new again."
+      }
+    ]
+  },
+  {
+    "id": "min-u1-11",
+    "word": "determination",
+    "pos": "n",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "Strong will to achieve a goal.",
+    "keywords": [
+      "willpower",
+      "resolve",
+      "persistence"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Heba",
+        "text": "The team showed great determination after the first plan failed."
+      },
+      {
+        "speaker": "Sami",
+        "text": "They kept trying until they succeeded."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Heba",
+        "text": "You need determination to succeed."
+      },
+      {
+        "speaker": "Sami",
+        "text": "Never give up."
+      }
+    ]
+  },
+  {
+    "id": "min-u1-12",
+    "word": "legacy",
+    "pos": "n",
+    "unit": "Unit 1",
+    "source": "Ministry G10 U1 / Al-Noby 2026",
+    "meaning": "Lasting effect or gift passed from the past.",
+    "keywords": [
+      "inheritance",
+      "gift",
+      "impact"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Lina",
+        "text": "Ancient scholars left a lasting legacy of scientific knowledge."
+      },
+      {
+        "speaker": "Tarek",
+        "text": "Modern science still builds on it."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Lina",
+        "text": "She left a wonderful legacy."
+      },
+      {
+        "speaker": "Tarek",
+        "text": "People will remember her."
+      }
+    ]
+  }
+]

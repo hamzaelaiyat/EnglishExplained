@@ -1,0 +1,200 @@
+[
+  {
+    "id": "min-u4-1",
+    "word": "sustainable",
+    "pos": "adj",
+    "unit": "Unit 4",
+    "source": "Ministry G10 U4",
+    "meaning": "Able to continue without exhausting resources or causing serious harm.",
+    "keywords": [
+      "eco-friendly",
+      "lasting",
+      "green"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Sustainable production protects natural resources for future generations."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Factories are adopting cleaner methods."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "We need sustainable energy."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Solar power is great."
+      }
+    ]
+  },
+  {
+    "id": "min-u4-2",
+    "word": "green manufacturing",
+    "pos": "n phrase",
+    "unit": "Unit 4",
+    "source": "Ministry G10 U4",
+    "meaning": "Producing goods and operating factories while reducing environmental harm.",
+    "keywords": [
+      "clean",
+      "industry",
+      "eco"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "Green manufacturing can cut waste and save water."
+      },
+      {
+        "speaker": "Omar",
+        "text": "It also lowers long-term costs."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "What is green manufacturing?"
+      },
+      {
+        "speaker": "Omar",
+        "text": "Making things without polluting."
+      }
+    ]
+  },
+  {
+    "id": "min-u4-3",
+    "word": "cut down on",
+    "pos": "phrasal verb",
+    "unit": "Unit 4",
+    "source": "Ministry G10 U4",
+    "meaning": "Use or do less of something.",
+    "keywords": [
+      "reduce",
+      "decrease",
+      "lessen"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "Our school is trying to cut down on single-use plastic."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Everyone brings a reusable bottle now."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "Cut down on sugar."
+      },
+      {
+        "speaker": "Hana",
+        "text": "I will drink water."
+      }
+    ]
+  },
+  {
+    "id": "min-u4-4",
+    "word": "depletion",
+    "pos": "n",
+    "unit": "Unit 4",
+    "source": "Ministry G10 U4",
+    "meaning": "Reduction in the amount or supply of something.",
+    "keywords": [
+      "loss",
+      "exhaustion",
+      "shortage"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "Water depletion threatens dry regions."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Fixing leaks is a simple first step."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "Resource depletion is a big problem."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "We must conserve."
+      }
+    ]
+  },
+  {
+    "id": "min-u4-5",
+    "word": "initiative",
+    "pos": "n",
+    "unit": "Unit 4",
+    "source": "Ministry G10 U4",
+    "meaning": "New plan or action intended to solve a problem.",
+    "keywords": [
+      "plan",
+      "campaign",
+      "action"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "Students began an initiative to survey school taps for leaks."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "They saved thousands of litres."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "Join our recycling initiative."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "Count me in!"
+      }
+    ]
+  },
+  {
+    "id": "min-u4-6",
+    "word": "conserve",
+    "pos": "v",
+    "unit": "Unit 4",
+    "source": "Ministry G10 U4",
+    "meaning": "Protect or use carefully to prevent loss.",
+    "keywords": [
+      "save",
+      "protect",
+      "preserve"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "Turning off lights when leaving a room helps conserve energy."
+      },
+      {
+        "speaker": "Rami",
+        "text": "Small habits add up."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "Conserve water every day."
+      },
+      {
+        "speaker": "Rami",
+        "text": "Turn off the tap."
+      }
+    ]
+  }
+]

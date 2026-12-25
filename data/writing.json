@@ -1,0 +1,52 @@
+[
+  {
+    "id": "w-narrative",
+    "title": "Narrative Paragraph (120–150 words)",
+    "unit": "Ministry Unit 1",
+    "summary": "Tell a focused story such as 'A Strange Day in My Life' or 'The Day the Lights Went Out at the Museum'.",
+    "structure": [
+      "Establish time and place in sentence 1.",
+      "Set the longer background action using Past Continuous.",
+      "Introduce the interrupting event using Past Simple.",
+      "Link steps with while, when, suddenly, during, later, finally.",
+      "Close with one clear reflection or outcome."
+    ]
+  },
+  {
+    "id": "w-essay-18",
+    "title": "18-Sentence Essay Frame",
+    "unit": "Model Exam Booklet",
+    "summary": "A practical outline for 'not less than 18 sentences' exam prompts on pollution, technology, or self-confidence.",
+    "structure": [
+      "Sentences 1–3: Hook, brief background, and focused thesis.",
+      "Sentences 4–8: First reason with explanation and concrete example.",
+      "Sentences 9–13: Second reason plus consequence or counterpoint.",
+      "Sentences 14–16: Third point, practical action, or solution.",
+      "Sentences 17–18: Restate thesis in fresh words and close cleanly."
+    ]
+  },
+  {
+    "id": "w-star",
+    "title": "CV Bullets & STAR Interview Method",
+    "unit": "Ministry Unit 6",
+    "summary": "Answer 'Tell me about a time...' clearly and write measurable resume bullets without exaggerating.",
+    "structure": [
+      "Situation: Brief context of the project or event.",
+      "Task: Your specific responsibility or challenge.",
+      "Action: Start with strong verbs (organised, analysed, developed).",
+      "Result: Share a concrete, measurable outcome."
+    ]
+  },
+  {
+    "id": "w-blog",
+    "title": "Advice Blog Post: Avoiding Fake News",
+    "unit": "Ministry Unit 3",
+    "summary": "Combine practical verification steps with zero, first, and second conditionals.",
+    "structure": [
+      "Introduce why misinformation spreads rapidly online.",
+      "Share a simple check routine (pause, verify source, ask who benefits).",
+      "Include at least two conditional examples accurately.",
+      "Close with one clear call to responsible sharing."
+    ]
+  }
+]

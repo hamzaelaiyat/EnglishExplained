@@ -1,0 +1,2191 @@
+[
+    {
+        "id":  "sg-ac1566ab42-employment-job-seeker-job-ma",
+        "word":  "employment / job seeker / job market",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Paid work / person seeking work / conditions and opportunities for work. The job market has changed for job seekers.",
+        "keywords":  [
+                         "person",
+                         "seeking",
+                         "conditions",
+                         "opportunities"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027employment / job seeker / job market\u0027 means: Paid work / person seeking work / conditions and opportunities for work. The job market has changed for job seekers.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027employment / job seeker / job market\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Paid work / person seeking work / conditions and opportunities for work. The job market has changed for job seekers.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-16e1677338-traditional-method",
+        "word":  "traditional method",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Established/older way of doing something. Newspaper adverts were a traditional method.",
+        "keywords":  [
+                         "Established",
+                         "older",
+                         "doing",
+                         "something"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027traditional method\u0027 means: Established/older way of doing something. Newspaper adverts were a traditional method.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027traditional method\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Established/older way of doing something. Newspaper adverts were a traditional method.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-c625bc3f42-digital-platform",
+        "word":  "digital platform",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Online service used to connect people or provide services. The company posts vacancies on a digital platform.",
+        "keywords":  [
+                         "Online",
+                         "service",
+                         "connect",
+                         "people"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027digital platform\u0027 means: Online service used to connect people or provide services. The company posts vacancies on a digital platform.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027digital platform\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Online service used to connect people or provide services. The company posts vacancies on a digital platform.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b992bf3428-networking",
+        "word":  "networking",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Building and maintaining professional relationships. Networking can reveal opportunities.",
+        "keywords":  [
+                         "Building",
+                         "maintaining",
+                         "professional",
+                         "relationships"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027networking\u0027 means: Building and maintaining professional relationships. Networking can reveal opportunities.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027networking\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Building and maintaining professional relationships. Networking can reveal opportunities.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-33ec018952-professional-online-presence",
+        "word":  "professional online presence",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Online information that presents a person professionally. Maintain an up-to-date professional presence.",
+        "keywords":  [
+                         "Online",
+                         "information",
+                         "presents",
+                         "person"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027professional online presence\u0027 means: Online information that presents a person professionally. Maintain an up-to-date professional presence.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027professional online presence\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Online information that presents a person professionally. Maintain an up-to-date professional presence.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-befd4036c3-polished",
+        "word":  "polished",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Carefully improved to look professional and effective. Submit a polished resume.",
+        "keywords":  [
+                         "Carefully",
+                         "improved",
+                         "professional",
+                         "effective"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027polished\u0027 means: Carefully improved to look professional and effective. Submit a polished resume.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027polished\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Carefully improved to look professional and effective. Submit a polished resume.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-9327498917-resume-cv",
+        "word":  "resume / CV",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Document listing education, skills, and work experience for employment. Tailor your resume to the position.",
+        "keywords":  [
+                         "Document",
+                         "listing",
+                         "education",
+                         "skills"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027resume / CV\u0027 means: Document listing education, skills, and work experience for employment. Tailor your resume to the position.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027resume / CV\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Document listing education, skills, and work experience for employment. Tailor your resume to the position.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-4656408706-digital-footprint",
+        "word":  "digital footprint",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Data/impressions a person leaves online. Employers may check a digital footprint.",
+        "keywords":  [
+                         "impressions",
+                         "person",
+                         "leaves",
+                         "online"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027digital footprint\u0027 means: Data/impressions a person leaves online. Employers may check a digital footprint.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027digital footprint\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Data/impressions a person leaves online. Employers may check a digital footprint.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-75814223a3-make-or-break",
+        "word":  "make or break",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Determine success or failure. A first impression can make or break an interview.",
+        "keywords":  [
+                         "Determine",
+                         "success",
+                         "failure",
+                         "first"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027make or break\u0027 means: Determine success or failure. A first impression can make or break an interview.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027make or break\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Determine success or failure. A first impression can make or break an interview.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-36f2399eb1-association-former-colleague",
+        "word":  "association / former colleague",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Group with shared purpose / person you worked with earlier. A former colleague may provide a reference.",
+        "keywords":  [
+                         "Group",
+                         "shared",
+                         "purpose",
+                         "person"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027association / former colleague\u0027 means: Group with shared purpose / person you worked with earlier. A former colleague may provide a reference.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027association / former colleague\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Group with shared purpose / person you worked with earlier. A former colleague may provide a reference.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-d201b30147-generic",
+        "word":  "generic",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "General, not specific to a person or purpose. A generic resume may miss the job requirements.",
+        "keywords":  [
+                         "General",
+                         "specific",
+                         "person",
+                         "purpose"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027generic\u0027 means: General, not specific to a person or purpose. A generic resume may miss the job requirements.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027generic\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "General, not specific to a person or purpose. A generic resume may miss the job requirements.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-133f08b0bb-approach",
+        "word":  "approach",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Method or strategy. A personalised approach can help.",
+        "keywords":  [
+                         "Method",
+                         "strategy",
+                         "personalised",
+                         "approach"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027approach\u0027 means: Method or strategy. A personalised approach can help.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027approach\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Method or strategy. A personalised approach can help.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-87bb6d1b17-attitude",
+        "word":  "attitude",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Way of thinking or reacting. A positive attitude helps after rejection.",
+        "keywords":  [
+                         "thinking",
+                         "reacting",
+                         "positive",
+                         "attitude"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027attitude\u0027 means: Way of thinking or reacting. A positive attitude helps after rejection.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027attitude\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Way of thinking or reacting. A positive attitude helps after rejection.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-1e661f7867-modify-customise-specific-re",
+        "word":  "modify/customise; specific; relevant",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Change to fit needs; particular; connected to the matter. Customise each application with relevant experience.",
+        "keywords":  [
+                         "Change",
+                         "needs",
+                         "particular",
+                         "connected"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027modify/customise; specific; relevant\u0027 means: Change to fit needs; particular; connected to the matter. Customise each application with relevant experience.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027modify/customise; specific; relevant\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Change to fit needs; particular; connected to the matter. Customise each application with relevant experience.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-a5acb3de8d-keyword-job-description",
+        "word":  "keyword / job description",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Important search/requirement word / statement of duties and requirements. Use suitable keywords from the description.",
+        "keywords":  [
+                         "Important",
+                         "search",
+                         "requirement",
+                         "statement"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027keyword / job description\u0027 means: Important search/requirement word / statement of duties and requirements. Use suitable keywords from the description.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027keyword / job description\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Important search/requirement word / statement of duties and requirements. Use suitable keywords from the description.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-35187dcf68-personalised",
+        "word":  "personalised",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Adapted for a particular person or situation. Send a personalised application.",
+        "keywords":  [
+                         "Adapted",
+                         "particular",
+                         "person",
+                         "situation"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027personalised\u0027 means: Adapted for a particular person or situation. Send a personalised application.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027personalised\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Adapted for a particular person or situation. Send a personalised application.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-80d754e7a8-screening-assessment",
+        "word":  "screening / assessment",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Initial check / process for judging ability or performance. The first stage may be a phone screening.",
+        "keywords":  [
+                         "Initial",
+                         "check",
+                         "process",
+                         "judging"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027screening / assessment\u0027 means: Initial check / process for judging ability or performance. The first stage may be a phone screening.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027screening / assessment\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Initial check / process for judging ability or performance. The first stage may be a phone screening.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-6e5868504a-qualified-opportunity-long-t",
+        "word":  "qualified / opportunity / long-term",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Having required training/ability / suitable chance / over a long period. Qualified candidates need patience for long-term success.",
+        "keywords":  [
+                         "Having",
+                         "required",
+                         "training",
+                         "ability"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027qualified / opportunity / long-term\u0027 means: Having required training/ability / suitable chance / over a long period. Qualified candidates need patience for long-term success.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027qualified / opportunity / long-term\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Having required training/ability / suitable chance / over a long period. Qualified candidates need patience for long-term success.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-442b8d405b-department-ground",
+        "word":  "department / ground",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Company section / starting point or basis. Trust is common ground between departments.",
+        "keywords":  [
+                         "Company",
+                         "section",
+                         "starting",
+                         "point"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027department / ground\u0027 means: Company section / starting point or basis. Trust is common ground between departments.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027department / ground\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Company section / starting point or basis. Trust is common ground between departments.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-77525f4862-silo-cross-department",
+        "word":  "silo / cross-department",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Isolated team that does not share information / involving several departments. A cross-department project reduced silos.",
+        "keywords":  [
+                         "Isolated",
+                         "share",
+                         "information",
+                         "involving"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027silo / cross-department\u0027 means: Isolated team that does not share information / involving several departments. A cross-department project reduced silos.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027silo / cross-department\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Isolated team that does not share information / involving several departments. A cross-department project reduced silos.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-9cbe0cff22-stakeholder",
+        "word":  "stakeholder",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Person/group affected by or interested in a project. The team consulted stakeholders.",
+        "keywords":  [
+                         "Person",
+                         "group",
+                         "affected",
+                         "interested"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027stakeholder\u0027 means: Person/group affected by or interested in a project. The team consulted stakeholders.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027stakeholder\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Person/group affected by or interested in a project. The team consulted stakeholders.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-50454cfb83-check-in",
+        "word":  "check-in",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Brief meeting/update to monitor progress. The manager scheduled weekly check-ins.",
+        "keywords":  [
+                         "Brief",
+                         "meeting",
+                         "update",
+                         "monitor"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027check-in\u0027 means: Brief meeting/update to monitor progress. The manager scheduled weekly check-ins.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027check-in\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Brief meeting/update to monitor progress. The manager scheduled weekly check-ins.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-73b20ad9ab-innovative-implement-indepen",
+        "word":  "innovative / implement / independently",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "New and creative / put a plan into action / without help or control. She independently implemented an innovative idea.",
+        "keywords":  [
+                         "creative",
+                         "action",
+                         "without",
+                         "control"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027innovative / implement / independently\u0027 means: New and creative / put a plan into action / without help or control. She independently implemented an innovative idea.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027innovative / implement / independently\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "New and creative / put a plan into action / without help or control. She independently implemented an innovative idea.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-1772bd3465-impressive-common-ground",
+        "word":  "impressive / common ground",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Admiration-worthy / shared interests or ideas. They found common ground in design.",
+        "keywords":  [
+                         "Admiration",
+                         "worthy",
+                         "shared",
+                         "interests"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027impressive / common ground\u0027 means: Admiration-worthy / shared interests or ideas. They found common ground in design.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027impressive / common ground\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Admiration-worthy / shared interests or ideas. They found common ground in design.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-a035b0e564-clear-headed-mentor-trend",
+        "word":  "clear-headed / mentor / trend",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Calm and thinking clearly / experienced guide / general direction of change. A mentor helped him understand industry trends.",
+        "keywords":  [
+                         "thinking",
+                         "clearly",
+                         "experienced",
+                         "guide"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027clear-headed / mentor / trend\u0027 means: Calm and thinking clearly / experienced guide / general direction of change. A mentor helped him understand industry trends.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027clear-headed / mentor / trend\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Calm and thinking clearly / experienced guide / general direction of change. A mentor helped him understand industry trends.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b792b1dbf4-career-coach-internship-volu",
+        "word":  "career coach / internship / volunteer work",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Job adviser / supervised work placement / unpaid work to help. An internship can build practical skills.",
+        "keywords":  [
+                         "adviser",
+                         "supervised",
+                         "placement",
+                         "unpaid"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027career coach / internship / volunteer work\u0027 means: Job adviser / supervised work placement / unpaid work to help. An internship can build practical skills.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027career coach / internship / volunteer work\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Job adviser / supervised work placement / unpaid work to help. An internship can build practical skills.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-730f10e058-self-reflection",
+        "word":  "self-reflection",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Careful thought about one’s strengths, interests, experience. Self-reflection clarifies career goals.",
+        "keywords":  [
+                         "Careful",
+                         "thought",
+                         "about",
+                         "strengths"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027self-reflection\u0027 means: Careful thought about one’s strengths, interests, experience. Self-reflection clarifies career goals.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027self-reflection\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Careful thought about one’s strengths, interests, experience. Self-reflection clarifies career goals.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-f843192f73-reverse-chronological-order",
+        "word":  "reverse chronological order",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Most recent item listed first. Put recent experience first.",
+        "keywords":  [
+                         "recent",
+                         "listed",
+                         "first"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027reverse chronological order\u0027 means: Most recent item listed first. Put recent experience first.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027reverse chronological order\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Most recent item listed first. Put recent experience first.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-1c122a65b6-personal-statement-objective",
+        "word":  "personal statement/objective",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Short account of who you are and what you aim to achieve. Keep the statement relevant to the role.",
+        "keywords":  [
+                         "Short",
+                         "account",
+                         "achieve",
+                         "statement"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027personal statement/objective\u0027 means: Short account of who you are and what you aim to achieve. Keep the statement relevant to the role.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027personal statement/objective\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Short account of who you are and what you aim to achieve. Keep the statement relevant to the role.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-ad0927a546-achievement-reference",
+        "word":  "achievement / reference",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Successful result / person or document confirming suitability. Quantify an achievement; ask before listing a reference.",
+        "keywords":  [
+                         "Successful",
+                         "result",
+                         "person",
+                         "document"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027achievement / reference\u0027 means: Successful result / person or document confirming suitability. Quantify an achievement; ask before listing a reference.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027achievement / reference\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Successful result / person or document confirming suitability. Quantify an achievement; ask before listing a reference.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-94a13d400b-technical-skill-soft-skill",
+        "word":  "technical skill / soft skill",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Task-specific skill / transferable personal skill such as teamwork. Data analysis is technical; communication is a soft skill.",
+        "keywords":  [
+                         "specific",
+                         "skill",
+                         "transferable",
+                         "personal"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027technical skill / soft skill\u0027 means: Task-specific skill / transferable personal skill such as teamwork. Data analysis is technical; communication is a soft skill.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027technical skill / soft skill\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Task-specific skill / transferable personal skill such as teamwork. Data analysis is technical; communication is a soft skill.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-162360510c-action-verb",
+        "word":  "action verb",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Verb that clearly states what someone did. Start CV bullets with action verbs.",
+        "keywords":  [
+                         "clearly",
+                         "states",
+                         "someone",
+                         "Start"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027action verb\u0027 means: Verb that clearly states what someone did. Start CV bullets with action verbs.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027action verb\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Verb that clearly states what someone did. Start CV bullets with action verbs.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-995259756b-manage-develop-assist-organi",
+        "word":  "manage, develop, assist, organise, analyse, collaborate",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Direct action verbs for organising, creating/improving, helping, arranging, examining, and working jointly. “Analysed survey results and developed a new plan.”",
+        "keywords":  [
+                         "Direct",
+                         "action",
+                         "verbs",
+                         "organising"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027manage, develop, assist, organise, analyse, collaborate\u0027 means: Direct action verbs for organising, creating/improving, helping, arranging, examining, and working jointly. “Analysed survey results and developed a new plan.”",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027manage, develop, assist, organise, analyse, collaborate\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Direct action verbs for organising, creating/improving, helping, arranging, examining, and working jointly. “Analysed survey results and developed a new plan.”",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-1ce339f3a8-marketing-content-creation-c",
+        "word":  "marketing / content creation / copywriting",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Promoting products/services / producing audience material / persuasive promotional writing. The role requires content creation.",
+        "keywords":  [
+                         "Promoting",
+                         "products",
+                         "services",
+                         "producing"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027marketing / content creation / copywriting\u0027 means: Promoting products/services / producing audience material / persuasive promotional writing. The role requires content creation.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027marketing / content creation / copywriting\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Promoting products/services / producing audience material / persuasive promotional writing. The role requires content creation.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-05e4582921-database-conduct-results-dri",
+        "word":  "database / conduct / results-driven",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Organised information store / carry out / focused on measurable outcomes. She conducted research and updated a database.",
+        "keywords":  [
+                         "Organised",
+                         "information",
+                         "store",
+                         "carry"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027database / conduct / results-driven\u0027 means: Organised information store / carry out / focused on measurable outcomes. She conducted research and updated a database.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027database / conduct / results-driven\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Organised information store / carry out / focused on measurable outcomes. She conducted research and updated a database.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-1cdc331480-competency-credential-execut",
+        "word":  "competency / credential / execution",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Official G10 Unit 6 — “Job Hunting”: vocabulary and application skills",
+        "meaning":  "Skill-and-knowledge capability / evidence of qualification / carrying out a plan. The role needs digital competencies and reliable execution.",
+        "keywords":  [
+                         "Skill",
+                         "knowledge",
+                         "capability",
+                         "evidence"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027competency / credential / execution\u0027 means: Skill-and-knowledge capability / evidence of qualification / carrying out a plan. The role needs digital competencies and reliable execution.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027competency / credential / execution\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Skill-and-knowledge capability / evidence of qualification / carrying out a plan. The role needs digital competencies and reliable execution.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b2fbf59b6c-biography",
+        "word":  "biography",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "the story of a real person’s life, written by someone else",
+        "keywords":  [
+                         "story",
+                         "person",
+                         "written",
+                         "someone"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027biography\u0027 means: the story of a real person’s life, written by someone else",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027biography\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "the story of a real person’s life, written by someone else",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-2362788147-candlelight",
+        "word":  "candlelight",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "light made by a candle",
+        "keywords":  [
+                         "light",
+                         "candle"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027candlelight\u0027 means: light made by a candle",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027candlelight\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "light made by a candle",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-d1f2c457d2-contrast",
+        "word":  "contrast",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a clear difference; compare two things to show how they differ",
+        "keywords":  [
+                         "clear",
+                         "difference",
+                         "compare",
+                         "things"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027contrast\u0027 means: a clear difference; compare two things to show how they differ",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027contrast\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a clear difference; compare two things to show how they differ",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-3589b08f75-currant",
+        "word":  "currant",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a small dried fruit or the plant that produces it",
+        "keywords":  [
+                         "small",
+                         "dried",
+                         "fruit",
+                         "plant"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027currant\u0027 means: a small dried fruit or the plant that produces it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027currant\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a small dried fruit or the plant that produces it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-c99bc0721e-currant-row",
+        "word":  "currant row",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a row of currant bushes",
+        "keywords":  [
+                         "currant",
+                         "bushes"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027currant row\u0027 means: a row of currant bushes",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027currant row\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a row of currant bushes",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-18d93b1f35-dig-dug",
+        "word":  "dig, dug",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "break up and move earth with hands or a tool",
+        "keywords":  [
+                         "break",
+                         "earth",
+                         "hands"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027dig, dug\u0027 means: break up and move earth with hands or a tool",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027dig, dug\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "break up and move earth with hands or a tool",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-f1fa07cc8d-gardener",
+        "word":  "gardener",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a person who grows and cares for plants",
+        "keywords":  [
+                         "person",
+                         "grows",
+                         "cares",
+                         "plants"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027gardener\u0027 means: a person who grows and cares for plants",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027gardener\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a person who grows and cares for plants",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-4a35221b94-gravel",
+        "word":  "gravel",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "small stones used to cover paths or roads",
+        "keywords":  [
+                         "small",
+                         "stones",
+                         "cover",
+                         "paths"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027gravel\u0027 means: small stones used to cover paths or roads",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027gravel\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "small stones used to cover paths or roads",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-aef8dd5fd1-gravelled",
+        "word":  "gravelled",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "covered with gravel",
+        "keywords":  [
+                         "covered",
+                         "gravel"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027gravelled\u0027 means: covered with gravel",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027gravelled\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "covered with gravel",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b1b876f694-hay",
+        "word":  "hay",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "dried grass used to feed animals",
+        "keywords":  [
+                         "dried",
+                         "grass",
+                         "animals"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027hay\u0027 means: dried grass used to feed animals",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027hay\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "dried grass used to feed animals",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-bcddab86b5-hop-hopped",
+        "word":  "hop, hopped",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "move by jumping on one foot",
+        "keywords":  [
+                         "jumping"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027hop, hopped\u0027 means: move by jumping on one foot",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027hop, hopped\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "move by jumping on one foot",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-542526b59c-hopping",
+        "word":  "hopping",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "moving by repeated small jumps",
+        "keywords":  [
+                         "moving",
+                         "repeated",
+                         "small",
+                         "jumps"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027hopping\u0027 means: moving by repeated small jumps",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027hopping\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "moving by repeated small jumps",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-0e633e4d68-issue",
+        "word":  "issue",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a topic, problem, or edition of a publication",
+        "keywords":  [
+                         "topic",
+                         "problem",
+                         "edition",
+                         "publication"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027issue\u0027 means: a topic, problem, or edition of a publication",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027issue\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a topic, problem, or edition of a publication",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-5023d0af83-keep-the-gravel-walk",
+        "word":  "keep the gravel walk",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "maintain a garden path covered in gravel",
+        "keywords":  [
+                         "maintain",
+                         "garden",
+                         "covered",
+                         "gravel"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027keep the gravel walk\u0027 means: maintain a garden path covered in gravel",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027keep the gravel walk\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "maintain a garden path covered in gravel",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-8f4b20d780-line",
+        "word":  "line",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a row or a line of writing in a poem",
+        "keywords":  [
+                         "writing"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027line\u0027 means: a row or a line of writing in a poem",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027line\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a row or a line of writing in a poem",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-8c7146ebb4-literature",
+        "word":  "literature",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "written works, especially those valued for artistic quality",
+        "keywords":  [
+                         "written",
+                         "works",
+                         "especially",
+                         "those"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027literature\u0027 means: written works, especially those valued for artistic quality",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027literature\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "written works, especially those valued for artistic quality",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-225716b464-lock",
+        "word":  "lock",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "close or secure something with a key or device",
+        "keywords":  [
+                         "close",
+                         "secure",
+                         "something",
+                         "device"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027lock\u0027 means: close or secure something with a key or device",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027lock\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "close or secure something with a key or device",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-bf72018941-novel",
+        "word":  "novel",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a long written story with imaginary characters and events",
+        "keywords":  [
+                         "written",
+                         "story",
+                         "imaginary",
+                         "characters"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027novel\u0027 means: a long written story with imaginary characters and events",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027novel\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a long written story with imaginary characters and events",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-d22d1165f1-plot",
+        "word":  "plot",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "the main events of a story; also a small piece of land for growing plants",
+        "keywords":  [
+                         "events",
+                         "story",
+                         "small",
+                         "piece"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027plot\u0027 means: the main events of a story; also a small piece of land for growing plants",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027plot\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "the main events of a story; also a small piece of land for growing plants",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-324f163b40-poem",
+        "word":  "poem",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a piece of writing, often arranged in lines and using rhythm or rhyme",
+        "keywords":  [
+                         "piece",
+                         "writing",
+                         "often",
+                         "arranged"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027poem\u0027 means: a piece of writing, often arranged in lines and using rhythm or rhyme",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027poem\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a piece of writing, often arranged in lines and using rhythm or rhyme",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b1b5613259-poet",
+        "word":  "poet",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a person who writes poems",
+        "keywords":  [
+                         "person",
+                         "writes",
+                         "poems"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027poet\u0027 means: a person who writes poems",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027poet\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a person who writes poems",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-fe9bc0423d-poetry",
+        "word":  "poetry",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "poems or the art of writing poems",
+        "keywords":  [
+                         "poems",
+                         "writing"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027poetry\u0027 means: poems or the art of writing poems",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027poetry\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "poems or the art of writing poems",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-bb7d51d500-rhyme",
+        "word":  "rhyme",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "matching sounds, especially at the ends of lines",
+        "keywords":  [
+                         "matching",
+                         "sounds",
+                         "especially",
+                         "lines"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027rhyme\u0027 means: matching sounds, especially at the ends of lines",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027rhyme\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "matching sounds, especially at the ends of lines",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-8b4f0fe474-rhythm",
+        "word":  "rhythm",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a repeated pattern of sound or movement",
+        "keywords":  [
+                         "repeated",
+                         "pattern",
+                         "sound",
+                         "movement"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027rhythm\u0027 means: a repeated pattern of sound or movement",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027rhythm\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a repeated pattern of sound or movement",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-139f3bc1eb-row",
+        "word":  "row",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a line of people or things; also a verb meaning propel a boat with oars",
+        "keywords":  [
+                         "people",
+                         "things",
+                         "meaning",
+                         "propel"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027row\u0027 means: a line of people or things; also a verb meaning propel a boat with oars",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027row\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a line of people or things; also a verb meaning propel a boat with oars",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-e810354677-sentence",
+        "word":  "sentence",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a group of words expressing a complete thought",
+        "keywords":  [
+                         "group",
+                         "words",
+                         "expressing",
+                         "complete"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027sentence\u0027 means: a group of words expressing a complete thought",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027sentence\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a group of words expressing a complete thought",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-cc34574c87-stressed",
+        "word":  "stressed",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "emphasized in speech; also feeling pressure or worry",
+        "keywords":  [
+                         "emphasized",
+                         "speech",
+                         "feeling",
+                         "pressure"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027stressed\u0027 means: emphasized in speech; also feeling pressure or worry",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027stressed\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "emphasized in speech; also feeling pressure or worry",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-c2c4315fe7-variety",
+        "word":  "variety",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a range of different things",
+        "keywords":  [
+                         "range",
+                         "different",
+                         "things"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027variety\u0027 means: a range of different things",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027variety\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a range of different things",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-04d27bae3a-verse",
+        "word":  "verse",
+        "pos":  "phrase",
+        "unit":  "Unit 6",
+        "source":  "Study guide: Literature and poem vocabulary",
+        "meaning":  "a line or group of lines in a poem",
+        "keywords":  [
+                         "group",
+                         "lines"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027verse\u0027 means: a line or group of lines in a poem",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 6.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027verse\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "a line or group of lines in a poem",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    }
+]

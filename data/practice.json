@@ -1,0 +1,82 @@
+[
+  {
+    "id": "q-1",
+    "unit": "Grammarway U1",
+    "question": "The museum usually _______ (open) at 9:00.",
+    "options": ["opens", "is opening", "has opened", "opened"],
+    "answer": 0,
+    "explanation": "Present Simple expresses a regular timetable or routine."
+  },
+  {
+    "id": "q-2",
+    "unit": "Grammarway U1",
+    "question": "My cousins _______ (live) in this neighbourhood since 2021.",
+    "options": ["live", "are living", "have lived", "lived"],
+    "answer": 2,
+    "explanation": "'Since 2021' links a continuing state from the past to the present, so use Present Perfect."
+  },
+  {
+    "id": "q-3",
+    "unit": "Grammarway U2",
+    "question": "No sooner _______ the lights gone out than the audience began to shout.",
+    "options": ["did", "had", "have", "were"],
+    "answer": 1,
+    "explanation": "Inverted Past Perfect pattern: 'No sooner + had + subject + V3 + than'."
+  },
+  {
+    "id": "q-4",
+    "unit": "Grammarway U2",
+    "question": "I am used to _______ by hand, though typing still feels odd.",
+    "options": ["write", "wrote", "writing", "have written"],
+    "answer": 2,
+    "explanation": "In 'be used to', 'to' is a preposition, so follow it with a noun or -ing verb."
+  },
+  {
+    "id": "q-5",
+    "unit": "Grammarway U3",
+    "question": "By next May, they _______ English for five full years.",
+    "options": ["will study", "are studying", "will have been studying", "studied"],
+    "answer": 2,
+    "explanation": "'By next May' + 'for five years' highlights duration up to a future point."
+  },
+  {
+    "id": "q-6",
+    "unit": "Grammarway U4",
+    "question": "They stopped _______ a photo on the way up the hill.",
+    "options": ["taking", "to take", "take", "taken"],
+    "answer": 1,
+    "explanation": "'Stop + to + infinitive' means pause one action in order to do another."
+  },
+  {
+    "id": "q-7",
+    "unit": "Grammarway U5",
+    "question": "It is optional to print the worksheet; you _______ print it.",
+    "options": ["mustn't", "needn't", "can't", "couldn't"],
+    "answer": 1,
+    "explanation": "'Needn't' means not necessary (optional); 'mustn't' means forbidden."
+  },
+  {
+    "id": "q-8",
+    "unit": "Grammarway U8",
+    "question": "Had she _______ the warning, she would never have opened the attachment.",
+    "options": ["read", "reads", "reading", "to read"],
+    "answer": 0,
+    "explanation": "Type 3 conditional inversion: 'Had + subject + past participle (read)'."
+  },
+  {
+    "id": "q-9",
+    "unit": "Grammarway U15",
+    "question": "Nobody sent the updated CV, _______?",
+    "options": ["didn't they", "did they", "did he", "hasn't they"],
+    "answer": 1,
+    "explanation": "'Nobody' is negative in meaning and takes plural pronoun 'they' in the tag."
+  },
+  {
+    "id": "q-10",
+    "unit": "Ministry U3",
+    "question": "Before reposting an alarming claim, _______ it with a second reliable source.",
+    "options": ["deceive", "exploit", "verify", "ruin"],
+    "answer": 2,
+    "explanation": "'Verify' means check or confirm that information is true."
+  }
+]

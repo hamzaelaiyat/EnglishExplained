@@ -1,0 +1,49 @@
+[
+  {
+    "id": "lit-old-man",
+    "title": "The Old Man and the Sea",
+    "author": "Ernest Hemingway",
+    "source": "2026 File 2 • Final Revision Handout",
+    "quote": "A man can be destroyed but not defeated.",
+    "summary": "Santiago, an old Cuban fisherman, goes eighty-four days without a catch. Sailing far into the Gulf Stream alone, he hooks a giant marlin, battles it for days with deep respect, and loses its flesh to sharks on the way home. Though only the skeleton reaches shore, the villagers respect his effort and Manolin vows to fish with him again.",
+    "themes": [
+      { "name": "Perseverance & Determination", "note": "Success is measured by courage and refusal to quit, not material outcome." },
+      { "name": "Man vs. Nature", "note": "Santiago respects the marlin as a 'brother' and worthy opponent, not an enemy." },
+      { "name": "Pride as Strength & Risk", "note": "Pride drives him far out to sea, giving him dignity while exposing him to loss." },
+      { "name": "Symbols", "note": "Marlin = worthy challenge; Sharks = unavoidable loss; Lions = youth, strength, and hope." }
+    ],
+    "questions": [
+      {
+        "q": "What does the marlin's skeleton prove to the villagers?",
+        "a": "It proves the scale of Santiago's real struggle and skill: that his return empty-handed was due to forces beyond his control, not weakness."
+      },
+      {
+        "q": "Why is the ending considered hopeful?",
+        "a": "Manolin decides to fish with Santiago again, showing renewed loyalty, mentorship, and continuity of values into the next generation."
+      }
+    ]
+  },
+  {
+    "id": "lit-treasure-island",
+    "title": "Treasure Island (Chapters 1–6)",
+    "author": "Robert Louis Stevenson",
+    "source": "Al-Noby 2025 File 1 pp. 108–130",
+    "quote": "Not all that glitters is gold.",
+    "summary": "Jim Hawkins discovers Captain Flint's treasure map in Billy Bones' sea chest at the Admiral Benbow Inn. With Dr Livesey, Mr Trelawney, and Captain Smollett, he sails aboard the Hispaniola. Hidden inside an apple barrel, Jim overhears the cook Long John Silver plotting mutiny with his pirates. Reaching the island, Jim meets marooned Ben Gunn while Livesey's group secures the well-defended fort.",
+    "themes": [
+      { "name": "Deception vs. First Impressions", "note": "Jim initially trusts charming Silver and dislikes strict Captain Smollett, until the barrel scene reverses both judgments." },
+      { "name": "Loyalty & Courage", "note": "Tom dies refusing to join Silver's mutiny; Redruth dies protecting Trelawney's party at the fort." },
+      { "name": "Key Characters", "note": "Jim (observant narrator), Silver (patient, two-faced pirate), Ben Gunn (stranded 3 years, knows the island), Smollett (strict, capable captain)." }
+    ],
+    "questions": [
+      {
+        "q": "What saved Jim from being discovered inside the apple barrel?",
+        "a": "A sailor spotted Treasure Island ('I can see land!') right before Dick reached into the barrel for an apple."
+      },
+      {
+        "q": "Why did Captain Smollett refuse to take down the flag inside the fort?",
+        "a": "He wanted to show Silver's pirates that his group was determined and not frightened of them."
+      }
+    ]
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "min-u2-1",
+    "word": "empathy",
+    "pos": "n",
+    "unit": "Unit 2",
+    "source": "Ministry G10 U2 / Al-Noby 2026",
+    "meaning": "Ability to understand and share another person's feelings.",
+    "keywords": [
+      "compassion",
+      "understanding",
+      "care"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Showing empathy helps neighbours feel less isolated."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Small acts of kindness matter."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Empathy makes us kinder."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Yes, we understand others."
+      }
+    ]
+  },
+  {
+    "id": "min-u2-2",
+    "word": "volunteer",
+    "pos": "n/v",
+    "unit": "Unit 2",
+    "source": "Ministry G10 U2 / Al-Noby 2026",
+    "meaning": "Person who offers help without pay; offer to do that work.",
+    "keywords": [
+      "help",
+      "unpaid",
+      "service"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "She decided to volunteer at the local community centre."
+      },
+      {
+        "speaker": "Omar",
+        "text": "Voluntary work builds confidence."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "I volunteer on Saturdays."
+      },
+      {
+        "speaker": "Omar",
+        "text": "That is great."
+      }
+    ]
+  },
+  {
+    "id": "min-u2-3",
+    "word": "teamwork",
+    "pos": "n",
+    "unit": "Unit 2",
+    "source": "Ministry G10 U2 / Al-Noby 2026",
+    "meaning": "People cooperating to achieve a shared goal.",
+    "keywords": [
+      "cooperation",
+      "group",
+      "collaboration"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "The class showed great teamwork by finishing the clean-up together."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Everyone did their part."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "Teamwork makes the job easier."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Yes, we work together."
+      }
+    ]
+  },
+  {
+    "id": "min-u2-4",
+    "word": "overwhelmed",
+    "pos": "adj",
+    "unit": "Unit 2",
+    "source": "Ministry G10 U2 / Al-Noby 2026",
+    "meaning": "Feeling unable to cope with too much work or emotion.",
+    "keywords": [
+      "stressed",
+      "swamped",
+      "burdened"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "Sama felt overwhelmed by her schoolwork until her neighbour helped."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Support makes a big difference."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "I feel overwhelmed today."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Take a short break."
+      }
+    ]
+  },
+  {
+    "id": "min-u2-5",
+    "word": "irresistible",
+    "pos": "adj",
+    "unit": "Unit 2",
+    "source": "Ministry G10 U2 / Al-Noby 2026",
+    "meaning": "So attractive or appealing that it is hard to refuse.",
+    "keywords": [
+      "tempting",
+      "appealing",
+      "charming"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "The smell of fresh bread from the oven was irresistible."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "It cheered everyone up."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "This cake is irresistible."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "Have a slice!"
+      }
+    ]
+  },
+  {
+    "id": "min-u2-6",
+    "word": "obligation",
+    "pos": "n",
+    "unit": "Unit 2",
+    "source": "Ministry G10 U2 / Al-Noby 2026",
+    "meaning": "A duty or responsibility that a person must meet.",
+    "keywords": [
+      "duty",
+      "responsibility",
+      "rule"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "Firefighters feel a strong obligation to serve their community."
+      },
+      {
+        "speaker": "Rami",
+        "text": "They train hard to stay calm."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "We have an obligation to help."
+      },
+      {
+        "speaker": "Rami",
+        "text": "It is our duty."
+      }
+    ]
+  }
+]

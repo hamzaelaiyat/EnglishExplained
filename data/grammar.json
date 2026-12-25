@@ -1,0 +1,161 @@
+[
+  {
+    "id": "g-present-forms",
+    "title": "Present Simple vs. Present Continuous",
+    "unit": "Grammarway 3 • Unit 1",
+    "source": "Al-Noby 2025 pp. 56–58",
+    "dialogue": [
+      { "speaker": "Guide", "text": "The museum opens at 9:00 every morning, and tours usually start on time." },
+      { "speaker": "Student", "text": "Why is that group waiting outside the gate?" },
+      { "speaker": "Guide", "text": "Workers are repairing the main arch this week, so everyone is using the side entrance." }
+    ],
+    "highlights": ["opens", "start", "is waiting", "are repairing", "are using"],
+    "explanation": "Use Present Simple for routines, permanent facts, and fixed timetables. Use Present Continuous for actions happening right now, temporary situations around now, and arranged future plans.",
+    "comparison": [
+      { "meaning": "Routine / fact / timetable", "form": "Present Simple", "example": "The train leaves at 7:15." },
+      { "meaning": "Now / temporary / arranged", "form": "Present Continuous", "example": "They are checking the roof now." },
+      { "meaning": "Past linked to now / count", "form": "Present Perfect", "example": "We have repaired three rooms." },
+      { "meaning": "Ongoing duration up to now", "form": "Present Perfect Continuous", "example": "We have been painting all morning." }
+    ],
+    "commonErrors": [
+      "Don't say 'I am knowing the owner': stative verbs (know, own, belong, believe) stay simple.",
+      "Don't use 'will' in future time clauses: say 'I'll call when I arrive', not 'when I will arrive'.",
+      "Use 'for' + duration (for two years) and 'since' + start point (since 2023)."
+    ]
+  },
+  {
+    "id": "g-past-forms",
+    "title": "Past Forms, Used To & Inversion",
+    "unit": "Grammarway 3 • Unit 2",
+    "source": "Al-Noby 2025 pp. 69–73",
+    "dialogue": [
+      { "speaker": "Ramy", "text": "Did you speak to the inventor before the lights went out?" },
+      { "speaker": "Sama", "text": "Barely! I was taking notes when the alarm rang. No sooner had he finished his slide than the hall went dark." }
+    ],
+    "highlights": ["was taking", "rang", "No sooner had", "finished", "went"],
+    "explanation": "Use Past Continuous for a longer background action interrupted by a shorter Past Simple event. Use Past Perfect (had + V3) for the earlier of two past events. With fronted 'No sooner', invert 'had' before the subject and pair with 'than'.",
+    "comparison": [
+      { "meaning": "Finished past event", "form": "Past Simple", "example": "She called at 6:00." },
+      { "meaning": "Action in progress at past time", "form": "Past Continuous", "example": "She was calling when I arrived." },
+      { "meaning": "Earlier completed event", "form": "Past Perfect", "example": "The train had left before we arrived." },
+      { "meaning": "Past habit no longer true", "form": "used to + base verb", "example": "We used to write letters." },
+      { "meaning": "Accustomed state", "form": "be used to + noun/-ing", "example": "I am used to studying at night." }
+    ],
+    "commonErrors": [
+      "Pair 'No sooner' with 'than', and 'Hardly/Scarcely' with 'when' or 'before'.",
+      "After 'did/didn't', always use base form: 'Did he transmit it?', not 'Did he transmitted it?'.",
+      "In 'be/get used to', 'to' is a preposition, so follow it with a noun or -ing verb."
+    ]
+  },
+  {
+    "id": "g-future-forms",
+    "title": "Future Forms: Choosing by Meaning",
+    "unit": "Grammarway 3 • Unit 3",
+    "source": "2026 File 2 pp. 37–39",
+    "dialogue": [
+      { "speaker": "Salma", "text": "Look at those dark clouds. It's going to pour before we reach the station." },
+      { "speaker": "Karim", "text": "Our train leaves at 4:10. I'll grab an umbrella from my locker, and by Friday we'll have finished all the lab reports." }
+    ],
+    "highlights": ["going to pour", "leaves", "I'll grab", "we'll have finished"],
+    "explanation": "Never pick a future form just because of a keyword. Choose 'will' for spontaneous decisions and opinion predictions, 'be going to' for intentions or present evidence, Present Continuous for fixed arrangements, Present Simple for timetables, and Future Perfect for actions completed before a deadline.",
+    "comparison": [
+      { "meaning": "Instant decision / opinion", "form": "will + base", "example": "I'll check the folder now." },
+      { "meaning": "Plan / present evidence", "form": "be going to + base", "example": "Look out! He is going to fall." },
+      { "meaning": "Fixed arrangement", "form": "Present Continuous", "example": "We're meeting the coach at 2:00." },
+      { "meaning": "Deadline completion", "form": "will have + V3", "example": "By Friday, I'll have finished my CV." }
+    ],
+    "commonErrors": [
+      "Do not put 'will' after when, until, as soon as, before, or after in a time clause.",
+      "Use 'will have been + V-ing' only when duration up to a future point matters."
+    ]
+  },
+  {
+    "id": "g-infinitive-gerund",
+    "title": "Infinitives, -ing Forms & Too/Enough",
+    "unit": "Grammarway 3 • Unit 4",
+    "source": "Grammarway 3 pp. 42–51",
+    "dialogue": [
+      { "speaker": "Coach", "text": "Don't forget to email the organiser tonight before the deadline." },
+      { "speaker": "Nada", "text": "I won't! I still remember meeting her at last year's science fair, when she stopped talking just to explain our poster feedback." }
+    ],
+    "highlights": ["forget to email", "remember meeting", "stopped talking", "to explain"],
+    "explanation": "Some verbs change meaning completely depending on whether they take 'to + infinitive' or '-ing'. 'Remember/forget + to' looks forward to a task; 'remember/forget + -ing' looks back at a memory. 'Stop + -ing' ends an activity; 'stop + to' pauses one action in order to do another.",
+    "comparison": [
+      { "meaning": "Future task / duty", "form": "remember + to + V", "example": "Remember to lock the door." },
+      { "meaning": "Recall a memory", "form": "remember + V-ing", "example": "I remember visiting Luxor." },
+      { "meaning": "End an activity", "form": "stop + V-ing", "example": "They stopped talking." },
+      { "meaning": "Pause to do something else", "form": "stop + to + V", "example": "She stopped to take a photo." }
+    ],
+    "commonErrors": [
+      "Place 'too' BEFORE an adjective (too difficult) and 'enough' AFTER an adjective (clear enough).",
+      "After 'look forward to' and 'be used to', always use -ing."
+    ]
+  },
+  {
+    "id": "g-modals",
+    "title": "Modals & Past Perfect Modals",
+    "unit": "Grammarway 3 • Unit 5",
+    "source": "Al-Noby 2025 p. 106",
+    "dialogue": [
+      { "speaker": "Hana", "text": "I bought extra tickets just in case, even though entry turned out to be free." },
+      { "speaker": "Omar", "text": "Ah, you needn't have bought them! We didn't need to queue either because the doors opened early." }
+    ],
+    "highlights": ["needn't have bought", "didn't need to queue"],
+    "explanation": "Modals take a base verb without 'to' (except 'ought to'). In the past, 'modal + have + V3' expresses deduction, regret, or unnecessary action already performed. 'Needn't have + V3' means it happened unnecessarily; 'didn't need to + V' means there was no need (often not done).",
+    "comparison": [
+      { "meaning": "Forbidden / rule", "form": "mustn't + V", "example": "You mustn't share your password." },
+      { "meaning": "Optional / not necessary", "form": "don't have to / needn't", "example": "You don't have to print it." },
+      { "meaning": "Done unnecessarily in past", "form": "needn't have + V3", "example": "I needn't have brought lunch." },
+      { "meaning": "Past regret / advice", "form": "should have + V3", "example": "You should have checked the date." }
+    ],
+    "commonErrors": [
+      "Never put a past tense after 'have': say 'should have gone', not 'should have went'.",
+      "Don't confuse 'mustn't' (forbidden) with 'don't have to' (optional)."
+    ]
+  },
+  {
+    "id": "g-conditionals-wishes",
+    "title": "Conditionals, Inversion & Wishes",
+    "unit": "Grammarway 3 • Unit 8",
+    "source": "2026 File 2 pp. 15–22",
+    "dialogue": [
+      { "speaker": "Mona", "text": "Had she checked the link first, she would never have sent her password." },
+      { "speaker": "Tariq", "text": "True. If I were her, I'd report it right away. She really wishes she hadn't clicked that ad." }
+    ],
+    "highlights": ["Had she checked", "would never have sent", "If I were", "wishes she hadn't clicked"],
+    "explanation": "Zero handles general truths; First handles real future results; Second handles unreal present/future situations; Third handles unreal past regrets. In formal writing, drop 'if' and invert with Should (Type 1), Were (Type 2), or Had (Type 3).",
+    "comparison": [
+      { "meaning": "General truth", "form": "If + present, present", "example": "If ice heats, it melts." },
+      { "meaning": "Real future", "form": "If + present, will + V", "example": "If you pause, you'll spot traps." },
+      { "meaning": "Unreal present / advice", "form": "If + past, would + V", "example": "If I were you, I would wait." },
+      { "meaning": "Unreal past regret", "form": "If + past perf, would have + V3", "example": "Had I known, I'd have warned you." }
+    ],
+    "commonErrors": [
+      "Don't put 'will' inside a standard first-conditional if-clause.",
+      "With 'unless' (= if not), avoid double negatives.",
+      "Use past perfect after 'wish/if only' for past regrets."
+    ]
+  },
+  {
+    "id": "g-question-tags",
+    "title": "Questions, Indirect Questions & Tags",
+    "unit": "Grammarway 3 • Unit 15",
+    "source": "Grammarway 3 pp. 174–180",
+    "dialogue": [
+      { "speaker": "Student", "text": "Could you tell me where the original photograph is? Nobody sent the link, did they?" },
+      { "speaker": "Teacher", "text": "Let's check the shared archive, shall we? I'm next on the list, aren't I?" }
+    ],
+    "highlights": ["where the original photograph is", "Nobody sent ... did they", "Let's ... shall we", "I'm ... aren't I"],
+    "explanation": "Inside an indirect question (after 'Could you tell me...' or 'Do you know...'), keep normal statement word order and never invert. For question tags, reverse polarity, repeat the auxiliary/modal, and treat words like 'nobody/never/hardly' as negative (positive tag).",
+    "comparison": [
+      { "meaning": "Subject question", "form": "Who + verb (no do/did)", "example": "Who reported the fake account?" },
+      { "meaning": "Object question", "form": "Who + do/did + subj + V", "example": "Who did the teacher call?" },
+      { "meaning": "Indirect question", "form": "Opener + statement order", "example": "Do you know where she works?" },
+      { "meaning": "Special tags", "form": "Let's / I am / Nobody", "example": "shall we? / aren't I? / did they?" }
+    ],
+    "commonErrors": [
+      "Never write 'Could you tell me where is the station?'. Use 'where the station is?'.",
+      "Use a positive tag after negative words: 'He hardly ever misses a deadline, does he?'."
+    ]
+  }
+]

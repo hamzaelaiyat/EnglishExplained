@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+*.log
+.DS_Store
+Thumbs.db
+.tmp_docx/
+.tmp_guide.zip
+G10_B2_English_All_Units_Study_Guide_EnglishOnly.docx

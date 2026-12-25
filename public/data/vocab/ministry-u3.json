@@ -1,0 +1,266 @@
+[
+  {
+    "id": "min-u3-1",
+    "word": "misinformation",
+    "pos": "n",
+    "unit": "Unit 3",
+    "source": "Ministry G10 U3 / Al-Noby 2026",
+    "meaning": "False or inaccurate information, whether or not shared deliberately.",
+    "keywords": [
+      "falsehood",
+      "fake news",
+      "rumour"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Misinformation spreads quickly when people don't check sources."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Always verify before sharing."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Watch out for misinformation online."
+      },
+      {
+        "speaker": "Karim",
+        "text": "I will check the facts."
+      }
+    ]
+  },
+  {
+    "id": "min-u3-2",
+    "word": "verify",
+    "pos": "v",
+    "unit": "Unit 3",
+    "source": "Ministry G10 U3 / Al-Noby 2026",
+    "meaning": "Check or prove that something is true or accurate.",
+    "keywords": [
+      "check",
+      "confirm",
+      "prove"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "Before reposting the claim, verify it with a second source."
+      },
+      {
+        "speaker": "Omar",
+        "text": "That is a smart habit."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "Can you verify this news?"
+      },
+      {
+        "speaker": "Omar",
+        "text": "Let me check."
+      }
+    ]
+  },
+  {
+    "id": "min-u3-3",
+    "word": "suspicious",
+    "pos": "adj",
+    "unit": "Unit 3",
+    "source": "Ministry G10 U3 / Al-Noby 2026",
+    "meaning": "Seeming dishonest, unsafe, or unlikely to be genuine.",
+    "keywords": [
+      "doubtful",
+      "fishy",
+      "unsafe"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "The offer promised huge profits, so it seemed suspicious."
+      },
+      {
+        "speaker": "Hana",
+        "text": "It was definitely a scam."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "That email looks suspicious."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Don't click the link."
+      }
+    ]
+  },
+  {
+    "id": "min-u3-4",
+    "word": "red flag",
+    "pos": "idiom",
+    "unit": "Unit 3",
+    "source": "Ministry G10 U3 / Al-Noby 2026",
+    "meaning": "Warning sign that something may be dishonest or unsafe.",
+    "keywords": [
+      "warning",
+      "danger",
+      "sign"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "A sudden demand for your password is a major red flag."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Never share private data."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "That is a red flag."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Let's be careful."
+      }
+    ]
+  },
+  {
+    "id": "min-u3-5",
+    "word": "wolves in sheep's clothing",
+    "pos": "idiom",
+    "unit": "Unit 3",
+    "source": "Ministry G10 U3 / Al-Noby 2026",
+    "meaning": "People who seem kind or harmless but hide harmful intentions.",
+    "keywords": [
+      "deceptive",
+      "fake",
+      "hypocrite"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "Online scammers often act like wolves in sheep's clothing."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "They pretend to be friendly."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "Some people are wolves in sheep's clothing."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "Trust, but verify."
+      }
+    ]
+  },
+  {
+    "id": "min-u3-6",
+    "word": "boundary",
+    "pos": "n",
+    "unit": "Unit 3",
+    "source": "Ministry G10 U3 / Al-Noby 2026",
+    "meaning": "Limit that protects a person's time, space, rights, or comfort.",
+    "keywords": [
+      "limit",
+      "border",
+      "protection"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "A healthy personal boundary helps you refuse unreasonable requests."
+      },
+      {
+        "speaker": "Rami",
+        "text": "It protects your wellbeing."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "Set clear boundaries."
+      },
+      {
+        "speaker": "Rami",
+        "text": "That is good advice."
+      }
+    ]
+  },
+  {
+    "id": "min-u3-7",
+    "word": "authenticity",
+    "pos": "n",
+    "unit": "Unit 3",
+    "source": "Ministry G10 U3 / Al-Noby 2026",
+    "meaning": "Quality of being real, genuine, and sincere.",
+    "keywords": [
+      "genuineness",
+      "truth",
+      "realness"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "Readers value authenticity over a staged online lifestyle."
+      },
+      {
+        "speaker": "Ali",
+        "text": "Being real builds trust."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "I like her authenticity."
+      },
+      {
+        "speaker": "Ali",
+        "text": "She is very genuine."
+      }
+    ]
+  },
+  {
+    "id": "min-u3-8",
+    "word": "exploit",
+    "pos": "v",
+    "unit": "Unit 3",
+    "source": "Ministry G10 U3 / Al-Noby 2026",
+    "meaning": "Use someone or something unfairly for your own benefit.",
+    "keywords": [
+      "abuse",
+      "use",
+      "take advantage"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "Fake platforms exploit people's trust to steal data."
+      },
+      {
+        "speaker": "Fady",
+        "text": "Education helps users spot traps."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "Don't let them exploit you."
+      },
+      {
+        "speaker": "Fady",
+        "text": "I will stay alert."
+      }
+    ]
+  }
+]

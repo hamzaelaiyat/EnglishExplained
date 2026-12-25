@@ -1,0 +1,266 @@
+[
+  {
+    "id": "up-u5-1",
+    "word": "biological clock",
+    "pos": "n phrase",
+    "unit": "Unit 5",
+    "source": "Upstream B2 U5 / Al-Noby 2025",
+    "meaning": "The body's natural timing system for sleep, eating, and repeated processes.",
+    "keywords": [
+      "rhythm",
+      "sleep",
+      "body"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Travelling across time zones can disturb your biological clock."
+      },
+      {
+        "speaker": "Karim",
+        "text": "A steady sleep routine helps."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "My biological clock is off."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Go to bed earlier."
+      }
+    ]
+  },
+  {
+    "id": "up-u5-2",
+    "word": "immune system",
+    "pos": "n phrase",
+    "unit": "Unit 5",
+    "source": "Upstream B2 U5 / Al-Noby 2025",
+    "meaning": "The body's system of protection against disease.",
+    "keywords": [
+      "health",
+      "defence",
+      "protection"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "Good sleep and nutrition support the immune system."
+      },
+      {
+        "speaker": "Omar",
+        "text": "They help you fight viral infections."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "Vitamins help your immune system."
+      },
+      {
+        "speaker": "Omar",
+        "text": "Eat more fruit."
+      }
+    ]
+  },
+  {
+    "id": "up-u5-3",
+    "word": "anxious",
+    "pos": "adj",
+    "unit": "Unit 5",
+    "source": "Upstream B2 U5 / Al-Noby 2025",
+    "meaning": "Worried and nervous, especially about something that may happen.",
+    "keywords": [
+      "worried",
+      "nervous",
+      "tense"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "She felt anxious about the medical test."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Deep breathing helped her calm down."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "I feel anxious before exams."
+      },
+      {
+        "speaker": "Hana",
+        "text": "You will do fine."
+      }
+    ]
+  },
+  {
+    "id": "up-u5-4",
+    "word": "accident-prone",
+    "pos": "adj",
+    "unit": "Unit 5",
+    "source": "Upstream B2 U5 / Al-Noby 2025",
+    "meaning": "More likely than average to have accidents.",
+    "keywords": [
+      "clumsy",
+      "careless",
+      "unlucky"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "My accident-prone cousin has already broken two mugs this week."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "He should slow down!"
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "He is very accident-prone."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Yes, he trips often."
+      }
+    ]
+  },
+  {
+    "id": "up-u5-5",
+    "word": "perfectionist",
+    "pos": "n",
+    "unit": "Unit 5",
+    "source": "Upstream B2 U5 / Al-Noby 2025",
+    "meaning": "A person who wants everything to be perfect.",
+    "keywords": [
+      "exact",
+      "careful",
+      "fussy"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "As a perfectionist, Lina checked every detail twice."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "Her work is always accurate."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "He is a perfectionist."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "He wants zero mistakes."
+      }
+    ]
+  },
+  {
+    "id": "up-u5-6",
+    "word": "round-the-clock",
+    "pos": "adj/adv",
+    "unit": "Unit 5",
+    "source": "Upstream B2 U5 / Al-Noby 2025",
+    "meaning": "Continuing throughout the day and night.",
+    "keywords": [
+      "nonstop",
+      "24/7",
+      "continuous"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "The hospital provides round-the-clock emergency care."
+      },
+      {
+        "speaker": "Rami",
+        "text": "Doctors work in shifts."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "The shop is open round-the-clock."
+      },
+      {
+        "speaker": "Rami",
+        "text": "Day and night!"
+      }
+    ]
+  },
+  {
+    "id": "up-u5-7",
+    "word": "what makes somebody tick",
+    "pos": "idiom",
+    "unit": "Unit 5",
+    "source": "Upstream B2 U5 / Al-Noby 2025",
+    "meaning": "What motivates a person or explains their behaviour.",
+    "keywords": [
+      "motivate",
+      "personality",
+      "reason"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "The interview helped us understand what makes the coach tick."
+      },
+      {
+        "speaker": "Ali",
+        "text": "He truly loves teaching."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "I wonder what makes him tick."
+      },
+      {
+        "speaker": "Ali",
+        "text": "He is driven by curiosity."
+      }
+    ]
+  },
+  {
+    "id": "up-u5-8",
+    "word": "break the ice",
+    "pos": "idiom",
+    "unit": "Unit 5",
+    "source": "Upstream B2 U5 / Companion",
+    "meaning": "Say or do something that makes people feel relaxed in a new situation.",
+    "keywords": [
+      "relax",
+      "start",
+      "chat"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "The teacher told a joke to break the ice on the first day."
+      },
+      {
+        "speaker": "Fady",
+        "text": "Everyone smiled."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "Let's play a game to break the ice."
+      },
+      {
+        "speaker": "Fady",
+        "text": "Good idea."
+      }
+    ]
+  }
+]

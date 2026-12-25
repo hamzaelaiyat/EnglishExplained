@@ -1,0 +1,410 @@
+[
+  {
+    "id": "v-safeguard",
+    "word": "safeguard",
+    "pos": "verb",
+    "unit": "Ministry U1",
+    "source": "Egypt's Heritage",
+    "meaning": "protect from harm or damage",
+    "keywords": ["protect", "safe", "guard", "defend", "keep safe"],
+    "b2Dialogue": [
+      { "speaker": "Layla", "text": "Why did the council limit daily tickets at the old temple?" },
+      { "speaker": "Omar", "text": "They want to safeguard the carvings before tourist crowds wear them down." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Layla", "text": "Why is there a strong wall around the ancient statues?" },
+      { "speaker": "Omar", "text": "It helps safeguard them so nobody damages them." }
+    ]
+  },
+  {
+    "id": "v-deforestation",
+    "word": "deforestation",
+    "pos": "noun",
+    "unit": "Ministry U1",
+    "source": "Al-Noby 2025 p. 9",
+    "meaning": "cutting or burning down trees across a large area",
+    "keywords": ["cut", "cutting", "burn", "trees", "forest", "clearing"],
+    "b2Dialogue": [
+      { "speaker": "Nour", "text": "Rare birds have stopped nesting anywhere near the northern ridge." },
+      { "speaker": "Karim", "text": "That's no surprise. Decades of deforestation wiped out their canopy." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Nour", "text": "Why are all the trees gone from this hill?" },
+      { "speaker": "Karim", "text": "People cut them down for farmland. That's called deforestation." }
+    ]
+  },
+  {
+    "id": "v-shrink",
+    "word": "shrink",
+    "pos": "verb",
+    "unit": "Ministry U1",
+    "source": "Al-Noby 2025 p. 9",
+    "meaning": "become smaller in size or amount (shrink, shrank, shrunk)",
+    "keywords": ["smaller", "less", "reduce", "decrease", "tiny"],
+    "b2Dialogue": [
+      { "speaker": "Tariq", "text": "Compare last year's satellite photo of the lake with this one." },
+      { "speaker": "Salma", "text": "The shoreline continues to shrink after every dry summer." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Tariq", "text": "My wool jumper feels tight after the wash." },
+      { "speaker": "Salma", "text": "Hot water can make wool shrink and get smaller." }
+    ]
+  },
+  {
+    "id": "v-indigenous",
+    "word": "indigenous",
+    "pos": "adjective",
+    "unit": "Ministry U1",
+    "source": "Al-Noby 2025 p. 9",
+    "meaning": "native to a particular place, especially people, plants, or culture",
+    "keywords": ["native", "local", "original", "first people", "belong"],
+    "b2Dialogue": [
+      { "speaker": "Hana", "text": "The documentary interviewed elders who grew up speaking the old valley dialect." },
+      { "speaker": "Mazen", "text": "Yes, indigenous communities often hold knowledge no textbook records." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Hana", "text": "Were those olive trees brought from another country?" },
+      { "speaker": "Mazen", "text": "No, they are indigenous; they have always grown here." }
+    ]
+  },
+  {
+    "id": "v-viable",
+    "word": "viable",
+    "pos": "adjective",
+    "unit": "Ministry U1",
+    "source": "Al-Noby 2025 p. 9",
+    "meaning": "able to work successfully or survive",
+    "keywords": ["work", "possible", "survive", "succeed", "realistic", "feasible"],
+    "b2Dialogue": [
+      { "speaker": "Youssef", "text": "Building a solar pump sounds great, though the upfront cost is steep." },
+      { "speaker": "Dina", "text": "If maintenance stays cheap, it's still a viable option for the village." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Youssef", "text": "Can your club actually finish the project before Friday?" },
+      { "speaker": "Dina", "text": "Yes, our plan is simple and viable, so it can work." }
+    ]
+  },
+  {
+    "id": "v-eloquent",
+    "word": "eloquent",
+    "pos": "adjective",
+    "unit": "Upstream U1",
+    "source": "Al-Noby 2025 p. 10",
+    "meaning": "able to express ideas clearly, fluently, and persuasively",
+    "keywords": ["express", "clearly", "well spoken", "persuasive", "fluent", "speech"],
+    "b2Dialogue": [
+      { "speaker": "Mona", "text": "Did the tour guide hold the class's attention during the castle visit?" },
+      { "speaker": "Ali", "text": "Completely! Her eloquent account brought every stone wall to life." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Mona", "text": "Was his speech easy to follow?" },
+      { "speaker": "Ali", "text": "Yes, he is very eloquent and explains things really well." }
+    ]
+  },
+  {
+    "id": "v-intact",
+    "word": "intact",
+    "pos": "adjective",
+    "unit": "Upstream U1",
+    "source": "Upstream Companion p. 11",
+    "meaning": "whole and not damaged, broken, or changed",
+    "keywords": ["whole", "undamaged", "not broken", "complete", "safe", "unharmed"],
+    "b2Dialogue": [
+      { "speaker": "Ramy", "text": "I expected the roof timbers to have rotted after a century." },
+      { "speaker": "Farida", "text": "Surprisingly, the dry desert air kept the inscription completely intact." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Ramy", "text": "Did the glass vase break when the box fell?" },
+      { "speaker": "Farida", "text": "No, I opened it and it's still intact, with not a single crack." }
+    ]
+  },
+  {
+    "id": "v-impractical",
+    "word": "impractical",
+    "pos": "adjective",
+    "unit": "Upstream U1",
+    "source": "Al-Noby 2025 p. 11",
+    "meaning": "not sensible or easy to use in real life",
+    "keywords": ["not practical", "not sensible", "hard to use", "useless", "unrealistic"],
+    "b2Dialogue": [
+      { "speaker": "Sara", "text": "They want white wool carpets across the whole entrance hall." },
+      { "speaker": "Hana", "text": "Looks tidy in a brochure, though it's totally impractical with muddy boots." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Sara", "text": "Should I wear tall fancy shoes on our hike?" },
+      { "speaker": "Hana", "text": "No, that's impractical. Wear trainers so you can walk easily." }
+    ]
+  },
+  {
+    "id": "v-outskirts",
+    "word": "outskirts",
+    "pos": "plural noun",
+    "unit": "Upstream U1",
+    "source": "Upstream Companion p. 6",
+    "meaning": "areas at the outer edge of a town or city",
+    "keywords": ["edge", "outer", "far from centre", "border", "outside city"],
+    "b2Dialogue": [
+      { "speaker": "Adam", "text": "Why does your commute take forty minutes each morning?" },
+      { "speaker": "Joudy", "text": "We moved to a quieter flat on the outskirts of Cairo last spring." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Adam", "text": "Do you live near the middle of town?" },
+      { "speaker": "Joudy", "text": "No, we live on the outskirts, right at the edge of the city." }
+    ]
+  },
+  {
+    "id": "v-empathy",
+    "word": "empathy",
+    "pos": "noun",
+    "unit": "Ministry U2",
+    "source": "Official G10 p. 25",
+    "meaning": "ability to understand and share another person's feelings",
+    "keywords": ["understand", "share feelings", "feelings", "care", "compassion"],
+    "b2Dialogue": [
+      { "speaker": "Sama", "text": "Why do younger students open up so easily to Miss Nadia?" },
+      { "speaker": "Lina", "text": "She listens with genuine empathy instead of rushing to judge." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Sama", "text": "Why did you sit with Kareem after he lost the match?" },
+      { "speaker": "Lina", "text": "I showed empathy because I know how sad he felt." }
+    ]
+  },
+  {
+    "id": "v-overwhelmed",
+    "word": "overwhelmed",
+    "pos": "adjective",
+    "unit": "Ministry U2",
+    "source": "Official G10 p. 25",
+    "meaning": "feeling unable to cope with too much work, emotion, or pressure",
+    "keywords": ["too much", "unable to cope", "stressed", "overloaded", "pressure"],
+    "b2Dialogue": [
+      { "speaker": "Mostafa", "text": "Sama hasn't answered a single message all weekend." },
+      { "speaker": "Mariam", "text": "She felt completely overwhelmed after three lab reports hit on the same day." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Mostafa", "text": "Why do you look so tired today?" },
+      { "speaker": "Mariam", "text": "I have five exams this week and I feel overwhelmed." }
+    ]
+  },
+  {
+    "id": "v-persistent",
+    "word": "persistent",
+    "pos": "adjective",
+    "unit": "Upstream U2",
+    "source": "Al-Noby 2025 p. 20",
+    "meaning": "continuing firmly despite difficulty or failure",
+    "keywords": ["continue", "keep trying", "not give up", "determined", "effort"],
+    "b2Dialogue": [
+      { "speaker": "Ziad", "text": "Alexander Graham Bell failed dozens of times before his transmitter worked." },
+      { "speaker": "Nadia", "text": "Being persistent mattered more than getting it right on day one." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Ziad", "text": "She tried to solve the puzzle for two hours until she got it." },
+      { "speaker": "Nadia", "text": "Yes, she is very persistent and never gives up." }
+    ]
+  },
+  {
+    "id": "v-transmit",
+    "word": "transmit",
+    "pos": "verb",
+    "unit": "Upstream U2",
+    "source": "Al-Noby 2025 p. 25",
+    "meaning": "send out or pass on a signal, message, or sound",
+    "keywords": ["send", "signal", "pass on", "transfer", "broadcast"],
+    "b2Dialogue": [
+      { "speaker": "Khaled", "text": "Can this small antenna reach the weather station across the valley?" },
+      { "speaker": "Rania", "text": "It should transmit a clear signal even when the wind picks up." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Khaled", "text": "What does a radio tower do?" },
+      { "speaker": "Rania", "text": "It helps transmit music and news to your phone or radio." }
+    ]
+  },
+  {
+    "id": "v-misinformation",
+    "word": "misinformation",
+    "pos": "noun",
+    "unit": "Ministry U3",
+    "source": "Official G10 p. 44",
+    "meaning": "false or inaccurate information spread to others",
+    "keywords": ["false", "wrong", "fake", "untrue", "inaccurate"],
+    "b2Dialogue": [
+      { "speaker": "Ziad", "text": "Half the class reposted that headline before anyone read past the title." },
+      { "speaker": "Mona", "text": "That's exactly how misinformation damages trust online." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Ziad", "text": "Is that post about school closing tomorrow real?" },
+      { "speaker": "Mona", "text": "No, it's misinformation. Always check the official page first." }
+    ]
+  },
+  {
+    "id": "v-verify",
+    "word": "verify",
+    "pos": "verb",
+    "unit": "Ministry U3",
+    "source": "Official G10 p. 43",
+    "meaning": "check or prove that something is true and accurate",
+    "keywords": ["check", "prove", "confirm", "make sure", "true"],
+    "b2Dialogue": [
+      { "speaker": "Yara", "text": "This link promises a free tablet just for entering my student email." },
+      { "speaker": "Seif", "text": "Hold on! Verify the website address with a trusted source before clicking." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Yara", "text": "How do I know if this message is real?" },
+      { "speaker": "Seif", "text": "Ask the teacher to verify it so we are sure it's true." }
+    ]
+  },
+  {
+    "id": "v-deceive",
+    "word": "deceive",
+    "pos": "verb",
+    "unit": "Ministry U3",
+    "source": "Official G10 p. 39",
+    "meaning": "make someone believe something that is false; trick",
+    "keywords": ["trick", "fool", "lie", "mislead", "dishonest", "false"],
+    "b2Dialogue": [
+      { "speaker": "Laila", "text": "The fake shop copied our local bank's logo pixel for pixel." },
+      { "speaker": "Kareem", "text": "Scammers design pages like that to deceive careless shoppers." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Laila", "text": "Why did the seller hide the broken screen in the photo?" },
+      { "speaker": "Kareem", "text": "He wanted to deceive buyers into paying full price." }
+    ]
+  },
+  {
+    "id": "v-sustainable",
+    "word": "sustainable",
+    "pos": "adjective",
+    "unit": "Ministry U4",
+    "source": "Official G10 p. 58",
+    "meaning": "able to continue without using up resources or harming nature",
+    "keywords": ["continue", "eco", "green", "environment", "not harm", "resources"],
+    "b2Dialogue": [
+      { "speaker": "Salma", "text": "Switching to refillable bottles saved the school thousands of plastic cups." },
+      { "speaker": "Omar", "text": "Small habits like that make green campaigns far more sustainable." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Salma", "text": "Why do we use solar power instead of burning coal?" },
+      { "speaker": "Omar", "text": "Solar energy is sustainable because it won't run out or pollute." }
+    ]
+  },
+  {
+    "id": "v-depletion",
+    "word": "depletion",
+    "pos": "noun",
+    "unit": "Ministry U4",
+    "source": "2026 Al-Noby File2 p. 3",
+    "meaning": "gradual reduction in the amount or supply of something",
+    "keywords": ["reduction", "less", "running out", "decrease", "supply", "drop"],
+    "b2Dialogue": [
+      { "speaker": "Hossam", "text": "Farmers in the valley are digging deeper wells every single season." },
+      { "speaker": "Amira", "text": "Groundwater depletion becomes serious when rainfall stays low for years." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Hossam", "text": "Why is there less fresh water in the river now?" },
+      { "speaker": "Amira", "text": "We used too much too fast, causing water depletion." }
+    ]
+  },
+  {
+    "id": "v-biological-clock",
+    "word": "biological clock",
+    "pos": "noun phrase",
+    "unit": "Upstream U5",
+    "source": "Al-Noby 2025 p. 41",
+    "meaning": "the body's natural timing system for sleep, eating, and daily cycles",
+    "keywords": ["body", "natural", "timing", "sleep", "rhythm", "cycle"],
+    "b2Dialogue": [
+      { "speaker": "Tarek", "text": "I stayed up past 3 a.m. coding and still felt foggy at noon." },
+      { "speaker": "Rana", "text": "Irregular sleep throws your biological clock completely out of sync." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Tarek", "text": "Why do I always wake up at seven even without an alarm?" },
+      { "speaker": "Rana", "text": "Your biological clock tells your body when it's time to wake up." }
+    ]
+  },
+  {
+    "id": "v-insomnia",
+    "word": "insomnia",
+    "pos": "noun",
+    "unit": "Upstream U5",
+    "source": "Upstream Companion p. 46",
+    "meaning": "the condition of being unable to sleep",
+    "keywords": ["cannot sleep", "no sleep", "unable to sleep", "awake", "sleepless"],
+    "b2Dialogue": [
+      { "speaker": "Nour", "text": "Drinking strong coffee after dinner definitely isn't helping your exam week." },
+      { "speaker": "Fady", "text": "No kidding. My insomnia has kept me staring at the ceiling all week." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Nour", "text": "Why are your eyes so tired this morning?" },
+      { "speaker": "Fady", "text": "I have insomnia, so I just couldn't fall asleep last night." }
+    ]
+  },
+  {
+    "id": "v-accident-prone",
+    "word": "accident-prone",
+    "pos": "adjective",
+    "unit": "Upstream U5",
+    "source": "Al-Noby 2025 p. 40",
+    "meaning": "more likely than average to have accidents",
+    "keywords": ["accidents", "clumsy", "likely", "hurt", "breaking"],
+    "b2Dialogue": [
+      { "speaker": "Mayar", "text": "My cousin dropped two lab beakers and tripped over a cable before lunch." },
+      { "speaker": "Sami", "text": "He's the most accident-prone person in the whole school." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Mayar", "text": "Why shouldn't I give him the glass tray?" },
+      { "speaker": "Sami", "text": "He's accident-prone. He always drops or breaks things." }
+    ]
+  },
+  {
+    "id": "v-multilingual",
+    "word": "multilingual",
+    "pos": "adjective",
+    "unit": "Ministry U5",
+    "source": "Official G10 p. 70",
+    "meaning": "able to speak or use several languages",
+    "keywords": ["several languages", "many languages", "languages", "speak"],
+    "b2Dialogue": [
+      { "speaker": "Dalia", "text": "Growing up between Cairo, Lyon, and Madrid gave her a real edge in diplomacy." },
+      { "speaker": "Hassan", "text": "Being multilingual makes switching between cultures look effortless." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Dalia", "text": "Does he speak more than two languages?" },
+      { "speaker": "Hassan", "text": "Yes, he's multilingual. He speaks Arabic, English, French, and Spanish." }
+    ]
+  },
+  {
+    "id": "v-tailor",
+    "word": "tailor",
+    "pos": "verb",
+    "unit": "Ministry U6",
+    "source": "Official G10 p. 82",
+    "meaning": "adapt or customise something to fit a specific purpose or audience",
+    "keywords": ["adapt", "customise", "customize", "fit", "change", "adjust"],
+    "b2Dialogue": [
+      { "speaker": "Menna", "text": "I sent the exact same CV to ten companies and got zero callbacks." },
+      { "speaker": "Sherif", "text": "You should tailor your bullet points to match each job description." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Menna", "text": "Why are you rewriting your resume for this internship?" },
+      { "speaker": "Sherif", "text": "I want to tailor it so it fits the exact skills they asked for." }
+    ]
+  },
+  {
+    "id": "v-networking",
+    "word": "networking",
+    "pos": "noun",
+    "unit": "Ministry U6",
+    "source": "Official G10 p. 80",
+    "meaning": "building and maintaining professional relationships",
+    "keywords": ["relationships", "connections", "people", "contacts", "meet", "professional"],
+    "b2Dialogue": [
+      { "speaker": "Omar", "text": "He heard about the summer engineering placement before it was even posted online." },
+      { "speaker": "Jana", "text": "That's the payoff of consistent networking at school science fairs." }
+    ],
+    "b1Dialogue": [
+      { "speaker": "Omar", "text": "Why are you talking to so many mentors at the event?" },
+      { "speaker": "Jana", "text": "It's networking: making helpful connections for future jobs." }
+    ]
+  }
+]

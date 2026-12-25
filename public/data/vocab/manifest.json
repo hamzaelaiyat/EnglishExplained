@@ -1,0 +1,130 @@
+[
+    {
+        "id":  "upstream-u1",
+        "label":  "Upstream Unit 1: Heritage \u0026 Domestic Life",
+        "unit":  "Unit 1",
+        "source":  "Upstream B2 U1",
+        "count":  20,
+        "file":  "/data/vocab/upstream-u1.json"
+    },
+    {
+        "id":  "ministry-u1",
+        "label":  "Ministry Unit 1: Egypt\u0027s Heritage",
+        "unit":  "Unit 1",
+        "source":  "Ministry G10 U1",
+        "count":  12,
+        "file":  "/data/vocab/ministry-u1.json"
+    },
+    {
+        "id":  "upstream-u2",
+        "label":  "Upstream Unit 2: Communication \u0026 People",
+        "unit":  "Unit 2",
+        "source":  "Upstream B2 U2",
+        "count":  12,
+        "file":  "/data/vocab/upstream-u2.json"
+    },
+    {
+        "id":  "ministry-u2",
+        "label":  "Ministry Unit 2: Hands Help, Hearts Care",
+        "unit":  "Unit 2",
+        "source":  "Ministry G10 U2",
+        "count":  6,
+        "file":  "/data/vocab/ministry-u2.json"
+    },
+    {
+        "id":  "ministry-u3",
+        "label":  "Ministry Unit 3: Truth Vs. Lies",
+        "unit":  "Unit 3",
+        "source":  "Ministry G10 U3",
+        "count":  8,
+        "file":  "/data/vocab/ministry-u3.json"
+    },
+    {
+        "id":  "ministry-u4",
+        "label":  "Ministry Unit 4: Save and Shine",
+        "unit":  "Unit 4",
+        "source":  "Ministry G10 U4",
+        "count":  6,
+        "file":  "/data/vocab/ministry-u4.json"
+    },
+    {
+        "id":  "upstream-u5",
+        "label":  "Upstream Unit 5: Early to Bed (Health \u0026 Routines)",
+        "unit":  "Unit 5",
+        "source":  "Upstream B2 U5",
+        "count":  8,
+        "file":  "/data/vocab/upstream-u5.json"
+    },
+    {
+        "id":  "ministry-u5",
+        "label":  "Ministry Unit 5: Using Technology at Schools",
+        "unit":  "Unit 5",
+        "source":  "Ministry G10 U5",
+        "count":  5,
+        "file":  "/data/vocab/ministry-u5.json"
+    },
+    {
+        "id":  "ministry-u6",
+        "label":  "Ministry Unit 6: Job Hunting",
+        "unit":  "Unit 6",
+        "source":  "Ministry G10 U6",
+        "count":  6,
+        "file":  "/data/vocab/ministry-u6.json"
+    },
+    {
+        "id":  "study-guide-unit1",
+        "label":  "Unit 1 (Full Study Guide)",
+        "unit":  "Unit 1",
+        "source":  "G10 B2 English All Units Study Guide",
+        "count":  428,
+        "file":  "/data/vocab/study-guide-unit1.json"
+    },
+    {
+        "id":  "study-guide-unit2",
+        "label":  "Unit 2 (Full Study Guide)",
+        "unit":  "Unit 2",
+        "source":  "G10 B2 English All Units Study Guide",
+        "count":  456,
+        "file":  "/data/vocab/study-guide-unit2.json"
+    },
+    {
+        "id":  "study-guide-unit3",
+        "label":  "Unit 3 (Full Study Guide)",
+        "unit":  "Unit 3",
+        "source":  "G10 B2 English All Units Study Guide",
+        "count":  142,
+        "file":  "/data/vocab/study-guide-unit3.json"
+    },
+    {
+        "id":  "study-guide-unit5",
+        "label":  "Unit 5 (Full Study Guide)",
+        "unit":  "Unit 5",
+        "source":  "G10 B2 English All Units Study Guide",
+        "count":  339,
+        "file":  "/data/vocab/study-guide-unit5.json"
+    },
+    {
+        "id":  "study-guide-unit4",
+        "label":  "Unit 4 (Full Study Guide)",
+        "unit":  "Unit 4",
+        "source":  "G10 B2 English All Units Study Guide",
+        "count":  128,
+        "file":  "/data/vocab/study-guide-unit4.json"
+    },
+    {
+        "id":  "study-guide-unit6",
+        "label":  "Unit 6 (Full Study Guide)",
+        "unit":  "Unit 6",
+        "source":  "G10 B2 English All Units Study Guide",
+        "count":  65,
+        "file":  "/data/vocab/study-guide-unit6.json"
+    },
+    {
+        "id":  "study-guide-unit12",
+        "label":  "Unit 12 (Full Study Guide)",
+        "unit":  "Unit 12",
+        "source":  "G10 B2 English All Units Study Guide",
+        "count":  17,
+        "file":  "/data/vocab/study-guide-unit12.json"
+    }
+]

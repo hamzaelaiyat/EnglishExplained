@@ -1,0 +1,4293 @@
+[
+    {
+        "id":  "sg-f29e36b30c-industrial-revolution",
+        "word":  "Industrial Revolution",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Period of major change as machine-based industry expanded. The Industrial Revolution transformed production.",
+        "keywords":  [
+                         "Period",
+                         "major",
+                         "change",
+                         "machine"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027Industrial Revolution\u0027 means: Period of major change as machine-based industry expanded. The Industrial Revolution transformed production.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027Industrial Revolution\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Period of major change as machine-based industry expanded. The Industrial Revolution transformed production.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-aa141b24f3-misuse",
+        "word":  "misuse",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Use in a harmful or unsuitable way. Misuse of technology can damage natural resources.",
+        "keywords":  [
+                         "harmful",
+                         "unsuitable",
+                         "Misuse",
+                         "technology"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027misuse\u0027 means: Use in a harmful or unsuitable way. Misuse of technology can damage natural resources.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027misuse\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Use in a harmful or unsuitable way. Misuse of technology can damage natural resources.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-c3c8fd19e2-large-scale-production",
+        "word":  "large-scale production",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Making goods in very large quantities. Large-scale production can create pollution.",
+        "keywords":  [
+                         "Making",
+                         "goods",
+                         "large",
+                         "quantities"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027large-scale production\u0027 means: Making goods in very large quantities. Large-scale production can create pollution.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027large-scale production\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Making goods in very large quantities. Large-scale production can create pollution.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-add93dbc56-harmful-effect",
+        "word":  "harmful effect",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "A damaging result or influence. Air pollution has harmful effects on health.",
+        "keywords":  [
+                         "damaging",
+                         "result",
+                         "influence",
+                         "pollution"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027harmful effect\u0027 means: A damaging result or influence. Air pollution has harmful effects on health.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027harmful effect\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "A damaging result or influence. Air pollution has harmful effects on health.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-1252308fbc-air-water-pollution",
+        "word":  "air/water pollution",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Harmful substances in air or water. Factories must reduce air and water pollution.",
+        "keywords":  [
+                         "Harmful",
+                         "substances",
+                         "water",
+                         "Factories"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027air/water pollution\u0027 means: Harmful substances in air or water. Factories must reduce air and water pollution.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027air/water pollution\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Harmful substances in air or water. Factories must reduce air and water pollution.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-3fa32c12a1-overuse",
+        "word":  "overuse",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Use too much of something. Overuse of resources is not sustainable.",
+        "keywords":  [
+                         "something",
+                         "Overuse",
+                         "resources",
+                         "sustainable"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027overuse\u0027 means: Use too much of something. Overuse of resources is not sustainable.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027overuse\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Use too much of something. Overuse of resources is not sustainable.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-07a6cb235d-natural-resource",
+        "word":  "natural resource",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Something from nature that people use, e.g. water, forests, minerals. Fresh water is a valuable natural resource.",
+        "keywords":  [
+                         "Something",
+                         "nature",
+                         "people",
+                         "water"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027natural resource\u0027 means: Something from nature that people use, e.g. water, forests, minerals. Fresh water is a valuable natural resource.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027natural resource\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Something from nature that people use, e.g. water, forests, minerals. Fresh water is a valuable natural resource.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-4d940abebd-environmental-concern",
+        "word":  "environmental concern",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "An issue about the natural world. Waste is an increasing environmental concern.",
+        "keywords":  [
+                         "issue",
+                         "about",
+                         "natural",
+                         "world"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027environmental concern\u0027 means: An issue about the natural world. Waste is an increasing environmental concern.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027environmental concern\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "An issue about the natural world. Waste is an increasing environmental concern.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-29a1056911-industry",
+        "word":  "industry",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Businesses and activities that produce goods or services. The fashion industry uses much water.",
+        "keywords":  [
+                         "Businesses",
+                         "activities",
+                         "produce",
+                         "goods"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027industry\u0027 means: Businesses and activities that produce goods or services. The fashion industry uses much water.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027industry\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Businesses and activities that produce goods or services. The fashion industry uses much water.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b38d030433-go-green",
+        "word":  "go green",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Change practices to be more environmentally friendly. The school is going green by saving electricity.",
+        "keywords":  [
+                         "Change",
+                         "practices",
+                         "environmentally",
+                         "friendly"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027go green\u0027 means: Change practices to be more environmentally friendly. The school is going green by saving electricity.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027go green\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Change practices to be more environmentally friendly. The school is going green by saving electricity.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-3d94f06492-slogan",
+        "word":  "slogan",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Short memorable phrase used to promote an idea. “Use less, reuse more” is the campaign slogan.",
+        "keywords":  [
+                         "Short",
+                         "memorable",
+                         "phrase",
+                         "promote"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027slogan\u0027 means: Short memorable phrase used to promote an idea. “Use less, reuse more” is the campaign slogan.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027slogan\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Short memorable phrase used to promote an idea. “Use less, reuse more” is the campaign slogan.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-53fab00c13-green-manufacturing",
+        "word":  "green manufacturing",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Producing goods and operating factories while reducing environmental harm. Green manufacturing can cut waste.",
+        "keywords":  [
+                         "Producing",
+                         "goods",
+                         "operating",
+                         "factories"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027green manufacturing\u0027 means: Producing goods and operating factories while reducing environmental harm. Green manufacturing can cut waste.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027green manufacturing\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Producing goods and operating factories while reducing environmental harm. Green manufacturing can cut waste.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-d7c8a24db3-environmentally-friendly-eco",
+        "word":  "environmentally friendly / eco-friendly",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Not harmful, or less harmful, to the environment. They chose eco-friendly packaging.",
+        "keywords":  [
+                         "harmful",
+                         "environment",
+                         "chose"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027environmentally friendly / eco-friendly\u0027 means: Not harmful, or less harmful, to the environment. They chose eco-friendly packaging.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027environmentally friendly / eco-friendly\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Not harmful, or less harmful, to the environment. They chose eco-friendly packaging.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b7ba49469d-preserve",
+        "word":  "preserve",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Protect and keep in good condition. We should preserve resources for the future.",
+        "keywords":  [
+                         "Protect",
+                         "condition",
+                         "should",
+                         "preserve"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027preserve\u0027 means: Protect and keep in good condition. We should preserve resources for the future.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027preserve\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Protect and keep in good condition. We should preserve resources for the future.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-85a0f1aab4-renewable",
+        "word":  "renewable",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Naturally replaced and usable without being permanently exhausted. Solar power is renewable energy.",
+        "keywords":  [
+                         "Naturally",
+                         "replaced",
+                         "usable",
+                         "without"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027renewable\u0027 means: Naturally replaced and usable without being permanently exhausted. Solar power is renewable energy.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027renewable\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Naturally replaced and usable without being permanently exhausted. Solar power is renewable energy.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-ac2b766223-clean-technology",
+        "word":  "clean technology",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Technology designed to reduce pollution/resource use. Clean technology can make factories more efficient.",
+        "keywords":  [
+                         "Technology",
+                         "designed",
+                         "reduce",
+                         "pollution"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027clean technology\u0027 means: Technology designed to reduce pollution/resource use. Clean technology can make factories more efficient.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027clean technology\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Technology designed to reduce pollution/resource use. Clean technology can make factories more efficient.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-e59f5ea02e-manufacturing-process",
+        "word":  "manufacturing process",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Steps used to make a product. The process needs less water.",
+        "keywords":  [
+                         "Steps",
+                         "product",
+                         "process",
+                         "needs"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027manufacturing process\u0027 means: Steps used to make a product. The process needs less water.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027manufacturing process\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Steps used to make a product. The process needs less water.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-44dbfc1570-cut-down-on",
+        "word":  "cut down on",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Use or do less of something. Cut down on plastic packaging.",
+        "keywords":  [
+                         "something",
+                         "plastic",
+                         "packaging"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027cut down on\u0027 means: Use or do less of something. Cut down on plastic packaging.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027cut down on\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Use or do less of something. Cut down on plastic packaging.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-ea0627a66d-recycle-reuse",
+        "word":  "recycle / reuse",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Process materials for another use / use an item again. Reuse jars and recycle paper.",
+        "keywords":  [
+                         "Process",
+                         "materials",
+                         "another",
+                         "again"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027recycle / reuse\u0027 means: Process materials for another use / use an item again. Reuse jars and recycle paper.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027recycle / reuse\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Process materials for another use / use an item again. Reuse jars and recycle paper.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-57fdac7b51-depletion",
+        "word":  "depletion",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Reduction in the amount or supply of something. Water depletion threatens dry regions.",
+        "keywords":  [
+                         "Reduction",
+                         "amount",
+                         "supply",
+                         "something"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027depletion\u0027 means: Reduction in the amount or supply of something. Water depletion threatens dry regions.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027depletion\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Reduction in the amount or supply of something. Water depletion threatens dry regions.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-74df614070-landfill",
+        "word":  "landfill",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Place where rubbish is buried. Reuse lowers the waste sent to landfills.",
+        "keywords":  [
+                         "Place",
+                         "where",
+                         "rubbish",
+                         "buried"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027landfill\u0027 means: Place where rubbish is buried. Reuse lowers the waste sent to landfills.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027landfill\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Place where rubbish is buried. Reuse lowers the waste sent to landfills.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-63d4d8be68-manufacturer-consumer",
+        "word":  "manufacturer / consumer",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Company/person that makes goods / person who buys or uses goods. Manufacturers and consumers both affect waste.",
+        "keywords":  [
+                         "Company",
+                         "person",
+                         "makes",
+                         "goods"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027manufacturer / consumer\u0027 means: Company/person that makes goods / person who buys or uses goods. Manufacturers and consumers both affect waste.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027manufacturer / consumer\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Company/person that makes goods / person who buys or uses goods. Manufacturers and consumers both affect waste.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-2c693b0a10-climate-change",
+        "word":  "climate change",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Long-term changes in climate patterns, including warming. Industry contributes to climate change.",
+        "keywords":  [
+                         "changes",
+                         "climate",
+                         "patterns",
+                         "including"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027climate change\u0027 means: Long-term changes in climate patterns, including warming. Industry contributes to climate change.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027climate change\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Long-term changes in climate patterns, including warming. Industry contributes to climate change.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-802f39af56-sustainable",
+        "word":  "sustainable",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Able to continue without exhausting resources or causing serious harm. Sustainable production protects resources.",
+        "keywords":  [
+                         "continue",
+                         "without",
+                         "exhausting",
+                         "resources"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027sustainable\u0027 means: Able to continue without exhausting resources or causing serious harm. Sustainable production protects resources.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027sustainable\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Able to continue without exhausting resources or causing serious harm. Sustainable production protects resources.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-320ec5074d-commitment",
+        "word":  "commitment",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Firm decision to give time, effort or resources. A green plan needs long-term commitment.",
+        "keywords":  [
+                         "decision",
+                         "effort",
+                         "resources",
+                         "green"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027commitment\u0027 means: Firm decision to give time, effort or resources. A green plan needs long-term commitment.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027commitment\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Firm decision to give time, effort or resources. A green plan needs long-term commitment.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-997c005e68-costly",
+        "word":  "costly",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Expensive. New equipment can be costly at first.",
+        "keywords":  [
+                         "Expensive",
+                         "equipment",
+                         "costly",
+                         "first"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027costly\u0027 means: Expensive. New equipment can be costly at first.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027costly\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Expensive. New equipment can be costly at first.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-32e75d03f1-initiative",
+        "word":  "initiative",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "New plan or action intended to solve a problem. Students began an initiative to reduce waste.",
+        "keywords":  [
+                         "action",
+                         "intended",
+                         "solve",
+                         "problem"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027initiative\u0027 means: New plan or action intended to solve a problem. Students began an initiative to reduce waste.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027initiative\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "New plan or action intended to solve a problem. Students began an initiative to reduce waste.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-89d880697f-adopt-a-practice",
+        "word":  "adopt a practice",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Begin using a method or behaviour. Shops adopted reusable-bag practices.",
+        "keywords":  [
+                         "Begin",
+                         "using",
+                         "method",
+                         "behaviour"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027adopt a practice\u0027 means: Begin using a method or behaviour. Shops adopted reusable-bag practices.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027adopt a practice\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Begin using a method or behaviour. Shops adopted reusable-bag practices.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-630892ca1d-global-warming",
+        "word":  "global warming",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Rise in the earth’s average temperature. Global warming is linked to greenhouse gases.",
+        "keywords":  [
+                         "earth",
+                         "average",
+                         "temperature",
+                         "Global"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027global warming\u0027 means: Rise in the earth’s average temperature. Global warming is linked to greenhouse gases.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027global warming\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Rise in the earth’s average temperature. Global warming is linked to greenhouse gases.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-e3d3e44320-forum",
+        "word":  "forum",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Meeting or setting where people discuss issues. The issue was discussed at an international forum.",
+        "keywords":  [
+                         "Meeting",
+                         "setting",
+                         "where",
+                         "people"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027forum\u0027 means: Meeting or setting where people discuss issues. The issue was discussed at an international forum.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027forum\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Meeting or setting where people discuss issues. The issue was discussed at an international forum.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-ebbd1df24f-transform",
+        "word":  "transform",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Change something greatly. The company transformed its factory.",
+        "keywords":  [
+                         "Change",
+                         "something",
+                         "greatly",
+                         "company"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027transform\u0027 means: Change something greatly. The company transformed its factory.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027transform\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Change something greatly. The company transformed its factory.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-550f711d99-production-plant",
+        "word":  "production plant",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Factory where goods are made. The plant installed water-saving equipment.",
+        "keywords":  [
+                         "Factory",
+                         "where",
+                         "goods",
+                         "plant"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027production plant\u0027 means: Factory where goods are made. The plant installed water-saving equipment.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027production plant\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Factory where goods are made. The plant installed water-saving equipment.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-f15d4e9139-campaign",
+        "word":  "campaign",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Organised activities aimed at achieving a goal. The campaign encouraged people to swap bags.",
+        "keywords":  [
+                         "Organised",
+                         "activities",
+                         "aimed",
+                         "achieving"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027campaign\u0027 means: Organised activities aimed at achieving a goal. The campaign encouraged people to swap bags.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027campaign\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Organised activities aimed at achieving a goal. The campaign encouraged people to swap bags.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-884745472b-reusable",
+        "word":  "reusable",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Made to be used many times. A reusable bottle cuts single-use waste.",
+        "keywords":  [
+                         "times",
+                         "reusable",
+                         "bottle",
+                         "single"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027reusable\u0027 means: Made to be used many times. A reusable bottle cuts single-use waste.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027reusable\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Made to be used many times. A reusable bottle cuts single-use waste.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-3fa36095e5-waste",
+        "word":  "waste",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Unwanted material or careless use of resources. Planning can reduce food waste.",
+        "keywords":  [
+                         "Unwanted",
+                         "material",
+                         "careless",
+                         "resources"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027waste\u0027 means: Unwanted material or careless use of resources. Planning can reduce food waste.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027waste\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Unwanted material or careless use of resources. Planning can reduce food waste.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-57767a152d-swap",
+        "word":  "swap",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Exchange one thing for another. Families swapped reusable bags.",
+        "keywords":  [
+                         "Exchange",
+                         "thing",
+                         "another",
+                         "Families"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027swap\u0027 means: Exchange one thing for another. Families swapped reusable bags.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027swap\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Exchange one thing for another. Families swapped reusable bags.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-f7092ea36b-reduce",
+        "word":  "reduce",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Make something smaller in amount, size or degree. Turning lights off reduces energy use.",
+        "keywords":  [
+                         "something",
+                         "smaller",
+                         "amount",
+                         "degree"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027reduce\u0027 means: Make something smaller in amount, size or degree. Turning lights off reduces energy use.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027reduce\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Make something smaller in amount, size or degree. Turning lights off reduces energy use.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-68bae04242-mission",
+        "word":  "mission",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Important task or purpose. The Water Team’s mission was to find leaks.",
+        "keywords":  [
+                         "Important",
+                         "purpose",
+                         "Water",
+                         "mission"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027mission\u0027 means: Important task or purpose. The Water Team’s mission was to find leaks.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027mission\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Important task or purpose. The Water Team’s mission was to find leaks.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-37d0c61315-survey",
+        "word":  "survey",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Examine or ask questions to collect information. Students surveyed school taps.",
+        "keywords":  [
+                         "Examine",
+                         "questions",
+                         "collect",
+                         "information"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027survey\u0027 means: Examine or ask questions to collect information. Students surveyed school taps.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027survey\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Examine or ask questions to collect information. Students surveyed school taps.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-503257e86b-tap-drip-leak",
+        "word":  "tap; drip; leak",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Water-control device; small drop; unintended escape of liquid/gas. A small leak can waste litres each day.",
+        "keywords":  [
+                         "Water",
+                         "control",
+                         "device",
+                         "small"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027tap; drip; leak\u0027 means: Water-control device; small drop; unintended escape of liquid/gas. A small leak can waste litres each day.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027tap; drip; leak\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Water-control device; small drop; unintended escape of liquid/gas. A small leak can waste litres each day.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-90f4fe7004-fountain",
+        "word":  "fountain",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Structure/device from which water flows; here a drinking-water point. They checked the playground fountains.",
+        "keywords":  [
+                         "Structure",
+                         "device",
+                         "which",
+                         "water"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027fountain\u0027 means: Structure/device from which water flows; here a drinking-water point. They checked the playground fountains.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027fountain\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Structure/device from which water flows; here a drinking-water point. They checked the playground fountains.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-a77db89a47-observe-observation",
+        "word":  "observe / observation",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Watch carefully / something noticed by watching. Record each observation in a notebook.",
+        "keywords":  [
+                         "Watch",
+                         "carefully",
+                         "something",
+                         "noticed"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027observe / observation\u0027 means: Watch carefully / something noticed by watching. Record each observation in a notebook.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027observe / observation\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Watch carefully / something noticed by watching. Record each observation in a notebook.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-fb5b6575a2-record",
+        "word":  "record",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Write down or store information. The students recorded the number of leaks.",
+        "keywords":  [
+                         "Write",
+                         "store",
+                         "information",
+                         "students"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027record\u0027 means: Write down or store information. The students recorded the number of leaks.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027record\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Write down or store information. The students recorded the number of leaks.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-9415563ea2-assembly",
+        "word":  "assembly",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Formal gathering, often at school. The team presented its results at assembly.",
+        "keywords":  [
+                         "Formal",
+                         "gathering",
+                         "often",
+                         "school"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027assembly\u0027 means: Formal gathering, often at school. The team presented its results at assembly.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027assembly\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Formal gathering, often at school. The team presented its results at assembly.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-10b52c526b-impact",
+        "word":  "impact",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Strong effect or influence. Small actions can have a large impact.",
+        "keywords":  [
+                         "Strong",
+                         "effect",
+                         "influence",
+                         "Small"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027impact\u0027 means: Strong effect or influence. Small actions can have a large impact.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027impact\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Strong effect or influence. Small actions can have a large impact.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-13f44f809f-alternative",
+        "word":  "alternative",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Another choice or method. A cloth bag is an alternative to plastic.",
+        "keywords":  [
+                         "Another",
+                         "choice",
+                         "method",
+                         "cloth"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027alternative\u0027 means: Another choice or method. A cloth bag is an alternative to plastic.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027alternative\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Another choice or method. A cloth bag is an alternative to plastic.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b72828f9f1-conserve",
+        "word":  "conserve",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Official G10 Unit 4 — “Save and Shine”: vocabulary and functions",
+        "meaning":  "Protect or use carefully to prevent loss. We should conserve water and energy.",
+        "keywords":  [
+                         "Protect",
+                         "carefully",
+                         "prevent",
+                         "should"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027conserve\u0027 means: Protect or use carefully to prevent loss. We should conserve water and energy.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027conserve\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "Protect or use carefully to prevent loss. We should conserve water and energy.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-5d11348b68-angry-at-with-someone-for-so",
+        "word":  "angry at/with someone for something",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Unit 4 prepositions and phrasal verbs (p. 52)",
+        "meaning":  "annoyed with someone for something complain to someone about something",
+        "keywords":  [
+                         "annoyed",
+                         "someone",
+                         "something",
+                         "complain"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027angry at/with someone for something\u0027 means: annoyed with someone for something complain to someone about something",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027angry at/with someone for something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "annoyed with someone for something complain to someone about something",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-ada8cd62db-different-to-from-someone-or",
+        "word":  "different to/from someone or something",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Unit 4 prepositions and phrasal verbs (p. 52)",
+        "meaning":  "excited about something polite to someone",
+        "keywords":  [
+                         "excited",
+                         "about",
+                         "something",
+                         "polite"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027different to/from someone or something\u0027 means: excited about something polite to someone",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027different to/from someone or something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "excited about something polite to someone",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b5f383266b-rude-to-someone",
+        "word":  "rude to someone",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Unit 4 prepositions and phrasal verbs (p. 52)",
+        "meaning":  "shout at someone wait for someone/something",
+        "keywords":  [
+                         "shout",
+                         "someone",
+                         "something"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027rude to someone\u0027 means: shout at someone wait for someone/something",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027rude to someone\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "shout at someone wait for someone/something",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-fe00bfe68b-allow",
+        "word":  "allow",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb, give permission allow someone to do something; be allowed to do something",
+        "keywords":  [
+                         "permission",
+                         "allow",
+                         "someone",
+                         "something"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027allow\u0027 means: verb, give permission allow someone to do something; be allowed to do something",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027allow\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb, give permission allow someone to do something; be allowed to do something",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-24a5ef27fa-allowed",
+        "word":  "allowed",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective or past participle, permitted You are allowed to join the club.",
+        "keywords":  [
+                         "adjective",
+                         "participle",
+                         "permitted",
+                         "allowed"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027allowed\u0027 means: adjective or past participle, permitted You are allowed to join the club.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027allowed\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective or past participle, permitted You are allowed to join the club.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-e252aef120-anymore",
+        "word":  "anymore",
+        "pos":  "adverb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adverb, any longer She does not live here anymore.",
+        "keywords":  [
+                         "adverb",
+                         "longer",
+                         "anymore"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027anymore\u0027 means: adverb, any longer She does not live here anymore.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027anymore\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adverb, any longer She does not live here anymore.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b943808072-avoid",
+        "word":  "avoid",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb, stay away from or prevent avoid a problem; avoid doing something",
+        "keywords":  [
+                         "prevent",
+                         "avoid",
+                         "problem"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027avoid\u0027 means: verb, stay away from or prevent avoid a problem; avoid doing something",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027avoid\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb, stay away from or prevent avoid a problem; avoid doing something",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-567c81027f-call",
+        "word":  "call",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb, telephone, invite, name, or ask for call a friend; call the police; call someone by name",
+        "keywords":  [
+                         "telephone",
+                         "invite",
+                         "friend",
+                         "police"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027call\u0027 means: verb, telephone, invite, name, or ask for call a friend; call the police; call someone by name",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027call\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb, telephone, invite, name, or ask for call a friend; call the police; call someone by name",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-f4c19a6ae9-circle",
+        "word":  "circle",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun or verb, a round shape; draw around circle the correct answer",
+        "keywords":  [
+                         "round",
+                         "shape",
+                         "around",
+                         "circle"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027circle\u0027 means: noun or verb, a round shape; draw around circle the correct answer",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027circle\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun or verb, a round shape; draw around circle the correct answer",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-2e007e8ad8-closing",
+        "word":  "closing",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun, the ending of a letter or message a friendly closing in a personal letter",
+        "keywords":  [
+                         "ending",
+                         "letter",
+                         "message",
+                         "friendly"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027closing\u0027 means: noun, the ending of a letter or message a friendly closing in a personal letter",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027closing\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun, the ending of a letter or message a friendly closing in a personal letter",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-785785ec0d-concerned",
+        "word":  "concerned",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, worried or interested concerned about a problem; concerned with an issue",
+        "keywords":  [
+                         "adjective",
+                         "worried",
+                         "interested",
+                         "concerned"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027concerned\u0027 means: adjective, worried or interested concerned about a problem; concerned with an issue",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027concerned\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, worried or interested concerned about a problem; concerned with an issue",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-c310df1dc5-contain",
+        "word":  "contain",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb, have something inside The message contains useful advice.",
+        "keywords":  [
+                         "something",
+                         "inside",
+                         "message",
+                         "contains"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027contain\u0027 means: verb, have something inside The message contains useful advice.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027contain\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb, have something inside The message contains useful advice.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-d7558052f0-contraction",
+        "word":  "contraction",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun, a shortened form such as I’m or don’t Contractions are common in informal writing.",
+        "keywords":  [
+                         "shortened",
+                         "Contractions",
+                         "common",
+                         "informal"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027contraction\u0027 means: noun, a shortened form such as I’m or don’t Contractions are common in informal writing.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027contraction\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun, a shortened form such as I’m or don’t Contractions are common in informal writing.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-4510cf889c-conversation",
+        "word":  "conversation",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun, an exchange of ideas or information start a conversation; have a conversation with someone",
+        "keywords":  [
+                         "exchange",
+                         "ideas",
+                         "information",
+                         "start"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027conversation\u0027 means: noun, an exchange of ideas or information start a conversation; have a conversation with someone",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027conversation\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun, an exchange of ideas or information start a conversation; have a conversation with someone",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-0d30885cf9-cool",
+        "word":  "cool",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, fashionable or calm; also slightly cold cool clothes; stay cool during a disagreement",
+        "keywords":  [
+                         "adjective",
+                         "fashionable",
+                         "slightly",
+                         "clothes"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027cool\u0027 means: adjective, fashionable or calm; also slightly cold cool clothes; stay cool during a disagreement",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027cool\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, fashionable or calm; also slightly cold cool clothes; stay cool during a disagreement",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-f2eb60b3a5-debate",
+        "word":  "debate",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun or verb, a formal discussion of different opinions a class debate; debate an issue",
+        "keywords":  [
+                         "formal",
+                         "discussion",
+                         "different",
+                         "opinions"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027debate\u0027 means: noun or verb, a formal discussion of different opinions a class debate; debate an issue",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027debate\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun or verb, a formal discussion of different opinions a class debate; debate an issue",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-cd5f8622ed-drop",
+        "word":  "drop",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb or noun, let something fall; a small amount drop a subject; a drop of water",
+        "keywords":  [
+                         "something",
+                         "small",
+                         "amount",
+                         "subject"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027drop\u0027 means: verb or noun, let something fall; a small amount drop a subject; a drop of water",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027drop\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb or noun, let something fall; a small amount drop a subject; a drop of water",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-d14f5b39da-expression",
+        "word":  "expression",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun, a phrase or a look on a face an English expression; a worried expression",
+        "keywords":  [
+                         "phrase",
+                         "English",
+                         "expression",
+                         "worried"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027expression\u0027 means: noun, a phrase or a look on a face an English expression; a worried expression",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027expression\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun, a phrase or a look on a face an English expression; a worried expression",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-46390a415e-extra",
+        "word":  "extra",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective or adverb, more than usual or needed extra practice; extra time",
+        "keywords":  [
+                         "adjective",
+                         "adverb",
+                         "usual",
+                         "needed"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027extra\u0027 means: adjective or adverb, more than usual or needed extra practice; extra time",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027extra\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective or adverb, more than usual or needed extra practice; extra time",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-81ae1b4712-face",
+        "word":  "face",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun or verb, the front of the head; deal with a problem face a challenge; facial expression",
+        "keywords":  [
+                         "front",
+                         "problem",
+                         "challenge",
+                         "facial"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027face\u0027 means: noun or verb, the front of the head; deal with a problem face a challenge; facial expression",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027face\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun or verb, the front of the head; deal with a problem face a challenge; facial expression",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-3645773b2b-feel-felt",
+        "word":  "feel, felt",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb, experience an emotion or physical condition feel stressed; feel safe; feel better",
+        "keywords":  [
+                         "experience",
+                         "emotion",
+                         "physical",
+                         "condition"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027feel, felt\u0027 means: verb, experience an emotion or physical condition feel stressed; feel safe; feel better",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027feel, felt\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb, experience an emotion or physical condition feel stressed; feel safe; feel better",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-8d56e27480-fight-fought",
+        "word":  "fight, fought",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb, oppose or struggle against fight bullying; fight for a fair decision",
+        "keywords":  [
+                         "oppose",
+                         "struggle",
+                         "against",
+                         "fight"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027fight, fought\u0027 means: verb, oppose or struggle against fight bullying; fight for a fair decision",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027fight, fought\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb, oppose or struggle against fight bullying; fight for a fair decision",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b37f6d17e9-fortunately",
+        "word":  "fortunately",
+        "pos":  "adverb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adverb, luckily Fortunately, a teacher helped.",
+        "keywords":  [
+                         "adverb",
+                         "luckily",
+                         "Fortunately",
+                         "teacher"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027fortunately\u0027 means: adverb, luckily Fortunately, a teacher helped.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027fortunately\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adverb, luckily Fortunately, a teacher helped.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-af3f1ed84b-friendship",
+        "word":  "friendship",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun, a friendly relationship build a friendship; value friendship",
+        "keywords":  [
+                         "friendly",
+                         "relationship",
+                         "build",
+                         "friendship"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027friendship\u0027 means: noun, a friendly relationship build a friendship; value friendship",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027friendship\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun, a friendly relationship build a friendship; value friendship",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-33f0e1aca7-header",
+        "word":  "header",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun, a title or line at the top of a page or message add a header to a school newsletter",
+        "keywords":  [
+                         "title",
+                         "message",
+                         "header",
+                         "school"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027header\u0027 means: noun, a title or line at the top of a page or message add a header to a school newsletter",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027header\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun, a title or line at the top of a page or message add a header to a school newsletter",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-4f06e2a71c-hide-hid-hidden",
+        "word":  "hide, hid, hidden",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb, put something where it cannot be seen hide a personal detail; hide a bag",
+        "keywords":  [
+                         "something",
+                         "where",
+                         "cannot",
+                         "personal"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027hide, hid, hidden\u0027 means: verb, put something where it cannot be seen hide a personal detail; hide a bag",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027hide, hid, hidden\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb, put something where it cannot be seen hide a personal detail; hide a bag",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-d44753ea97-highlight",
+        "word":  "highlight",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun or verb, an important point; emphasize or mark highlight the main idea",
+        "keywords":  [
+                         "important",
+                         "point",
+                         "emphasize",
+                         "highlight"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027highlight\u0027 means: noun or verb, an important point; emphasize or mark highlight the main idea",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027highlight\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun or verb, an important point; emphasize or mark highlight the main idea",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-0102304844-host",
+        "word":  "host",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun or verb, a person who welcomes guests; organize an event host a radio show; a show host",
+        "keywords":  [
+                         "person",
+                         "welcomes",
+                         "guests",
+                         "organize"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027host\u0027 means: noun or verb, a person who welcomes guests; organize an event host a radio show; a show host",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027host\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun or verb, a person who welcomes guests; organize an event host a radio show; a show host",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-9a5abd1565-serious",
+        "word":  "serious",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, important or not joking a serious problem; take advice seriously",
+        "keywords":  [
+                         "adjective",
+                         "important",
+                         "joking",
+                         "serious"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027serious\u0027 means: adjective, important or not joking a serious problem; take advice seriously",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027serious\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, important or not joking a serious problem; take advice seriously",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-bea6c53b02-join",
+        "word":  "join",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb, become a member or take part join a club; join a team",
+        "keywords":  [
+                         "become",
+                         "member"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027join\u0027 means: verb, become a member or take part join a club; join a team",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027join\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb, become a member or take part join a club; join a team",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-51d64e6d88-laugh",
+        "word":  "laugh",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb or noun, make a happy sound laugh at a joke; make someone laugh",
+        "keywords":  [
+                         "happy",
+                         "sound",
+                         "laugh",
+                         "someone"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027laugh\u0027 means: verb or noun, make a happy sound laugh at a joke; make someone laugh",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027laugh\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb or noun, make a happy sound laugh at a joke; make someone laugh",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-6182f83763-list",
+        "word":  "list",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun or verb, a set of items; write items one by one make a list; list the reasons",
+        "keywords":  [
+                         "items",
+                         "write",
+                         "reasons"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027list\u0027 means: noun or verb, a set of items; write items one by one make a list; list the reasons",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027list\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun or verb, a set of items; write items one by one make a list; list the reasons",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-88dbccfced-nasty",
+        "word":  "nasty",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, unpleasant or unkind nasty comments; a nasty argument",
+        "keywords":  [
+                         "adjective",
+                         "unpleasant",
+                         "unkind",
+                         "nasty"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027nasty\u0027 means: adjective, unpleasant or unkind nasty comments; a nasty argument",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027nasty\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, unpleasant or unkind nasty comments; a nasty argument",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-ea6c60dbc0-negative",
+        "word":  "negative",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, saying no or expressing criticism a negative comment; negative effects",
+        "keywords":  [
+                         "adjective",
+                         "saying",
+                         "expressing",
+                         "criticism"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027negative\u0027 means: adjective, saying no or expressing criticism a negative comment; negative effects",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027negative\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, saying no or expressing criticism a negative comment; negative effects",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-706f15d2aa-online",
+        "word":  "online",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective or adverb, connected to the internet go online; an online discussion",
+        "keywords":  [
+                         "adjective",
+                         "adverb",
+                         "connected",
+                         "internet"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027online\u0027 means: adjective or adverb, connected to the internet go online; an online discussion",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027online\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective or adverb, connected to the internet go online; an online discussion",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-9ea2dc4c89-optional",
+        "word":  "optional",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, available to choose but not required an optional activity",
+        "keywords":  [
+                         "adjective",
+                         "available",
+                         "choose",
+                         "required"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027optional\u0027 means: adjective, available to choose but not required an optional activity",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027optional\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, available to choose but not required an optional activity",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-59df1a19ef-personal",
+        "word":  "personal",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, belonging to an individual or private personal details; a personal opinion",
+        "keywords":  [
+                         "adjective",
+                         "belonging",
+                         "individual",
+                         "private"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027personal\u0027 means: adjective, belonging to an individual or private personal details; a personal opinion",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027personal\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, belonging to an individual or private personal details; a personal opinion",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-7220d6b3f1-point",
+        "word":  "point",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun or verb, an idea or purpose; direct attention make a point; point to the evidence",
+        "keywords":  [
+                         "purpose",
+                         "direct",
+                         "attention",
+                         "point"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027point\u0027 means: noun or verb, an idea or purpose; direct attention make a point; point to the evidence",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027point\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun or verb, an idea or purpose; direct attention make a point; point to the evidence",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-193e13e5c2-positive",
+        "word":  "positive",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, helpful, hopeful, or affirmative positive feedback; a positive effect",
+        "keywords":  [
+                         "adjective",
+                         "helpful",
+                         "hopeful",
+                         "affirmative"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027positive\u0027 means: adjective, helpful, hopeful, or affirmative positive feedback; a positive effect",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027positive\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, helpful, hopeful, or affirmative positive feedback; a positive effect",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-fc796153e7-practice-practise",
+        "word":  "practice / practise",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun / verb, repeated training / train repeatedly practice is the noun in British English; practise is the verb. In American English, practice can be both.",
+        "keywords":  [
+                         "repeated",
+                         "training",
+                         "train",
+                         "repeatedly"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027practice / practise\u0027 means: noun / verb, repeated training / train repeatedly practice is the noun in British English; practise is the verb. In American English, practice can be both.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027practice / practise\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun / verb, repeated training / train repeatedly practice is the noun in British English; practise is the verb. In American English, practice can be both.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-e4a2b7c452-prefer",
+        "word":  "prefer",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb, like one choice more prefer X to Y; prefer doing one thing to another",
+        "keywords":  [
+                         "choice",
+                         "prefer",
+                         "doing"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027prefer\u0027 means: verb, like one choice more prefer X to Y; prefer doing one thing to another",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027prefer\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb, like one choice more prefer X to Y; prefer doing one thing to another",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-7a198e2bf9-recipient",
+        "word":  "recipient",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun, person receiving a message, gift, or service the recipient of an email",
+        "keywords":  [
+                         "person",
+                         "receiving",
+                         "message",
+                         "service"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027recipient\u0027 means: noun, person receiving a message, gift, or service the recipient of an email",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027recipient\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun, person receiving a message, gift, or service the recipient of an email",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-0d9a5ebff5-salutation",
+        "word":  "salutation",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun, greeting at the beginning of a letter Dear Sam is a salutation.",
+        "keywords":  [
+                         "greeting",
+                         "beginning",
+                         "letter",
+                         "salutation"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027salutation\u0027 means: noun, greeting at the beginning of a letter Dear Sam is a salutation.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027salutation\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun, greeting at the beginning of a letter Dear Sam is a salutation.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-62f0f0978b-social-media",
+        "word":  "social media",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun phrase, online services for sharing and communication post on social media; check information before sharing",
+        "keywords":  [
+                         "phrase",
+                         "online",
+                         "services",
+                         "sharing"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027social media\u0027 means: noun phrase, online services for sharing and communication post on social media; check information before sharing",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027social media\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun phrase, online services for sharing and communication post on social media; check information before sharing",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-e3d17112f0-spend-spent",
+        "word":  "spend, spent",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb, use time or money spend time with friends; spend money carefully",
+        "keywords":  [
+                         "money",
+                         "spend",
+                         "friends"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027spend, spent\u0027 means: verb, use time or money spend time with friends; spend money carefully",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027spend, spent\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb, use time or money spend time with friends; spend money carefully",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-bbe69ac48e-stressed",
+        "word":  "stressed",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, feeling worried or under pressure feel stressed about exams",
+        "keywords":  [
+                         "adjective",
+                         "feeling",
+                         "worried",
+                         "under"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027stressed\u0027 means: adjective, feeling worried or under pressure feel stressed about exams",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027stressed\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, feeling worried or under pressure feel stressed about exams",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-ccfc6706f4-team-sports",
+        "word":  "team sports",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun phrase, sports played by a group Team sports can build cooperation.",
+        "keywords":  [
+                         "phrase",
+                         "sports",
+                         "played",
+                         "group"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027team sports\u0027 means: noun phrase, sports played by a group Team sports can build cooperation.",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027team sports\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun phrase, sports played by a group Team sports can build cooperation.",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b042e19cd0-teammate",
+        "word":  "teammate",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun, a person on the same team ask a teammate for help",
+        "keywords":  [
+                         "person",
+                         "teammate"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027teammate\u0027 means: noun, a person on the same team ask a teammate for help",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027teammate\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun, a person on the same team ask a teammate for help",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-63bc1ec656-teenager",
+        "word":  "teenager",
+        "pos":  "noun",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "noun, a person aged 13–19 teenagers and social media",
+        "keywords":  [
+                         "person",
+                         "teenagers",
+                         "social",
+                         "media"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027teenager\u0027 means: noun, a person aged 13–19 teenagers and social media",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027teenager\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "noun, a person aged 13–19 teenagers and social media",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-240223492f-true",
+        "word":  "true",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, correct or real a true statement; check whether a post is true",
+        "keywords":  [
+                         "adjective",
+                         "correct",
+                         "statement",
+                         "check"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027true\u0027 means: adjective, correct or real a true statement; check whether a post is true",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027true\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, correct or real a true statement; check whether a post is true",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-252221c9e5-useful",
+        "word":  "useful",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, helpful useful advice; a useful website",
+        "keywords":  [
+                         "adjective",
+                         "helpful",
+                         "useful",
+                         "advice"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027useful\u0027 means: adjective, helpful useful advice; a useful website",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027useful\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, helpful useful advice; a useful website",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-f45106198f-wear-wore-worn",
+        "word":  "wear, wore, worn",
+        "pos":  "verb",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "verb, have clothes or accessories on wear a uniform; wear a coat",
+        "keywords":  [
+                         "clothes",
+                         "accessories",
+                         "uniform"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027wear, wore, worn\u0027 means: verb, have clothes or accessories on wear a uniform; wear a coat",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027wear, wore, worn\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "verb, have clothes or accessories on wear a uniform; wear a coat",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-f06e10162f-welcome",
+        "word":  "welcome",
+        "pos":  "adjective",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Core vocabulary and word families",
+        "meaning":  "adjective, noun or verb, gladly received; greeting; receive warmly be welcome; welcome a new student",
+        "keywords":  [
+                         "adjective",
+                         "gladly",
+                         "received",
+                         "greeting"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027welcome\u0027 means: adjective, noun or verb, gladly received; greeting; receive warmly be welcome; welcome a new student",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027welcome\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "adjective, noun or verb, gladly received; greeting; receive warmly be welcome; welcome a new student",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-e2c300d1b1-be-different-from-to",
+        "word":  "be different from / to",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "have qualities unlike something else",
+        "keywords":  [
+                         "qualities",
+                         "unlike",
+                         "something"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027be different from / to\u0027 means: have qualities unlike something else",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027be different from / to\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "have qualities unlike something else",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-043cced90f-be-welcome-here",
+        "word":  "be welcome here",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "be accepted in this place",
+        "keywords":  [
+                         "accepted",
+                         "place"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027be welcome here\u0027 means: be accepted in this place",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027be welcome here\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "be accepted in this place",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-554a61058b-be-right-to-do-something",
+        "word":  "be right to do something",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "have a good reason or permission to do it",
+        "keywords":  [
+                         "reason",
+                         "permission"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027be right to do something\u0027 means: have a good reason or permission to do it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027be right to do something\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "have a good reason or permission to do it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-fb8e787a88-call-the-police",
+        "word":  "call the police",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "contact the police",
+        "keywords":  [
+                         "contact",
+                         "police"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027call the police\u0027 means: contact the police",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027call the police\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "contact the police",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-12eb5a5796-do-a-sport-extra-practice-te",
+        "word":  "do a sport / extra practice / team sports",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "natural collocations with do",
+        "keywords":  [
+                         "natural",
+                         "collocations"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027do a sport / extra practice / team sports\u0027 means: natural collocations with do",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027do a sport / extra practice / team sports\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "natural collocations with do",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-74e922594a-give-advice-an-opinion-infor",
+        "word":  "give advice / an opinion / information",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "advice and information are uncountable; use some advice or a piece of advice",
+        "keywords":  [
+                         "advice",
+                         "information",
+                         "uncountable"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027give advice / an opinion / information\u0027 means: advice and information are uncountable; use some advice or a piece of advice",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027give advice / an opinion / information\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "advice and information are uncountable; use some advice or a piece of advice",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-a4d4a72189-go-online",
+        "word":  "go online",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "connect to or use the internet",
+        "keywords":  [
+                         "connect",
+                         "internet"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027go online\u0027 means: connect to or use the internet",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027go online\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "connect to or use the internet",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-beb73ce008-have-a-class-debate-a-class",
+        "word":  "have a class debate / a class vote / an effect on",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "common combinations with have",
+        "keywords":  [
+                         "common",
+                         "combinations"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027have a class debate / a class vote / an effect on\u0027 means: common combinations with have",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027have a class debate / a class vote / an effect on\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "common combinations with have",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-384c7b9247-join-a-club",
+        "word":  "join a club",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "become a member of a club",
+        "keywords":  [
+                         "become",
+                         "member"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027join a club\u0027 means: become a member of a club",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027join a club\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "become a member of a club",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-524aedc048-make-friends",
+        "word":  "make friends",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "form friendships",
+        "keywords":  [
+                         "friendships"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027make friends\u0027 means: form friendships",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027make friends\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "form friendships",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-84b59116b0-pass-an-exam",
+        "word":  "pass an exam",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "succeed in an exam",
+        "keywords":  [
+                         "succeed"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027pass an exam\u0027 means: succeed in an exam",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027pass an exam\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "succeed in an exam",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-f2b3e8601a-start-a-conversation-start-a",
+        "word":  "start a conversation / start at a new school",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "begin talking / begin attending a school",
+        "keywords":  [
+                         "begin",
+                         "talking",
+                         "attending"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027start a conversation / start at a new school\u0027 means: begin talking / begin attending a school",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027start a conversation / start at a new school\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "begin talking / begin attending a school",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-922886654d-take-a-photo-take-turns-take",
+        "word":  "take a photo / take turns / take practice",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "common verb combinations",
+        "keywords":  [
+                         "common",
+                         "combinations"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027take a photo / take turns / take practice\u0027 means: common verb combinations",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027take a photo / take turns / take practice\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "common verb combinations",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-46e44abde5-feel-at-home-better-connecte",
+        "word":  "feel at home / better / connected to / safe / stressed",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "common uses of feel",
+        "keywords":  [
+                         "common"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027feel at home / better / connected to / safe / stressed\u0027 means: common uses of feel",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027feel at home / better / connected to / safe / stressed\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "common uses of feel",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-9b368394b5-fight-the-bullies",
+        "word":  "fight the bullies",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "resist bullying or confront the people doing it",
+        "keywords":  [
+                         "resist",
+                         "bullying",
+                         "confront",
+                         "people"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027fight the bullies\u0027 means: resist bullying or confront the people doing it",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027fight the bullies\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "resist bullying or confront the people doing it",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-0613ae8e06-get-good-marks",
+        "word":  "get good marks",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "receive high grades",
+        "keywords":  [
+                         "receive",
+                         "grades"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027get good marks\u0027 means: receive high grades",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027get good marks\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "receive high grades",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-38a12fbfbd-address-someone-by-name-by-t",
+        "word":  "address someone by name / by title",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "use a person’s name or formal title",
+        "keywords":  [
+                         "person",
+                         "formal",
+                         "title"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027address someone by name / by title\u0027 means: use a person’s name or formal title",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027address someone by name / by title\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "use a person’s name or formal title",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-8e78f2e4b8-ask-for",
+        "word":  "ask for",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "request something",
+        "keywords":  [
+                         "request",
+                         "something"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027ask for\u0027 means: request something",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027ask for\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "request something",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-caefc86cfc-check-for",
+        "word":  "check for",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "look to see whether something is present",
+        "keywords":  [
+                         "whether",
+                         "something",
+                         "present"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027check for\u0027 means: look to see whether something is present",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027check for\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "look to see whether something is present",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-50b0fde26b-come-out",
+        "word":  "come out",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "become available or be published",
+        "keywords":  [
+                         "become",
+                         "available",
+                         "published"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027come out\u0027 means: become available or be published",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027come out\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "become available or be published",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-38bdbf1436-connect-with",
+        "word":  "connect with",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "form a relationship or link",
+        "keywords":  [
+                         "relationship"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027connect with\u0027 means: form a relationship or link",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027connect with\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "form a relationship or link",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-7863480f7c-focus-on",
+        "word":  "focus on",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "direct attention to",
+        "keywords":  [
+                         "direct",
+                         "attention"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027focus on\u0027 means: direct attention to",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027focus on\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "direct attention to",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-f079942794-get-to",
+        "word":  "get to",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "arrive at a place",
+        "keywords":  [
+                         "arrive",
+                         "place"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027get to\u0027 means: arrive at a place",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027get to\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "arrive at a place",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-b1d255227d-go-out",
+        "word":  "go out",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "leave home for an activity",
+        "keywords":  [
+                         "leave",
+                         "activity"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027go out\u0027 means: leave home for an activity",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027go out\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "leave home for an activity",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-7249d1c12f-point-at-to-towards",
+        "word":  "point at / to / towards",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "direct a finger, object, or attention",
+        "keywords":  [
+                         "direct",
+                         "finger",
+                         "object",
+                         "attention"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027point at / to / towards\u0027 means: direct a finger, object, or attention",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027point at / to / towards\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "direct a finger, object, or attention",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-7864e83892-reply-to",
+        "word":  "reply to",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "answer a person or message",
+        "keywords":  [
+                         "answer",
+                         "person",
+                         "message"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027reply to\u0027 means: answer a person or message",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027reply to\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "answer a person or message",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-3679775b87-say-something-about",
+        "word":  "say something about",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "express an idea concerning a topic",
+        "keywords":  [
+                         "express",
+                         "concerning",
+                         "topic"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027say something about\u0027 means: express an idea concerning a topic",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027say something about\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "express an idea concerning a topic",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    },
+    {
+        "id":  "sg-fd7b0e5ff5-talk-to",
+        "word":  "talk to",
+        "pos":  "phrase",
+        "unit":  "Unit 4",
+        "source":  "Study guide: Expressions, collocations, and verb–preposition patterns",
+        "meaning":  "speak with a person",
+        "keywords":  [
+                         "speak",
+                         "person"
+                     ],
+        "b2Dialogue":  [
+                           {
+                               "text":  "In this context, \u0027talk to\u0027 means: speak with a person",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "That\u0027s a useful expression from Unit 4.",
+                               "speaker":  "Karim"
+                           }
+                       ],
+        "b1Dialogue":  [
+                           {
+                               "text":  "What does \u0027talk to\u0027 mean?",
+                               "speaker":  "Nadia"
+                           },
+                           {
+                               "text":  "speak with a person",
+                               "speaker":  "Karim"
+                           }
+                       ]
+    }
+]

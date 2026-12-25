@@ -1,0 +1,398 @@
+[
+  {
+    "id": "up-u2-1",
+    "word": "transmit",
+    "pos": "v",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2 / Al-Noby 2025",
+    "meaning": "Send out or pass on a signal, message, sound, or information.",
+    "keywords": [
+      "send",
+      "broadcast",
+      "signal"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "The old transmitter can transmit a signal across the valley."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Bell's invention changed communication forever."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Radios transmit sound."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Yes, over long distances."
+      }
+    ]
+  },
+  {
+    "id": "up-u2-2",
+    "word": "run out of",
+    "pos": "phrasal verb",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2 / Al-Noby 2025",
+    "meaning": "Use all of a supply so that none remains.",
+    "keywords": [
+      "finish",
+      "exhaust",
+      "deplete"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "The power supply is low; we may run out of batteries."
+      },
+      {
+        "speaker": "Omar",
+        "text": "Let's bring spares."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "We ran out of milk."
+      },
+      {
+        "speaker": "Omar",
+        "text": "I'll buy some."
+      }
+    ]
+  },
+  {
+    "id": "up-u2-3",
+    "word": "resume",
+    "pos": "v",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2 / Al-Noby 2025",
+    "meaning": "Start again after a pause or interruption.",
+    "keywords": [
+      "continue",
+      "restart",
+      "proceed"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "The class stopped during the alarm and resumed ten minutes later."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Everyone focused quickly."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "We will resume the game soon."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Good, I am ready."
+      }
+    ]
+  },
+  {
+    "id": "up-u2-4",
+    "word": "persistent",
+    "pos": "adj",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2 / Al-Noby 2025",
+    "meaning": "Continuing despite difficulty; not giving up.",
+    "keywords": [
+      "determined",
+      "steady",
+      "tenacious"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "Persistent effort is what turns ideas into inventions."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Bell never gave up on his experiments."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "He is very persistent."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "He keeps trying."
+      }
+    ]
+  },
+  {
+    "id": "up-u2-5",
+    "word": "stubborn",
+    "pos": "adj",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2 / Al-Noby 2025",
+    "meaning": "Unwilling to change an opinion or follow advice.",
+    "keywords": [
+      "obstinate",
+      "headstrong",
+      "firm"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "He can be stubborn and refuses to listen to advice."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "Sometimes flexibility helps."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "Don't be so stubborn."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "Okay, I'll listen."
+      }
+    ]
+  },
+  {
+    "id": "up-u2-6",
+    "word": "intrigued",
+    "pos": "adj",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2 / Al-Noby 2025",
+    "meaning": "Very interested and wanting to know more.",
+    "keywords": [
+      "curious",
+      "fascinated",
+      "interested"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "The student was intrigued by the strange machine."
+      },
+      {
+        "speaker": "Rami",
+        "text": "She asked ten questions about how it worked."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "I am intrigued by this story."
+      },
+      {
+        "speaker": "Rami",
+        "text": "Me too, let's read more."
+      }
+    ]
+  },
+  {
+    "id": "up-u2-7",
+    "word": "proactive",
+    "pos": "adj",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2",
+    "meaning": "Taking action to cause or prepare for change instead of only reacting.",
+    "keywords": [
+      "active",
+      "initiative",
+      "forward"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "Being proactive helps you solve problems before they grow."
+      },
+      {
+        "speaker": "Ali",
+        "text": "Planning ahead saves time."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "Be proactive about your studies."
+      },
+      {
+        "speaker": "Ali",
+        "text": "I will start early."
+      }
+    ]
+  },
+  {
+    "id": "up-u2-8",
+    "word": "take for granted",
+    "pos": "idiom",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2",
+    "meaning": "Assume something is true or will always be available without appreciating it.",
+    "keywords": [
+      "assume",
+      "undervalue",
+      "expect"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "Don't take clean water for granted; it is scarce in many places."
+      },
+      {
+        "speaker": "Fady",
+        "text": "We should use it carefully."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "Don't take your friends for granted."
+      },
+      {
+        "speaker": "Fady",
+        "text": "I appreciate them."
+      }
+    ]
+  },
+  {
+    "id": "up-u2-9",
+    "word": "concentrate on",
+    "pos": "phrase",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2",
+    "meaning": "Give all your attention to something.",
+    "keywords": [
+      "focus",
+      "attend",
+      "study"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Heba",
+        "text": "I need to concentrate on my revision tonight."
+      },
+      {
+        "speaker": "Sami",
+        "text": "Turn off your phone notifications."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Heba",
+        "text": "Concentrate on the road."
+      },
+      {
+        "speaker": "Sami",
+        "text": "I am watching carefully."
+      }
+    ]
+  },
+  {
+    "id": "up-u2-10",
+    "word": "come up with",
+    "pos": "phrasal verb",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2",
+    "meaning": "Think of or produce an idea or solution.",
+    "keywords": [
+      "invent",
+      "propose",
+      "create"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Lina",
+        "text": "The teacher asked the group to come up with a solution."
+      },
+      {
+        "speaker": "Tarek",
+        "text": "They brainstormed three ideas."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Lina",
+        "text": "Can you come up with a plan?"
+      },
+      {
+        "speaker": "Tarek",
+        "text": "Let me think."
+      }
+    ]
+  },
+  {
+    "id": "up-u2-11",
+    "word": "as different as chalk and cheese",
+    "pos": "idiom",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2 / My Tutor",
+    "meaning": "Completely different from each other.",
+    "keywords": [
+      "opposite",
+      "unlike",
+      "distinct"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Sara",
+        "text": "The twins look alike, but their personalities are as different as chalk and cheese."
+      },
+      {
+        "speaker": "Adel",
+        "text": "One is quiet and the other is talkative."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Sara",
+        "text": "They are as different as chalk and cheese."
+      },
+      {
+        "speaker": "Adel",
+        "text": "Yes, totally different."
+      }
+    ]
+  },
+  {
+    "id": "up-u2-12",
+    "word": "unforgettable",
+    "pos": "adj",
+    "unit": "Unit 2",
+    "source": "Upstream B2 U2",
+    "meaning": "Impossible to forget because it is memorable.",
+    "keywords": [
+      "memorable",
+      "lasting",
+      "remarkable"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Maya",
+        "text": "We found the new biography unforgettable."
+      },
+      {
+        "speaker": "Omar",
+        "text": "I couldn't stop reading it."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Maya",
+        "text": "The trip was unforgettable."
+      },
+      {
+        "speaker": "Omar",
+        "text": "I will always remember it."
+      }
+    ]
+  }
+]

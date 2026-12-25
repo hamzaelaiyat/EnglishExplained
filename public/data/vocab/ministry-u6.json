@@ -1,0 +1,200 @@
+[
+  {
+    "id": "min-u6-1",
+    "word": "networking",
+    "pos": "n",
+    "unit": "Unit 6",
+    "source": "Ministry G10 U6",
+    "meaning": "Building and maintaining professional relationships.",
+    "keywords": [
+      "connections",
+      "contacts",
+      "career"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Networking can reveal job opportunities that aren't advertised."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Attend industry events when you can."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Networking helps you find jobs."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Talk to people in your field."
+      }
+    ]
+  },
+  {
+    "id": "min-u6-2",
+    "word": "digital footprint",
+    "pos": "n phrase",
+    "unit": "Unit 6",
+    "source": "Ministry G10 U6",
+    "meaning": "Data and impressions a person leaves online.",
+    "keywords": [
+      "online",
+      "profile",
+      "reputation"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "Employers often check a candidate's digital footprint."
+      },
+      {
+        "speaker": "Omar",
+        "text": "Keep your online presence professional."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "Watch your digital footprint."
+      },
+      {
+        "speaker": "Omar",
+        "text": "Post carefully online."
+      }
+    ]
+  },
+  {
+    "id": "min-u6-3",
+    "word": "polished",
+    "pos": "adj",
+    "unit": "Unit 6",
+    "source": "Ministry G10 U6",
+    "meaning": "Carefully improved to look professional and effective.",
+    "keywords": [
+      "refined",
+      "clean",
+      "professional"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "Submit a polished resume tailored to the role."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Check for any spelling errors first."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "Your CV looks very polished."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Thank you, I edited it twice."
+      }
+    ]
+  },
+  {
+    "id": "min-u6-4",
+    "word": "make or break",
+    "pos": "idiom",
+    "unit": "Unit 6",
+    "source": "Ministry G10 U6",
+    "meaning": "Determine success or failure.",
+    "keywords": [
+      "decide",
+      "critical",
+      "crucial"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "A first impression can make or break an interview."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Arrive on time and prepare well."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "This test could make or break my grade."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Study hard!"
+      }
+    ]
+  },
+  {
+    "id": "min-u6-5",
+    "word": "stakeholder",
+    "pos": "n",
+    "unit": "Unit 6",
+    "source": "Ministry G10 U6",
+    "meaning": "Person or group affected by or interested in a project.",
+    "keywords": [
+      "partner",
+      "client",
+      "team"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "The team consulted all stakeholders before launching the plan."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "Everyone's feedback mattered."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "We need to inform the stakeholders."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "I will send an email."
+      }
+    ]
+  },
+  {
+    "id": "min-u6-6",
+    "word": "self-reflection",
+    "pos": "n",
+    "unit": "Unit 6",
+    "source": "Ministry G10 U6",
+    "meaning": "Careful thought about one's own strengths, interests, and experience.",
+    "keywords": [
+      "thinking",
+      "awareness",
+      "review"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "Self-reflection clarifies your long-term career goals."
+      },
+      {
+        "speaker": "Rami",
+        "text": "It helps you choose the right path."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "Take time for self-reflection."
+      },
+      {
+        "speaker": "Rami",
+        "text": "It helps you grow."
+      }
+    ]
+  }
+]

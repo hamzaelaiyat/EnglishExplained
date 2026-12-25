@@ -1,0 +1,662 @@
+[
+  {
+    "id": "up-u1-1",
+    "word": "landscape",
+    "pos": "n",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1 / Al-Noby 2025",
+    "meaning": "Visible features across a large area of land, especially countryside.",
+    "keywords": [
+      "countryside",
+      "scenery",
+      "terrain"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "The desert landscape changes dramatically beyond the village."
+      },
+      {
+        "speaker": "Karim",
+        "text": "Yes, the cliffs and valleys look timeless."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Look at the green landscape."
+      },
+      {
+        "speaker": "Karim",
+        "text": "It is very peaceful here."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-2",
+    "word": "shrink",
+    "pos": "v",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1 / Al-Noby 2025",
+    "meaning": "Become smaller in size or amount (shrink, shrank, shrunk).",
+    "keywords": [
+      "smaller",
+      "reduce",
+      "contract"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "The lake has shrunk after a long dry season."
+      },
+      {
+        "speaker": "Omar",
+        "text": "We need better water conservation."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Layla",
+        "text": "The river will shrink in summer."
+      },
+      {
+        "speaker": "Omar",
+        "text": "Yes, there is less rain."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-3",
+    "word": "iconic",
+    "pos": "adj",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1 / Al-Noby 2025",
+    "meaning": "Very famous or strongly associated with a place or person.",
+    "keywords": [
+      "famous",
+      "landmark",
+      "symbolic"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "The pyramids are iconic landmarks of ancient Egypt."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Visitors recognise them immediately."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "This bridge is an iconic site."
+      },
+      {
+        "speaker": "Hana",
+        "text": "Everyone takes photos of it."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-4",
+    "word": "habitat",
+    "pos": "n",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1 / Al-Noby 2025",
+    "meaning": "Natural home of a plant or animal.",
+    "keywords": [
+      "environment",
+      "home",
+      "wildlife"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "Wetlands are a vital habitat for migrating birds."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "Protecting them keeps the ecosystem balanced."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "The forest is a habitat for deer."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "We must protect it."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-5",
+    "word": "safeguard",
+    "pos": "v",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1 / Al-Noby 2025",
+    "meaning": "Protect from harm; keep safe.",
+    "keywords": [
+      "protect",
+      "defend",
+      "preserve"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "The new law safeguards ancient archaeological sites."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "That prevents illegal excavation."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "Rules safeguard the old castle."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "Good, it stays safe."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-6",
+    "word": "indigenous",
+    "pos": "adj",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1 / Al-Noby 2025",
+    "meaning": "Native to a place, especially people, plants, and culture.",
+    "keywords": [
+      "native",
+      "local",
+      "original"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "Indigenous communities have preserved these crafts for centuries."
+      },
+      {
+        "speaker": "Rami",
+        "text": "Their knowledge of the land is remarkable."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "These plants are indigenous here."
+      },
+      {
+        "speaker": "Rami",
+        "text": "They grow naturally."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-7",
+    "word": "viable",
+    "pos": "adj",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1 / Al-Noby 2025",
+    "meaning": "Able to survive or work successfully.",
+    "keywords": [
+      "workable",
+      "feasible",
+      "practical"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "The restoration plan must be financially viable."
+      },
+      {
+        "speaker": "Ali",
+        "text": "Otherwise, we cannot maintain it long-term."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "Is this plan viable?"
+      },
+      {
+        "speaker": "Ali",
+        "text": "Yes, it can work well."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-8",
+    "word": "intact",
+    "pos": "adj",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1 / Al-Noby 2025",
+    "meaning": "Whole and not damaged, broken, or spoiled.",
+    "keywords": [
+      "unbroken",
+      "complete",
+      "undamaged"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "The stone inscription remained intact despite the sandstorms."
+      },
+      {
+        "speaker": "Fady",
+        "text": "Historians can still read every word."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "The old wall is still intact."
+      },
+      {
+        "speaker": "Fady",
+        "text": "Nothing is broken."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-9",
+    "word": "endure",
+    "pos": "v",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1 / Al-Noby 2025",
+    "meaning": "Bear difficulty; continue to exist or last.",
+    "keywords": [
+      "last",
+      "survive",
+      "tolerate"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Heba",
+        "text": "The stone bridge has endured for centuries."
+      },
+      {
+        "speaker": "Sami",
+        "text": "Its builders chose durable materials."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Heba",
+        "text": "Good friendships endure."
+      },
+      {
+        "speaker": "Sami",
+        "text": "They last a long time."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-10",
+    "word": "outskirts",
+    "pos": "plural n",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1 / Companion",
+    "meaning": "Areas at the edge of a town or city.",
+    "keywords": [
+      "edge",
+      "suburbs",
+      "border"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Lina",
+        "text": "They bought a quiet house on the outskirts of Cairo."
+      },
+      {
+        "speaker": "Tarek",
+        "text": "It is away from the city traffic."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Lina",
+        "text": "We live on the outskirts."
+      },
+      {
+        "speaker": "Tarek",
+        "text": "It is quiet there."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-11",
+    "word": "spacious",
+    "pos": "adj",
+    "unit": "Unit 1",
+    "source": "Upstream Companion U1",
+    "meaning": "Large, with plenty of room (opposite: cramped).",
+    "keywords": [
+      "roomy",
+      "large",
+      "wide"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Sara",
+        "text": "The living room is bright and spacious."
+      },
+      {
+        "speaker": "Adel",
+        "text": "There is plenty of space for everyone."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Sara",
+        "text": "Our new flat is spacious."
+      },
+      {
+        "speaker": "Adel",
+        "text": "It feels very big."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-12",
+    "word": "impractical",
+    "pos": "adj",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1",
+    "meaning": "Not sensible or easy to use in practice.",
+    "keywords": [
+      "unrealistic",
+      "inconvenient",
+      "unusable"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Maya",
+        "text": "A white carpet in the hallway is impractical."
+      },
+      {
+        "speaker": "Omar",
+        "text": "It would get dirty immediately."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Maya",
+        "text": "High heels are impractical for hiking."
+      },
+      {
+        "speaker": "Omar",
+        "text": "Wear boots instead."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-13",
+    "word": "redecorate",
+    "pos": "v",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1",
+    "meaning": "Renew or change the decoration of a room or building.",
+    "keywords": [
+      "renovate",
+      "paint",
+      "refresh"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "We plan to redecorate the kitchen this summer."
+      },
+      {
+        "speaker": "Karim",
+        "text": "New paint will brighten the whole room."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nadia",
+        "text": "Let's redecorate the bedroom."
+      },
+      {
+        "speaker": "Karim",
+        "text": "I will buy blue paint."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-14",
+    "word": "double glazing",
+    "pos": "n",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1",
+    "meaning": "Two panes of glass with a space between, often for insulation.",
+    "keywords": [
+      "windows",
+      "insulation",
+      "glass"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "Double glazing keeps street noise out of the flat."
+      },
+      {
+        "speaker": "Hana",
+        "text": "It also saves energy in winter."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Tariq",
+        "text": "Our windows have double glazing."
+      },
+      {
+        "speaker": "Hana",
+        "text": "The room is very quiet."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-15",
+    "word": "evict",
+    "pos": "v",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1 / Companion",
+    "meaning": "Force someone to leave a property, usually legally.",
+    "keywords": [
+      "expel",
+      "remove",
+      "eject"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "The landlord cannot evict tenants without proper notice."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "The law protects renters."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Salma",
+        "text": "They will evict him if he doesn't pay."
+      },
+      {
+        "speaker": "Youssef",
+        "text": "He needs to pay rent."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-16",
+    "word": "convert into",
+    "pos": "v phrase",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1",
+    "meaning": "Change to a different form or use.",
+    "keywords": [
+      "transform",
+      "adapt",
+      "turn into"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "They converted the old barn into a cosy guesthouse."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "It kept its original wooden beams."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Amira",
+        "text": "We can convert this room into a study."
+      },
+      {
+        "speaker": "Ziad",
+        "text": "Good idea."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-17",
+    "word": "fully furnished",
+    "pos": "adj phrase",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1",
+    "meaning": "Supplied with all necessary furniture.",
+    "keywords": [
+      "equipped",
+      "ready",
+      "decorated"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "The apartment is fully furnished, so we can move in today."
+      },
+      {
+        "speaker": "Rami",
+        "text": "We only need to bring our clothes."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Dina",
+        "text": "Is the flat fully furnished?"
+      },
+      {
+        "speaker": "Rami",
+        "text": "Yes, it has a bed and sofa."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-18",
+    "word": "power cut",
+    "pos": "n phrase",
+    "unit": "Unit 1",
+    "source": "Upstream B2 U1",
+    "meaning": "Temporary interruption of electricity.",
+    "keywords": [
+      "blackout",
+      "outage",
+      "electricity"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "We had a sudden power cut during the storm."
+      },
+      {
+        "speaker": "Ali",
+        "text": "Luckily, we had a torch ready."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Mona",
+        "text": "There was a power cut last night."
+      },
+      {
+        "speaker": "Ali",
+        "text": "The lights went out."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-19",
+    "word": "once in a blue moon",
+    "pos": "idiom",
+    "unit": "Unit 1",
+    "source": "Upstream My Tutor U1",
+    "meaning": "Very rarely; almost never.",
+    "keywords": [
+      "rarely",
+      "seldom",
+      "infrequently"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "My cousin lives abroad, so I see her once in a blue moon."
+      },
+      {
+        "speaker": "Fady",
+        "text": "Video calls help you stay in touch."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Nour",
+        "text": "I eat fast food once in a blue moon."
+      },
+      {
+        "speaker": "Fady",
+        "text": "That is healthy."
+      }
+    ]
+  },
+  {
+    "id": "up-u1-20",
+    "word": "clear the air",
+    "pos": "idiom",
+    "unit": "Unit 1",
+    "source": "Upstream My Tutor U1",
+    "meaning": "Resolve tension or a misunderstanding by talking openly.",
+    "keywords": [
+      "resolve",
+      "talk",
+      "reconcile"
+    ],
+    "b2Dialogue": [
+      {
+        "speaker": "Heba",
+        "text": "They had a quiet chat to clear the air after the argument."
+      },
+      {
+        "speaker": "Sami",
+        "text": "Now they are working together again."
+      }
+    ],
+    "b1Dialogue": [
+      {
+        "speaker": "Heba",
+        "text": "Let's talk and clear the air."
+      },
+      {
+        "speaker": "Sami",
+        "text": "Yes, I want us to be friends."
+      }
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+rules_version = '2';
+
+// ===============================================================
+// App: "The English, Explained" (G10 B2 English study app)
+// Per-user settings, accessibility, and study progress (owner-only)
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function hasOnlyAllowedFields(data, allowedFields) {
+      return data.keys().hasOnly(allowedFields);
+    }
+
+    function hasRequiredFields(data, requiredFields) {
+      return data.keys().hasAll(requiredFields);
+    }
+
+    function isValidOptionalString(data, field, minLen, maxLen) {
+      return !(field in data) ||
+        (data[field] is string &&
+          data[field].size() >= minLen &&
+          data[field].size() <= maxLen);
+    }
+
+    function isValidProgress(progress) {
+      return progress is map &&
+        progress.size() <= 5000 &&
+        progress.values().hasOnly(['learned', 'weak']);
+    }
+
+    function isValidBookmarks(bookmarks) {
+      return bookmarks is list &&
+        bookmarks.size() <= 500 &&
+        (bookmarks.size() == 0 ||
+          (bookmarks[0] is string &&
+            bookmarks[0].size() >= 1 &&
+            bookmarks[0].size() <= 100));
+    }
+
+    function isValidQuizScore(quizScore) {
+      return quizScore is map &&
+        quizScore.keys().hasAll(['correct', 'total']) &&
+        quizScore.keys().hasOnly(['correct', 'total']) &&
+        quizScore.correct is int &&
+        quizScore.correct >= 0 &&
+        quizScore.correct <= 1000000 &&
+        quizScore.total is int &&
+        quizScore.total >= 0 &&
+        quizScore.total <= 1000000 &&
+        quizScore.correct <= quizScore.total;
+    }
+
+    function isValidUser(data) {
+      let allowedKeys = [
+        'displayName',
+        'theme',
+        'fontSize',
+        'accent',
+        'cloudMotion',
+        'highContrast',
+        'reducedMotion',
+        'wideSpacing',
+        'focusRings',
+        'progress',
+        'bookmarks',
+        'quizScore',
+        'updatedAt'
+      ];
+      let requiredKeys = ['theme', 'fontSize', 'accent', 'cloudMotion'];
+
+      return hasOnlyAllowedFields(data, allowedKeys) &&
+        hasRequiredFields(data, requiredKeys) &&
+        isValidOptionalString(data, 'displayName', 1, 60) &&
+        data.theme is string &&
+        data.theme in ['light', 'dark', 'auto'] &&
+        data.fontSize is string &&
+        data.fontSize in ['sm', 'md', 'lg'] &&
+        data.accent is string &&
+        data.accent in ['lavender', 'sky', 'sage'] &&
+        data.cloudMotion is bool &&
+        (!('highContrast' in data) || data.highContrast is bool) &&
+        (!('reducedMotion' in data) || data.reducedMotion is bool) &&
+        (!('wideSpacing' in data) || data.wideSpacing is bool) &&
+        (!('focusRings' in data) || data.focusRings is bool) &&
+        (!('progress' in data) || isValidProgress(data.progress)) &&
+        (!('bookmarks' in data) || isValidBookmarks(data.bookmarks)) &&
+        (!('quizScore' in data) || isValidQuizScore(data.quizScore)) &&
+        (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId) && isValidUser(request.resource.data);
+      allow update: if isOwner(userId) && isValidUser(request.resource.data);
+      allow delete: if isOwner(userId);
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
