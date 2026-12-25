@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
+import Link from "next/link";
 
 function isMobileDevice(): boolean {
   if (typeof window === "undefined") return false;
@@ -14,7 +15,8 @@ export function DesktopOnlyGate({ children }: { children: ReactNode }) {
   const [blocked, setBlocked] = useState(false);
 
   useEffect(() => {
-    const check = () => setBlocked(isMobileDevice());
+    const check = () =>
+      setBlocked(isMobileDevice() && window.location.pathname !== "/mobile");
     check();
     window.addEventListener("resize", check);
     return () => window.removeEventListener("resize", check);
@@ -28,9 +30,15 @@ export function DesktopOnlyGate({ children }: { children: ReactNode }) {
             Desktop Only
           </h1>
           <p className="text-sm leading-relaxed text-[var(--ink-soft)]">
-            This study guide is not available on phones. Please open it on a
-            laptop or desktop computer.
+            The interactive study guide is designed for computers. You can
+            still read the study material in the static phone-friendly version.
           </p>
+          <Link
+            href="/mobile"
+            className="mt-6 inline-flex min-h-11 items-center justify-center rounded-full bg-[var(--accent-deep)] px-5 text-sm font-semibold text-white no-underline"
+          >
+            Open the static study guide
+          </Link>
         </div>
       </main>
     );

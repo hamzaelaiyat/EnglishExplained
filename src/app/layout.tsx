@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { PreferencesProvider } from "@/components/PreferencesProvider";
 import { DesktopOnlyGate } from "@/components/DesktopOnlyGate";
 import { WordLookupProvider } from "@/components/WordLookupProvider";
@@ -31,6 +32,7 @@ export default function RootLayout({
             <WordLookupProvider>{children}</WordLookupProvider>
           </DesktopOnlyGate>
         </PreferencesProvider>
+        <Analytics />
       </body>
     </html>
   );
