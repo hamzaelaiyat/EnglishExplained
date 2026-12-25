@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 function isMobileDevice(): boolean {
   if (typeof window === "undefined") return false;
@@ -13,14 +14,15 @@ function isMobileDevice(): boolean {
 
 export function DesktopOnlyGate({ children }: { children: ReactNode }) {
   const [blocked, setBlocked] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const check = () =>
-      setBlocked(isMobileDevice() && window.location.pathname !== "/mobile");
+      setBlocked(isMobileDevice() && pathname !== "/mobile");
     check();
     window.addEventListener("resize", check);
     return () => window.removeEventListener("resize", check);
-  }, []);
+  }, [pathname]);
 
   if (blocked) {
     return (

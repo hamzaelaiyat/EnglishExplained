@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import vocabManifest from "../../../public/data/vocab/manifest.json";
@@ -122,7 +121,6 @@ export default async function MobileStudyPage() {
           <h1 className="font-serif-editorial text-3xl font-semibold">The English, Explained</h1>
           <p className="mx-auto mt-3 max-w-xl text-sm leading-6 text-[var(--ink-soft)]">Read the complete study guide on your phone. This version includes the full vocabulary library and all reading content. Quizzes, saved progress, and other interactive tools are available on a computer.</p>
           <p className="mt-2 text-xs text-[var(--ink-faint)]">{vocab.length} vocabulary entries · {grammar.length} grammar topics · {practice.length} practice questions</p>
-          <Link href="/" className="mt-5 inline-flex min-h-11 items-center rounded-full border border-[var(--accent-border)] px-4 text-sm font-semibold text-[var(--accent-deep)] no-underline">Back to computer version</Link>
         </header>
 
         <section className="space-y-4" aria-labelledby="vocabulary-heading">
