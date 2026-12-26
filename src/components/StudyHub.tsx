@@ -88,35 +88,58 @@ export function StudyHub({
   }, []);
 
   const [srs, setSrs] = useState<SrsMap>(() => loadLocalSrs());
-  const [bannerUrl, setBannerUrl] = useState<string>("");
+  const [avatarUrl, setAvatarUrl] = useState<string>("");
 
   useEffect(() => {
     try {
-      const savedBanner = window.localStorage.getItem("tee_banner_v1");
-      if (savedBanner) setBannerUrl(savedBanner);
+      const savedAvatar = window.localStorage.getItem("tee_profile_avatar_v1");
+      if (savedAvatar) setAvatarUrl(savedAvatar);
     } catch {}
   }, []);
 
-  function handleBannerUpload(e: React.ChangeEvent<HTMLInputElement>) {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      const dataUrl = typeof reader.result === "string" ? reader.result : "";
-      if (!dataUrl) return;
-      setBannerUrl(dataUrl);
-      try {
-        window.localStorage.setItem("tee_banner_v1", dataUrl);
-      } catch {}
-    };
-    reader.readAsDataURL(file);
-  }
+  function exportProgressImage() {
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 540;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
 
-  function clearBanner() {
-    setBannerUrl("");
-    try {
-      window.localStorage.removeItem("tee_banner_v1");
-    } catch {}
+    ctx.fillStyle = "#faf9f6";
+    ctx.fillRect(0, 0, 1080, 540);
+    ctx.strokeStyle = "#c7d2fe";
+    ctx.lineWidth = 4;
+    ctx.strokeRect(28, 28, 1024, 484);
+
+    ctx.fillStyle = "#4f46e5";
+    ctx.font = "bold 20px system-ui, sans-serif";
+    ctx.fillText("THE ENGLISH, EXPLAINED · STUDY PROGRESS", 72, 92);
+
+    ctx.fillStyle = "#0f172a";
+    ctx.font = "bold 42px Georgia, serif";
+    ctx.fillText(displayName || "Student", 72, 152);
+
+    ctx.fillStyle = "#059669";
+    ctx.font = "bold 64px system-ui, sans-serif";
+    ctx.fillText(`${learnedCount}`, 72, 270);
+    ctx.fillStyle = "#475569";
+    ctx.font = "22px system-ui, sans-serif";
+    ctx.fillText("Learned Words", 72, 308);
+
+    ctx.fillStyle = "#e11d48";
+    ctx.font = "bold 64px system-ui, sans-serif";
+    ctx.fillText(`${weakCount}`, 360, 270);
+    ctx.fillStyle = "#475569";
+    ctx.font = "22px system-ui, sans-serif";
+    ctx.fillText("Weak Words", 360, 308);
+
+    ctx.fillStyle = "#64748b";
+    ctx.font = "18px system-ui, sans-serif";
+    ctx.fillText(`the-english-explained.vercel.app · ${new Date().toLocaleDateString()}`, 72, 456);
+
+    const a = document.createElement("a");
+    a.href = canvas.toDataURL("image/png");
+    a.download = "english-explained-progress.png";
+    a.click();
   }
 
   function handleSrsReview(id: string, quality: 1 | 3 | 5) {
@@ -141,35 +164,58 @@ export function StudyHub({
     const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (prefersReduced) {
       const [srs, setSrs] = useState<SrsMap>(() => loadLocalSrs());
-  const [bannerUrl, setBannerUrl] = useState<string>("");
+  const [avatarUrl, setAvatarUrl] = useState<string>("");
 
   useEffect(() => {
     try {
-      const savedBanner = window.localStorage.getItem("tee_banner_v1");
-      if (savedBanner) setBannerUrl(savedBanner);
+      const savedAvatar = window.localStorage.getItem("tee_profile_avatar_v1");
+      if (savedAvatar) setAvatarUrl(savedAvatar);
     } catch {}
   }, []);
 
-  function handleBannerUpload(e: React.ChangeEvent<HTMLInputElement>) {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      const dataUrl = typeof reader.result === "string" ? reader.result : "";
-      if (!dataUrl) return;
-      setBannerUrl(dataUrl);
-      try {
-        window.localStorage.setItem("tee_banner_v1", dataUrl);
-      } catch {}
-    };
-    reader.readAsDataURL(file);
-  }
+  function exportProgressImage() {
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 540;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
 
-  function clearBanner() {
-    setBannerUrl("");
-    try {
-      window.localStorage.removeItem("tee_banner_v1");
-    } catch {}
+    ctx.fillStyle = "#faf9f6";
+    ctx.fillRect(0, 0, 1080, 540);
+    ctx.strokeStyle = "#c7d2fe";
+    ctx.lineWidth = 4;
+    ctx.strokeRect(28, 28, 1024, 484);
+
+    ctx.fillStyle = "#4f46e5";
+    ctx.font = "bold 20px system-ui, sans-serif";
+    ctx.fillText("THE ENGLISH, EXPLAINED · STUDY PROGRESS", 72, 92);
+
+    ctx.fillStyle = "#0f172a";
+    ctx.font = "bold 42px Georgia, serif";
+    ctx.fillText(displayName || "Student", 72, 152);
+
+    ctx.fillStyle = "#059669";
+    ctx.font = "bold 64px system-ui, sans-serif";
+    ctx.fillText(`${learnedCount}`, 72, 270);
+    ctx.fillStyle = "#475569";
+    ctx.font = "22px system-ui, sans-serif";
+    ctx.fillText("Learned Words", 72, 308);
+
+    ctx.fillStyle = "#e11d48";
+    ctx.font = "bold 64px system-ui, sans-serif";
+    ctx.fillText(`${weakCount}`, 360, 270);
+    ctx.fillStyle = "#475569";
+    ctx.font = "22px system-ui, sans-serif";
+    ctx.fillText("Weak Words", 360, 308);
+
+    ctx.fillStyle = "#64748b";
+    ctx.font = "18px system-ui, sans-serif";
+    ctx.fillText(`the-english-explained.vercel.app · ${new Date().toLocaleDateString()}`, 72, 456);
+
+    const a = document.createElement("a");
+    a.href = canvas.toDataURL("image/png");
+    a.download = "english-explained-progress.png";
+    a.click();
   }
 
   function handleSrsReview(id: string, quality: 1 | 3 | 5) {
@@ -288,7 +334,15 @@ export function StudyHub({
           href="/account"
           className="inline-flex items-center gap-1.5 rounded-full border border-[var(--accent-border)] bg-[var(--accent-soft)] px-3 py-1.5 text-xs font-semibold text-[var(--accent-deep)] no-underline transition hover:opacity-90"
         >
-          <UserCircleIcon className="h-3.5 w-3.5" />
+          {avatarUrl ? (
+            <img
+              src={avatarUrl}
+              alt=""
+              className="h-4 w-4 rounded-full object-cover"
+            />
+          ) : (
+            <UserCircleIcon className="h-3.5 w-3.5" />
+          )}
           <span>{displayName ? displayName : "Account"}</span>
         </Link>
       </header>
@@ -354,34 +408,6 @@ export function StudyHub({
             Experience the real English,{" "}
             <em className="italic text-[var(--accent-deep)]">where every word lives in context.</em>
           </p>
-
-          <div className="mt-5 flex flex-col items-center gap-3">
-            {bannerUrl && (
-              <div className="relative w-full max-w-[640px] overflow-hidden rounded-2xl border border-[var(--hairline)] shadow-sm">
-                <img src={bannerUrl} alt="Custom study banner" className="max-h-48 w-full object-cover" />
-              </div>
-            )}
-            <div className="flex items-center gap-2">
-              <label className="cursor-pointer rounded-full border border-[var(--hairline)] bg-[var(--card-bg)] px-3.5 py-1.5 text-xs font-medium text-[var(--ink-soft)] transition hover:border-[var(--accent-border)] hover:text-[var(--ink)]">
-                {bannerUrl ? "Change Banner / Image" : "Add Banner / Image"}
-                <input
-                  type="file"
-                  accept="image/*"
-                  onChange={handleBannerUpload}
-                  className="hidden"
-                />
-              </label>
-              {bannerUrl && (
-                <button
-                  type="button"
-                  onClick={clearBanner}
-                  className="cursor-pointer rounded-full border border-[var(--hairline)] bg-[var(--card-bg)] px-3 py-1.5 text-xs font-medium text-[var(--rose)] hover:bg-[var(--rose-soft)]"
-                >
-                  Remove
-                </button>
-              )}
-            </div>
-          </div>
         </div>
 
         <img
@@ -417,6 +443,13 @@ export function StudyHub({
               <CheckCircleIcon className="h-4 w-4 text-[var(--sage)]" />
               <strong>{learnedCount}</strong> learned
             </span>
+            <button
+              type="button"
+              onClick={exportProgressImage}
+              className="ml-auto cursor-pointer rounded-full border border-[var(--accent-border)] bg-[var(--accent-soft)] px-3 py-1 text-[11px] font-medium text-[var(--accent-deep)] hover:opacity-90"
+            >
+              Share Progress Image
+            </button>
             <span>
               <strong>{weakCount}</strong> weak
             </span>
