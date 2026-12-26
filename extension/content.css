@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+.hd-pill {
+  position: fixed;
+  z-index: 2147483646;
+  background: #ffffff;
+  border: 1px solid #c7d2fe;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+  color: #1e293b;
+}
+
+.hd-pill.hd-pinned {
+  border-color: #4f46e5;
+  box-shadow: 0 8px 28px rgba(79, 70, 229, 0.25);
+}
+
+.hd-pill-row {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.hd-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 5px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #4338ca;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.hd-btn:hover {
+  background: #eef2ff;
+}
+
+.hd-btn-muted {
+  color: #64748b;
+  font-weight: 500;
+  font-size: 11px;
+  padding: 5px 6px;
+}
+
+.hd-btn-muted:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.hd-bar-track {
+  height: 2px;
+  width: 100%;
+  background: #f1f5f9;
+}
+
+.hd-bar-fill {
+  height: 100%;
+  width: 0%;
+  background: #4f46e5;
+}
+
+.hd-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  background: rgba(15, 23, 42, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.hd-modal {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
+}
+
+.hd-modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.hd-modal-word {
+  margin: 0;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.hd-modal-phonetic {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.hd-pos {
+  display: inline-block;
+  background: #eef2ff;
+  color: #4338ca;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.hd-defs {
+  margin: 0 0 12px;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #334155;
+}

@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Hover Dictionary — The English, Explained",
+  "version": "1.0.0",
+  "description": "Activate a word to look up its definition and pronunciation, with per-session hide and site blacklist controls.",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://api.dictionaryapi.dev/*",
+    "https://freedictionaryapi.com/*",
+    "https://en.wikipedia.org/*"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "hover-dictionary@the-english-explained.local",
+      "strict_min_version": "109.0"
+    }
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Hover Dictionary Settings"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

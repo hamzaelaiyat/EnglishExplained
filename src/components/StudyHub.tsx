@@ -88,6 +88,36 @@ export function StudyHub({
   }, []);
 
   const [srs, setSrs] = useState<SrsMap>(() => loadLocalSrs());
+  const [bannerUrl, setBannerUrl] = useState<string>("");
+
+  useEffect(() => {
+    try {
+      const savedBanner = window.localStorage.getItem("tee_banner_v1");
+      if (savedBanner) setBannerUrl(savedBanner);
+    } catch {}
+  }, []);
+
+  function handleBannerUpload(e: React.ChangeEvent<HTMLInputElement>) {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const dataUrl = typeof reader.result === "string" ? reader.result : "";
+      if (!dataUrl) return;
+      setBannerUrl(dataUrl);
+      try {
+        window.localStorage.setItem("tee_banner_v1", dataUrl);
+      } catch {}
+    };
+    reader.readAsDataURL(file);
+  }
+
+  function clearBanner() {
+    setBannerUrl("");
+    try {
+      window.localStorage.removeItem("tee_banner_v1");
+    } catch {}
+  }
 
   function handleSrsReview(id: string, quality: 1 | 3 | 5) {
     setSrs((prev) => {
@@ -111,6 +141,36 @@ export function StudyHub({
     const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (prefersReduced) {
       const [srs, setSrs] = useState<SrsMap>(() => loadLocalSrs());
+  const [bannerUrl, setBannerUrl] = useState<string>("");
+
+  useEffect(() => {
+    try {
+      const savedBanner = window.localStorage.getItem("tee_banner_v1");
+      if (savedBanner) setBannerUrl(savedBanner);
+    } catch {}
+  }, []);
+
+  function handleBannerUpload(e: React.ChangeEvent<HTMLInputElement>) {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const dataUrl = typeof reader.result === "string" ? reader.result : "";
+      if (!dataUrl) return;
+      setBannerUrl(dataUrl);
+      try {
+        window.localStorage.setItem("tee_banner_v1", dataUrl);
+      } catch {}
+    };
+    reader.readAsDataURL(file);
+  }
+
+  function clearBanner() {
+    setBannerUrl("");
+    try {
+      window.localStorage.removeItem("tee_banner_v1");
+    } catch {}
+  }
 
   function handleSrsReview(id: string, quality: 1 | 3 | 5) {
     setSrs((prev) => {
@@ -294,6 +354,34 @@ export function StudyHub({
             Experience the real English,{" "}
             <em className="italic text-[var(--accent-deep)]">where every word lives in context.</em>
           </p>
+
+          <div className="mt-5 flex flex-col items-center gap-3">
+            {bannerUrl && (
+              <div className="relative w-full max-w-[640px] overflow-hidden rounded-2xl border border-[var(--hairline)] shadow-sm">
+                <img src={bannerUrl} alt="Custom study banner" className="max-h-48 w-full object-cover" />
+              </div>
+            )}
+            <div className="flex items-center gap-2">
+              <label className="cursor-pointer rounded-full border border-[var(--hairline)] bg-[var(--card-bg)] px-3.5 py-1.5 text-xs font-medium text-[var(--ink-soft)] transition hover:border-[var(--accent-border)] hover:text-[var(--ink)]">
+                {bannerUrl ? "Change Banner / Image" : "Add Banner / Image"}
+                <input
+                  type="file"
+                  accept="image/*"
+                  onChange={handleBannerUpload}
+                  className="hidden"
+                />
+              </label>
+              {bannerUrl && (
+                <button
+                  type="button"
+                  onClick={clearBanner}
+                  className="cursor-pointer rounded-full border border-[var(--hairline)] bg-[var(--card-bg)] px-3 py-1.5 text-xs font-medium text-[var(--rose)] hover:bg-[var(--rose-soft)]"
+                >
+                  Remove
+                </button>
+              )}
+            </div>
+          </div>
         </div>
 
         <img
