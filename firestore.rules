@@ -73,6 +73,8 @@ service cloud.firestore {
         'progress',
         'bookmarks',
         'quizScore',
+        'avatarUrl',
+        'profileBannerUrl',
         'updatedAt'
       ];
       let requiredKeys = ['theme', 'fontSize', 'accent', 'cloudMotion'];
@@ -80,6 +82,8 @@ service cloud.firestore {
       return hasOnlyAllowedFields(data, allowedKeys) &&
         hasRequiredFields(data, requiredKeys) &&
         isValidOptionalString(data, 'displayName', 1, 60) &&
+        isValidOptionalString(data, 'avatarUrl', 1, 350000) &&
+        isValidOptionalString(data, 'profileBannerUrl', 1, 350000) &&
         data.theme is string &&
         data.theme in ['light', 'dark', 'auto'] &&
         data.fontSize is string &&

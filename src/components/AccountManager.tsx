@@ -128,24 +128,37 @@ export function AccountManager() {
   ) {
     const file = e.target.files?.[0];
     if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      const dataUrl = typeof reader.result === "string" ? reader.result : "";
-      if (!dataUrl) return;
+    const isAvatar = key === "tee_profile_avatar_v1";
+    const maxW = isAvatar ? 256 : 960;
+    const maxH = isAvatar ? 256 : 320;
+    const img = new Image();
+    const objectUrl = URL.createObjectURL(file);
+    img.onload = () => {
+      URL.revokeObjectURL(objectUrl);
+      const scale = Math.min(1, maxW / img.width, maxH / img.height);
+      const w = Math.max(1, Math.round(img.width * scale));
+      const h = Math.max(1, Math.round(img.height * scale));
+      const canvas = document.createElement("canvas");
+      canvas.width = w;
+      canvas.height = h;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+      ctx.drawImage(img, 0, 0, w, h);
+      const dataUrl = canvas.toDataURL("image/jpeg", 0.8);
       setter(dataUrl);
       try {
         window.localStorage.setItem(key, dataUrl);
         if (user) {
           const services = getFirebaseServices();
           if (services) {
-            const field = key === "tee_profile_avatar_v1" ? "avatarUrl" : "profileBannerUrl";
+            const field = isAvatar ? "avatarUrl" : "profileBannerUrl";
             void setDoc(doc(services.db, "users", user.uid), { [field]: dataUrl }, { merge: true });
           }
         }
         setStatusMsg(`${label} saved${user ? " to Firebase" : ""}.`);
       } catch {}
     };
-    reader.readAsDataURL(file);
+    img.src = objectUrl;
   }
   const [showcaseIdx, setShowcaseIdx] = useState(0);
   const firebaseReady = isFirebaseConfigured();

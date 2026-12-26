@@ -33,7 +33,7 @@ const securityHeaders = [
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com data:",
       "img-src 'self' data: blob: https://*.googleusercontent.com",
-      "media-src 'self' data: blob:",
+      "media-src 'self' data: blob: https://api.dictionaryapi.dev",
       "frame-src 'self' https://*.firebaseapp.com https://accounts.google.com",
       "connect-src 'self' https://generativelanguage.googleapis.com https://api.pwnedpasswords.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://*.firebaseio.com https://apis.google.com",
       "frame-ancestors 'none'",

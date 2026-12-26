@@ -1,10 +1,33 @@
 import { NextResponse } from "next/server";
 
+const rateMap = new Map<string, { count: number; resetAt: number }>();
+const RATE_LIMIT = 60;
+const WINDOW_MS = 60_000;
+
+function isRateLimited(ip: string): boolean {
+  const now = Date.now();
+  const entry = rateMap.get(ip);
+  if (!entry || now > entry.resetAt) {
+    rateMap.set(ip, { count: 1, resetAt: now + WINDOW_MS });
+    return false;
+  }
+  entry.count += 1;
+  return entry.count > RATE_LIMIT;
+}
+
 export async function GET(req: Request) {
+  const ip =
+    req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    req.headers.get("x-real-ip") ||
+    "unknown";
+  if (isRateLimited(ip)) {
+    return NextResponse.json({ error: "Too many requests" }, { status: 429 });
+  }
+
   const { searchParams } = new URL(req.url);
   const word = (searchParams.get("word") || "").trim().toLowerCase();
-  if (!word) {
-    return NextResponse.json({ error: "Missing word" }, { status: 400 });
+  if (!/^[a-zA-Z'-]{2,32}$/.test(word)) {
+    return NextResponse.json({ error: "Invalid word" }, { status: 400 });
   }
 
   const encoded = encodeURIComponent(word);
