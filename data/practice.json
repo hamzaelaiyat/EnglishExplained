@@ -3,7 +3,12 @@
     "id": "q-1",
     "unit": "Grammarway U1",
     "question": "The museum usually _______ (open) at 9:00.",
-    "options": ["opens", "is opening", "has opened", "opened"],
+    "options": [
+      "opens",
+      "is opening",
+      "has opened",
+      "opened"
+    ],
     "answer": 0,
     "explanation": "Present Simple expresses a regular timetable or routine."
   },
@@ -11,7 +16,12 @@
     "id": "q-2",
     "unit": "Grammarway U1",
     "question": "My cousins _______ (live) in this neighbourhood since 2021.",
-    "options": ["live", "are living", "have lived", "lived"],
+    "options": [
+      "live",
+      "are living",
+      "have lived",
+      "lived"
+    ],
     "answer": 2,
     "explanation": "'Since 2021' links a continuing state from the past to the present, so use Present Perfect."
   },
@@ -19,7 +29,12 @@
     "id": "q-3",
     "unit": "Grammarway U2",
     "question": "No sooner _______ the lights gone out than the audience began to shout.",
-    "options": ["did", "had", "have", "were"],
+    "options": [
+      "did",
+      "had",
+      "have",
+      "were"
+    ],
     "answer": 1,
     "explanation": "Inverted Past Perfect pattern: 'No sooner + had + subject + V3 + than'."
   },
@@ -27,7 +42,12 @@
     "id": "q-4",
     "unit": "Grammarway U2",
     "question": "I am used to _______ by hand, though typing still feels odd.",
-    "options": ["write", "wrote", "writing", "have written"],
+    "options": [
+      "write",
+      "wrote",
+      "writing",
+      "have written"
+    ],
     "answer": 2,
     "explanation": "In 'be used to', 'to' is a preposition, so follow it with a noun or -ing verb."
   },
@@ -35,7 +55,12 @@
     "id": "q-5",
     "unit": "Grammarway U3",
     "question": "By next May, they _______ English for five full years.",
-    "options": ["will study", "are studying", "will have been studying", "studied"],
+    "options": [
+      "will study",
+      "are studying",
+      "will have been studying",
+      "studied"
+    ],
     "answer": 2,
     "explanation": "'By next May' + 'for five years' highlights duration up to a future point."
   },
@@ -43,7 +68,12 @@
     "id": "q-6",
     "unit": "Grammarway U4",
     "question": "They stopped _______ a photo on the way up the hill.",
-    "options": ["taking", "to take", "take", "taken"],
+    "options": [
+      "taking",
+      "to take",
+      "take",
+      "taken"
+    ],
     "answer": 1,
     "explanation": "'Stop + to + infinitive' means pause one action in order to do another."
   },
@@ -51,7 +81,12 @@
     "id": "q-7",
     "unit": "Grammarway U5",
     "question": "It is optional to print the worksheet; you _______ print it.",
-    "options": ["mustn't", "needn't", "can't", "couldn't"],
+    "options": [
+      "mustn't",
+      "needn't",
+      "can't",
+      "couldn't"
+    ],
     "answer": 1,
     "explanation": "'Needn't' means not necessary (optional); 'mustn't' means forbidden."
   },
@@ -59,7 +94,12 @@
     "id": "q-8",
     "unit": "Grammarway U8",
     "question": "Had she _______ the warning, she would never have opened the attachment.",
-    "options": ["read", "reads", "reading", "to read"],
+    "options": [
+      "read",
+      "reads",
+      "reading",
+      "to read"
+    ],
     "answer": 0,
     "explanation": "Type 3 conditional inversion: 'Had + subject + past participle (read)'."
   },
@@ -67,7 +107,12 @@
     "id": "q-9",
     "unit": "Grammarway U15",
     "question": "Nobody sent the updated CV, _______?",
-    "options": ["didn't they", "did they", "did he", "hasn't they"],
+    "options": [
+      "didn't they",
+      "did they",
+      "did he",
+      "hasn't they"
+    ],
     "answer": 1,
     "explanation": "'Nobody' is negative in meaning and takes plural pronoun 'they' in the tag."
   },
@@ -75,8 +120,1183 @@
     "id": "q-10",
     "unit": "Ministry U3",
     "question": "Before reposting an alarming claim, _______ it with a second reliable source.",
-    "options": ["deceive", "exploit", "verify", "ruin"],
+    "options": [
+      "deceive",
+      "exploit",
+      "verify",
+      "ruin"
+    ],
     "answer": 2,
     "explanation": "'Verify' means check or confirm that information is true."
+  },
+  {
+    "id": "p-11",
+    "unit": "Unit 1",
+    "question": "The old castle's stone walls remained _____ despite centuries of harsh weather.",
+    "options": [
+      "intact",
+      "impractical",
+      "overpriced",
+      "spacious"
+    ],
+    "answer": 0,
+    "explanation": "'Intact' means whole and undamaged."
+  },
+  {
+    "id": "p-12",
+    "unit": "Unit 1",
+    "question": "They live on the _____ of Cairo, far from the noisy city centre.",
+    "options": [
+      "outskirts",
+      "luxuries",
+      "staircases",
+      "sockets"
+    ],
+    "answer": 0,
+    "explanation": "'Outskirts' refers to the outer edge of a town or city."
+  },
+  {
+    "id": "p-13",
+    "unit": "Unit 1",
+    "question": "Protecting our cultural _____ connects the past with future generations.",
+    "options": [
+      "heritage",
+      "depletion",
+      "power cut",
+      "glazing"
+    ],
+    "answer": 0,
+    "explanation": "'Heritage' means traditions, monuments, and values passed down."
+  },
+  {
+    "id": "p-14",
+    "unit": "Unit 1",
+    "question": "The museum usually _____ at 9:00 a.m. every day.",
+    "options": [
+      "opens",
+      "is opening",
+      "has opened",
+      "was opening"
+    ],
+    "answer": 0,
+    "explanation": "Use Present Simple for fixed timetables and schedules."
+  },
+  {
+    "id": "p-15",
+    "unit": "Unit 1",
+    "question": "Look! The workers _____ the main arch right now.",
+    "options": [
+      "are repairing",
+      "repair",
+      "repaired",
+      "have repaired"
+    ],
+    "answer": 0,
+    "explanation": "Use Present Continuous for actions happening at the moment of speaking."
+  },
+  {
+    "id": "p-16",
+    "unit": "Unit 2",
+    "question": "The old transmitter can _____ a signal across the entire valley.",
+    "options": [
+      "transmit",
+      "evict",
+      "resume",
+      "shrink"
+    ],
+    "answer": 0,
+    "explanation": "'Transmit' means to send out a signal or message."
+  },
+  {
+    "id": "p-17",
+    "unit": "Unit 2",
+    "question": "We may _____ batteries before the science experiment ends.",
+    "options": [
+      "run out of",
+      "come up with",
+      "clear the air",
+      "take for granted"
+    ],
+    "answer": 0,
+    "explanation": "'Run out of' means to use up all of a supply."
+  },
+  {
+    "id": "p-18",
+    "unit": "Unit 2",
+    "question": "While I _____ notes, the fire alarm suddenly rang.",
+    "options": [
+      "was taking",
+      "took",
+      "had taken",
+      "take"
+    ],
+    "answer": 0,
+    "explanation": "Use Past Continuous for a longer background action interrupted by Past Simple."
+  },
+  {
+    "id": "p-19",
+    "unit": "Unit 2",
+    "question": "No sooner _____ he finished his slide than the hall went dark.",
+    "options": [
+      "had",
+      "did",
+      "was",
+      "has"
+    ],
+    "answer": 0,
+    "explanation": "'No sooner' is inverted with 'had' + subject + past participle."
+  },
+  {
+    "id": "p-20",
+    "unit": "Unit 2",
+    "question": "I am used to _____ late before major exams.",
+    "options": [
+      "studying",
+      "study",
+      "studied",
+      "to study"
+    ],
+    "answer": 0,
+    "explanation": "'Be used to' is followed by a noun or -ing verb."
+  },
+  {
+    "id": "p-21",
+    "unit": "Unit 3",
+    "question": "Before reposting any claim online, _____ it with a reliable source.",
+    "options": [
+      "verify",
+      "exploit",
+      "betray",
+      "trick"
+    ],
+    "answer": 0,
+    "explanation": "'Verify' means to check or prove that something is true."
+  },
+  {
+    "id": "p-22",
+    "unit": "Unit 3",
+    "question": "A sudden demand for your password is a major _____.",
+    "options": [
+      "red flag",
+      "role model",
+      "crossroads",
+      "legacy"
+    ],
+    "answer": 0,
+    "explanation": "'Red flag' is an idiom for a warning sign of danger or dishonesty."
+  },
+  {
+    "id": "p-23",
+    "unit": "Unit 3",
+    "question": "If I _____ you, I would pause before replying to that message.",
+    "options": [
+      "were",
+      "am",
+      "will be",
+      "had been"
+    ],
+    "answer": 0,
+    "explanation": "Second conditional uses 'If + past simple (were)' for advice."
+  },
+  {
+    "id": "p-24",
+    "unit": "Unit 3",
+    "question": "Had she checked the link first, she _____ her password.",
+    "options": [
+      "would not have sent",
+      "will not send",
+      "did not send",
+      "would not send"
+    ],
+    "answer": 0,
+    "explanation": "Third conditional inversion uses 'Had + subject + V3, would have + V3'."
+  },
+  {
+    "id": "p-25",
+    "unit": "Unit 3",
+    "question": "Look at those dark clouds! It _____ pour soon.",
+    "options": [
+      "is going to",
+      "will",
+      "shall",
+      "would"
+    ],
+    "answer": 0,
+    "explanation": "Use 'be going to' for predictions based on present evidence."
+  },
+  {
+    "id": "p-26",
+    "unit": "Unit 4",
+    "question": "Green manufacturing helps _____ waste and conserve water.",
+    "options": [
+      "cut down on",
+      "run out of",
+      "go back on",
+      "put up with"
+    ],
+    "answer": 0,
+    "explanation": "'Cut down on' means to reduce the amount of something."
+  },
+  {
+    "id": "p-27",
+    "unit": "Unit 4",
+    "question": "_____ production protects natural resources for future generations.",
+    "options": [
+      "Sustainable",
+      "Suspicious",
+      "Stubborn",
+      "Accident-prone"
+    ],
+    "answer": 0,
+    "explanation": "'Sustainable' means able to continue without exhausting resources."
+  },
+  {
+    "id": "p-28",
+    "unit": "Unit 4",
+    "question": "I still remember _____ her at last year's science fair.",
+    "options": [
+      "meeting",
+      "to meet",
+      "met",
+      "meet"
+    ],
+    "answer": 0,
+    "explanation": "'Remember + -ing' refers to recalling a past memory."
+  },
+  {
+    "id": "p-29",
+    "unit": "Unit 4",
+    "question": "Don't forget _____ the organiser tonight before the deadline.",
+    "options": [
+      "to email",
+      "emailing",
+      "emailed",
+      "email"
+    ],
+    "answer": 0,
+    "explanation": "'Forget + to-infinitive' refers to a future task or duty."
+  },
+  {
+    "id": "p-30",
+    "unit": "Unit 4",
+    "question": "The instructions were _____ complicated for me to follow.",
+    "options": [
+      "too",
+      "enough",
+      "such",
+      "so"
+    ],
+    "answer": 0,
+    "explanation": "'Too + adjective + to-infinitive' expresses an excessive degree."
+  },
+  {
+    "id": "p-31",
+    "unit": "Unit 5",
+    "question": "Travelling across time zones can disturb your _____.",
+    "options": [
+      "biological clock",
+      "digital footprint",
+      "national identity",
+      "power cut"
+    ],
+    "answer": 0,
+    "explanation": "'Biological clock' is the body's natural timing system."
+  },
+  {
+    "id": "p-32",
+    "unit": "Unit 5",
+    "question": "Good sleep and nutrition support your _____.",
+    "options": [
+      "immune system",
+      "double glazing",
+      "red flag",
+      "crossroads"
+    ],
+    "answer": 0,
+    "explanation": "'Immune system' protects the body against disease."
+  },
+  {
+    "id": "p-33",
+    "unit": "Unit 5",
+    "question": "You _____ have bought extra tickets; entry was free, though you did.",
+    "options": [
+      "needn't",
+      "mustn't",
+      "didn't need to",
+      "can't"
+    ],
+    "answer": 0,
+    "explanation": "'Needn't have + V3' means an action was done unnecessarily."
+  },
+  {
+    "id": "p-34",
+    "unit": "Unit 5",
+    "question": "You _____ share your password with anyone; it is strictly forbidden.",
+    "options": [
+      "mustn't",
+      "don't have to",
+      "needn't",
+      "didn't need to"
+    ],
+    "answer": 0,
+    "explanation": "'Mustn't' expresses prohibition."
+  },
+  {
+    "id": "p-35",
+    "unit": "Unit 6",
+    "question": "_____ can reveal job opportunities that are never advertised.",
+    "options": [
+      "Networking",
+      "Depletion",
+      "Misinformation",
+      "Empathy"
+    ],
+    "answer": 0,
+    "explanation": "'Networking' means building professional relationships."
+  },
+  {
+    "id": "p-36",
+    "unit": "Unit 6",
+    "question": "Employers often check a candidate's _____ before an interview.",
+    "options": [
+      "digital footprint",
+      "biological clock",
+      "tree surgeon",
+      "power cut"
+    ],
+    "answer": 0,
+    "explanation": "'Digital footprint' is the data and impression a person leaves online."
+  },
+  {
+    "id": "p-37",
+    "unit": "Unit 6",
+    "question": "Could you tell me where the original photograph _____?",
+    "options": [
+      "is",
+      "is it",
+      "was it",
+      "are"
+    ],
+    "answer": 0,
+    "explanation": "Indirect questions keep normal statement word order (subject + verb)."
+  },
+  {
+    "id": "p-38",
+    "unit": "Unit 6",
+    "question": "Let's check the shared archive, _____?",
+    "options": [
+      "shall we",
+      "will you",
+      "aren't we",
+      "don't we"
+    ],
+    "answer": 0,
+    "explanation": "'Let's ...' takes the question tag 'shall we?'."
+  },
+  {
+    "id": "p-39",
+    "unit": "Unit 6",
+    "question": "I'm next on the interview list, _____?",
+    "options": [
+      "aren't I",
+      "am not I",
+      "isn't it",
+      "don't I"
+    ],
+    "answer": 0,
+    "explanation": "'I am ...' takes the standard tag 'aren't I?'."
+  },
+  {
+    "id": "p-40",
+    "unit": "Unit 6",
+    "question": "Nobody sent the updated CV, _____?",
+    "options": [
+      "did they",
+      "didn't they",
+      "did he",
+      "didn't he"
+    ],
+    "answer": 0,
+    "explanation": "'Nobody' is negative in meaning and takes a positive plural tag 'did they?'."
+  },
+  {
+    "id": "p-41",
+    "unit": "Unit 1",
+    "question": "The old castle's stone walls remained _____ despite centuries of harsh weather.",
+    "options": [
+      "intact",
+      "impractical",
+      "overpriced",
+      "spacious"
+    ],
+    "answer": 0,
+    "explanation": "'Intact' means whole and undamaged."
+  },
+  {
+    "id": "p-42",
+    "unit": "Unit 1",
+    "question": "They live on the _____ of Cairo, far from the noisy city centre.",
+    "options": [
+      "outskirts",
+      "luxuries",
+      "staircases",
+      "sockets"
+    ],
+    "answer": 0,
+    "explanation": "'Outskirts' refers to the outer edge of a town or city."
+  },
+  {
+    "id": "p-43",
+    "unit": "Unit 1",
+    "question": "Protecting our cultural _____ connects the past with future generations.",
+    "options": [
+      "heritage",
+      "depletion",
+      "power cut",
+      "glazing"
+    ],
+    "answer": 0,
+    "explanation": "'Heritage' means traditions, monuments, and values passed down."
+  },
+  {
+    "id": "p-44",
+    "unit": "Unit 1",
+    "question": "The museum usually _____ at 9:00 a.m. every day.",
+    "options": [
+      "opens",
+      "is opening",
+      "has opened",
+      "was opening"
+    ],
+    "answer": 0,
+    "explanation": "Use Present Simple for fixed timetables and schedules."
+  },
+  {
+    "id": "p-45",
+    "unit": "Unit 1",
+    "question": "Look! The workers _____ the main arch right now.",
+    "options": [
+      "are repairing",
+      "repair",
+      "repaired",
+      "have repaired"
+    ],
+    "answer": 0,
+    "explanation": "Use Present Continuous for actions happening at the moment of speaking."
+  },
+  {
+    "id": "p-46",
+    "unit": "Unit 2",
+    "question": "The old transmitter can _____ a signal across the entire valley.",
+    "options": [
+      "transmit",
+      "evict",
+      "resume",
+      "shrink"
+    ],
+    "answer": 0,
+    "explanation": "'Transmit' means to send out a signal or message."
+  },
+  {
+    "id": "p-47",
+    "unit": "Unit 2",
+    "question": "We may _____ batteries before the science experiment ends.",
+    "options": [
+      "run out of",
+      "come up with",
+      "clear the air",
+      "take for granted"
+    ],
+    "answer": 0,
+    "explanation": "'Run out of' means to use up all of a supply."
+  },
+  {
+    "id": "p-48",
+    "unit": "Unit 2",
+    "question": "While I _____ notes, the fire alarm suddenly rang.",
+    "options": [
+      "was taking",
+      "took",
+      "had taken",
+      "take"
+    ],
+    "answer": 0,
+    "explanation": "Use Past Continuous for a longer background action interrupted by Past Simple."
+  },
+  {
+    "id": "p-49",
+    "unit": "Unit 2",
+    "question": "No sooner _____ he finished his slide than the hall went dark.",
+    "options": [
+      "had",
+      "did",
+      "was",
+      "has"
+    ],
+    "answer": 0,
+    "explanation": "'No sooner' is inverted with 'had' + subject + past participle."
+  },
+  {
+    "id": "p-50",
+    "unit": "Unit 2",
+    "question": "I am used to _____ late before major exams.",
+    "options": [
+      "studying",
+      "study",
+      "studied",
+      "to study"
+    ],
+    "answer": 0,
+    "explanation": "'Be used to' is followed by a noun or -ing verb."
+  },
+  {
+    "id": "p-51",
+    "unit": "Unit 3",
+    "question": "Before reposting any claim online, _____ it with a reliable source.",
+    "options": [
+      "verify",
+      "exploit",
+      "betray",
+      "trick"
+    ],
+    "answer": 0,
+    "explanation": "'Verify' means to check or prove that something is true."
+  },
+  {
+    "id": "p-52",
+    "unit": "Unit 3",
+    "question": "A sudden demand for your password is a major _____.",
+    "options": [
+      "red flag",
+      "role model",
+      "crossroads",
+      "legacy"
+    ],
+    "answer": 0,
+    "explanation": "'Red flag' is an idiom for a warning sign of danger or dishonesty."
+  },
+  {
+    "id": "p-53",
+    "unit": "Unit 3",
+    "question": "If I _____ you, I would pause before replying to that message.",
+    "options": [
+      "were",
+      "am",
+      "will be",
+      "had been"
+    ],
+    "answer": 0,
+    "explanation": "Second conditional uses 'If + past simple (were)' for advice."
+  },
+  {
+    "id": "p-54",
+    "unit": "Unit 3",
+    "question": "Had she checked the link first, she _____ her password.",
+    "options": [
+      "would not have sent",
+      "will not send",
+      "did not send",
+      "would not send"
+    ],
+    "answer": 0,
+    "explanation": "Third conditional inversion uses 'Had + subject + V3, would have + V3'."
+  },
+  {
+    "id": "p-55",
+    "unit": "Unit 3",
+    "question": "Look at those dark clouds! It _____ pour soon.",
+    "options": [
+      "is going to",
+      "will",
+      "shall",
+      "would"
+    ],
+    "answer": 0,
+    "explanation": "Use 'be going to' for predictions based on present evidence."
+  },
+  {
+    "id": "p-56",
+    "unit": "Unit 4",
+    "question": "Green manufacturing helps _____ waste and conserve water.",
+    "options": [
+      "cut down on",
+      "run out of",
+      "go back on",
+      "put up with"
+    ],
+    "answer": 0,
+    "explanation": "'Cut down on' means to reduce the amount of something."
+  },
+  {
+    "id": "p-57",
+    "unit": "Unit 4",
+    "question": "_____ production protects natural resources for future generations.",
+    "options": [
+      "Sustainable",
+      "Suspicious",
+      "Stubborn",
+      "Accident-prone"
+    ],
+    "answer": 0,
+    "explanation": "'Sustainable' means able to continue without exhausting resources."
+  },
+  {
+    "id": "p-58",
+    "unit": "Unit 4",
+    "question": "I still remember _____ her at last year's science fair.",
+    "options": [
+      "meeting",
+      "to meet",
+      "met",
+      "meet"
+    ],
+    "answer": 0,
+    "explanation": "'Remember + -ing' refers to recalling a past memory."
+  },
+  {
+    "id": "p-59",
+    "unit": "Unit 4",
+    "question": "Don't forget _____ the organiser tonight before the deadline.",
+    "options": [
+      "to email",
+      "emailing",
+      "emailed",
+      "email"
+    ],
+    "answer": 0,
+    "explanation": "'Forget + to-infinitive' refers to a future task or duty."
+  },
+  {
+    "id": "p-60",
+    "unit": "Unit 4",
+    "question": "The instructions were _____ complicated for me to follow.",
+    "options": [
+      "too",
+      "enough",
+      "such",
+      "so"
+    ],
+    "answer": 0,
+    "explanation": "'Too + adjective + to-infinitive' expresses an excessive degree."
+  },
+  {
+    "id": "p-61",
+    "unit": "Unit 5",
+    "question": "Travelling across time zones can disturb your _____.",
+    "options": [
+      "biological clock",
+      "digital footprint",
+      "national identity",
+      "power cut"
+    ],
+    "answer": 0,
+    "explanation": "'Biological clock' is the body's natural timing system."
+  },
+  {
+    "id": "p-62",
+    "unit": "Unit 5",
+    "question": "Good sleep and nutrition support your _____.",
+    "options": [
+      "immune system",
+      "double glazing",
+      "red flag",
+      "crossroads"
+    ],
+    "answer": 0,
+    "explanation": "'Immune system' protects the body against disease."
+  },
+  {
+    "id": "p-63",
+    "unit": "Unit 5",
+    "question": "You _____ have bought extra tickets; entry was free, though you did.",
+    "options": [
+      "needn't",
+      "mustn't",
+      "didn't need to",
+      "can't"
+    ],
+    "answer": 0,
+    "explanation": "'Needn't have + V3' means an action was done unnecessarily."
+  },
+  {
+    "id": "p-64",
+    "unit": "Unit 5",
+    "question": "You _____ share your password with anyone; it is strictly forbidden.",
+    "options": [
+      "mustn't",
+      "don't have to",
+      "needn't",
+      "didn't need to"
+    ],
+    "answer": 0,
+    "explanation": "'Mustn't' expresses prohibition."
+  },
+  {
+    "id": "p-65",
+    "unit": "Unit 6",
+    "question": "_____ can reveal job opportunities that are never advertised.",
+    "options": [
+      "Networking",
+      "Depletion",
+      "Misinformation",
+      "Empathy"
+    ],
+    "answer": 0,
+    "explanation": "'Networking' means building professional relationships."
+  },
+  {
+    "id": "p-66",
+    "unit": "Unit 6",
+    "question": "Employers often check a candidate's _____ before an interview.",
+    "options": [
+      "digital footprint",
+      "biological clock",
+      "tree surgeon",
+      "power cut"
+    ],
+    "answer": 0,
+    "explanation": "'Digital footprint' is the data and impression a person leaves online."
+  },
+  {
+    "id": "p-67",
+    "unit": "Unit 6",
+    "question": "Could you tell me where the original photograph _____?",
+    "options": [
+      "is",
+      "is it",
+      "was it",
+      "are"
+    ],
+    "answer": 0,
+    "explanation": "Indirect questions keep normal statement word order (subject + verb)."
+  },
+  {
+    "id": "p-68",
+    "unit": "Unit 6",
+    "question": "Let's check the shared archive, _____?",
+    "options": [
+      "shall we",
+      "will you",
+      "aren't we",
+      "don't we"
+    ],
+    "answer": 0,
+    "explanation": "'Let's ...' takes the question tag 'shall we?'."
+  },
+  {
+    "id": "p-69",
+    "unit": "Unit 6",
+    "question": "I'm next on the interview list, _____?",
+    "options": [
+      "aren't I",
+      "am not I",
+      "isn't it",
+      "don't I"
+    ],
+    "answer": 0,
+    "explanation": "'I am ...' takes the standard tag 'aren't I?'."
+  },
+  {
+    "id": "p-70",
+    "unit": "Unit 6",
+    "question": "Nobody sent the updated CV, _____?",
+    "options": [
+      "did they",
+      "didn't they",
+      "did he",
+      "didn't he"
+    ],
+    "answer": 0,
+    "explanation": "'Nobody' is negative in meaning and takes a positive plural tag 'did they?'."
+  },
+  {
+    "id": "p-71",
+    "unit": "Unit 1",
+    "question": "The old castle's stone walls remained _____ despite centuries of harsh weather.",
+    "options": [
+      "intact",
+      "impractical",
+      "overpriced",
+      "spacious"
+    ],
+    "answer": 0,
+    "explanation": "'Intact' means whole and undamaged."
+  },
+  {
+    "id": "p-72",
+    "unit": "Unit 1",
+    "question": "They live on the _____ of Cairo, far from the noisy city centre.",
+    "options": [
+      "outskirts",
+      "luxuries",
+      "staircases",
+      "sockets"
+    ],
+    "answer": 0,
+    "explanation": "'Outskirts' refers to the outer edge of a town or city."
+  },
+  {
+    "id": "p-73",
+    "unit": "Unit 1",
+    "question": "Protecting our cultural _____ connects the past with future generations.",
+    "options": [
+      "heritage",
+      "depletion",
+      "power cut",
+      "glazing"
+    ],
+    "answer": 0,
+    "explanation": "'Heritage' means traditions, monuments, and values passed down."
+  },
+  {
+    "id": "p-74",
+    "unit": "Unit 1",
+    "question": "The museum usually _____ at 9:00 a.m. every day.",
+    "options": [
+      "opens",
+      "is opening",
+      "has opened",
+      "was opening"
+    ],
+    "answer": 0,
+    "explanation": "Use Present Simple for fixed timetables and schedules."
+  },
+  {
+    "id": "p-75",
+    "unit": "Unit 1",
+    "question": "Look! The workers _____ the main arch right now.",
+    "options": [
+      "are repairing",
+      "repair",
+      "repaired",
+      "have repaired"
+    ],
+    "answer": 0,
+    "explanation": "Use Present Continuous for actions happening at the moment of speaking."
+  },
+  {
+    "id": "p-76",
+    "unit": "Unit 2",
+    "question": "The old transmitter can _____ a signal across the entire valley.",
+    "options": [
+      "transmit",
+      "evict",
+      "resume",
+      "shrink"
+    ],
+    "answer": 0,
+    "explanation": "'Transmit' means to send out a signal or message."
+  },
+  {
+    "id": "p-77",
+    "unit": "Unit 2",
+    "question": "We may _____ batteries before the science experiment ends.",
+    "options": [
+      "run out of",
+      "come up with",
+      "clear the air",
+      "take for granted"
+    ],
+    "answer": 0,
+    "explanation": "'Run out of' means to use up all of a supply."
+  },
+  {
+    "id": "p-78",
+    "unit": "Unit 2",
+    "question": "While I _____ notes, the fire alarm suddenly rang.",
+    "options": [
+      "was taking",
+      "took",
+      "had taken",
+      "take"
+    ],
+    "answer": 0,
+    "explanation": "Use Past Continuous for a longer background action interrupted by Past Simple."
+  },
+  {
+    "id": "p-79",
+    "unit": "Unit 2",
+    "question": "No sooner _____ he finished his slide than the hall went dark.",
+    "options": [
+      "had",
+      "did",
+      "was",
+      "has"
+    ],
+    "answer": 0,
+    "explanation": "'No sooner' is inverted with 'had' + subject + past participle."
+  },
+  {
+    "id": "p-80",
+    "unit": "Unit 2",
+    "question": "I am used to _____ late before major exams.",
+    "options": [
+      "studying",
+      "study",
+      "studied",
+      "to study"
+    ],
+    "answer": 0,
+    "explanation": "'Be used to' is followed by a noun or -ing verb."
+  },
+  {
+    "id": "p-81",
+    "unit": "Unit 3",
+    "question": "Before reposting any claim online, _____ it with a reliable source.",
+    "options": [
+      "verify",
+      "exploit",
+      "betray",
+      "trick"
+    ],
+    "answer": 0,
+    "explanation": "'Verify' means to check or prove that something is true."
+  },
+  {
+    "id": "p-82",
+    "unit": "Unit 3",
+    "question": "A sudden demand for your password is a major _____.",
+    "options": [
+      "red flag",
+      "role model",
+      "crossroads",
+      "legacy"
+    ],
+    "answer": 0,
+    "explanation": "'Red flag' is an idiom for a warning sign of danger or dishonesty."
+  },
+  {
+    "id": "p-83",
+    "unit": "Unit 3",
+    "question": "If I _____ you, I would pause before replying to that message.",
+    "options": [
+      "were",
+      "am",
+      "will be",
+      "had been"
+    ],
+    "answer": 0,
+    "explanation": "Second conditional uses 'If + past simple (were)' for advice."
+  },
+  {
+    "id": "p-84",
+    "unit": "Unit 3",
+    "question": "Had she checked the link first, she _____ her password.",
+    "options": [
+      "would not have sent",
+      "will not send",
+      "did not send",
+      "would not send"
+    ],
+    "answer": 0,
+    "explanation": "Third conditional inversion uses 'Had + subject + V3, would have + V3'."
+  },
+  {
+    "id": "p-85",
+    "unit": "Unit 3",
+    "question": "Look at those dark clouds! It _____ pour soon.",
+    "options": [
+      "is going to",
+      "will",
+      "shall",
+      "would"
+    ],
+    "answer": 0,
+    "explanation": "Use 'be going to' for predictions based on present evidence."
+  },
+  {
+    "id": "p-86",
+    "unit": "Unit 4",
+    "question": "Green manufacturing helps _____ waste and conserve water.",
+    "options": [
+      "cut down on",
+      "run out of",
+      "go back on",
+      "put up with"
+    ],
+    "answer": 0,
+    "explanation": "'Cut down on' means to reduce the amount of something."
+  },
+  {
+    "id": "p-87",
+    "unit": "Unit 4",
+    "question": "_____ production protects natural resources for future generations.",
+    "options": [
+      "Sustainable",
+      "Suspicious",
+      "Stubborn",
+      "Accident-prone"
+    ],
+    "answer": 0,
+    "explanation": "'Sustainable' means able to continue without exhausting resources."
+  },
+  {
+    "id": "p-88",
+    "unit": "Unit 4",
+    "question": "I still remember _____ her at last year's science fair.",
+    "options": [
+      "meeting",
+      "to meet",
+      "met",
+      "meet"
+    ],
+    "answer": 0,
+    "explanation": "'Remember + -ing' refers to recalling a past memory."
+  },
+  {
+    "id": "p-89",
+    "unit": "Unit 4",
+    "question": "Don't forget _____ the organiser tonight before the deadline.",
+    "options": [
+      "to email",
+      "emailing",
+      "emailed",
+      "email"
+    ],
+    "answer": 0,
+    "explanation": "'Forget + to-infinitive' refers to a future task or duty."
+  },
+  {
+    "id": "p-90",
+    "unit": "Unit 4",
+    "question": "The instructions were _____ complicated for me to follow.",
+    "options": [
+      "too",
+      "enough",
+      "such",
+      "so"
+    ],
+    "answer": 0,
+    "explanation": "'Too + adjective + to-infinitive' expresses an excessive degree."
+  },
+  {
+    "id": "p-91",
+    "unit": "Unit 5",
+    "question": "Travelling across time zones can disturb your _____.",
+    "options": [
+      "biological clock",
+      "digital footprint",
+      "national identity",
+      "power cut"
+    ],
+    "answer": 0,
+    "explanation": "'Biological clock' is the body's natural timing system."
+  },
+  {
+    "id": "p-92",
+    "unit": "Unit 5",
+    "question": "Good sleep and nutrition support your _____.",
+    "options": [
+      "immune system",
+      "double glazing",
+      "red flag",
+      "crossroads"
+    ],
+    "answer": 0,
+    "explanation": "'Immune system' protects the body against disease."
+  },
+  {
+    "id": "p-93",
+    "unit": "Unit 5",
+    "question": "You _____ have bought extra tickets; entry was free, though you did.",
+    "options": [
+      "needn't",
+      "mustn't",
+      "didn't need to",
+      "can't"
+    ],
+    "answer": 0,
+    "explanation": "'Needn't have + V3' means an action was done unnecessarily."
+  },
+  {
+    "id": "p-94",
+    "unit": "Unit 5",
+    "question": "You _____ share your password with anyone; it is strictly forbidden.",
+    "options": [
+      "mustn't",
+      "don't have to",
+      "needn't",
+      "didn't need to"
+    ],
+    "answer": 0,
+    "explanation": "'Mustn't' expresses prohibition."
+  },
+  {
+    "id": "p-95",
+    "unit": "Unit 6",
+    "question": "_____ can reveal job opportunities that are never advertised.",
+    "options": [
+      "Networking",
+      "Depletion",
+      "Misinformation",
+      "Empathy"
+    ],
+    "answer": 0,
+    "explanation": "'Networking' means building professional relationships."
+  },
+  {
+    "id": "p-96",
+    "unit": "Unit 6",
+    "question": "Employers often check a candidate's _____ before an interview.",
+    "options": [
+      "digital footprint",
+      "biological clock",
+      "tree surgeon",
+      "power cut"
+    ],
+    "answer": 0,
+    "explanation": "'Digital footprint' is the data and impression a person leaves online."
+  },
+  {
+    "id": "p-97",
+    "unit": "Unit 6",
+    "question": "Could you tell me where the original photograph _____?",
+    "options": [
+      "is",
+      "is it",
+      "was it",
+      "are"
+    ],
+    "answer": 0,
+    "explanation": "Indirect questions keep normal statement word order (subject + verb)."
+  },
+  {
+    "id": "p-98",
+    "unit": "Unit 6",
+    "question": "Let's check the shared archive, _____?",
+    "options": [
+      "shall we",
+      "will you",
+      "aren't we",
+      "don't we"
+    ],
+    "answer": 0,
+    "explanation": "'Let's ...' takes the question tag 'shall we?'."
+  },
+  {
+    "id": "p-99",
+    "unit": "Unit 6",
+    "question": "I'm next on the interview list, _____?",
+    "options": [
+      "aren't I",
+      "am not I",
+      "isn't it",
+      "don't I"
+    ],
+    "answer": 0,
+    "explanation": "'I am ...' takes the standard tag 'aren't I?'."
+  },
+  {
+    "id": "p-100",
+    "unit": "Unit 6",
+    "question": "Nobody sent the updated CV, _____?",
+    "options": [
+      "did they",
+      "didn't they",
+      "did he",
+      "didn't he"
+    ],
+    "answer": 0,
+    "explanation": "'Nobody' is negative in meaning and takes a positive plural tag 'did they?'."
   }
 ]

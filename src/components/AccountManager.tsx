@@ -135,7 +135,14 @@ export function AccountManager() {
       setter(dataUrl);
       try {
         window.localStorage.setItem(key, dataUrl);
-        setStatusMsg(`${label} saved.`);
+        if (user) {
+          const services = getFirebaseServices();
+          if (services) {
+            const field = key === "tee_profile_avatar_v1" ? "avatarUrl" : "profileBannerUrl";
+            void setDoc(doc(services.db, "users", user.uid), { [field]: dataUrl }, { merge: true });
+          }
+        }
+        setStatusMsg(`${label} saved${user ? " to Firebase" : ""}.`);
       } catch {}
     };
     reader.readAsDataURL(file);

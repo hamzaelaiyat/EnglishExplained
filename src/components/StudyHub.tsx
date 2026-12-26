@@ -104,37 +104,39 @@ export function StudyHub({
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
-    ctx.fillStyle = "#faf9f6";
+    ctx.fillStyle = "#faf8f5";
     ctx.fillRect(0, 0, 1080, 540);
-    ctx.strokeStyle = "#c7d2fe";
-    ctx.lineWidth = 4;
-    ctx.strokeRect(28, 28, 1024, 484);
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(36, 36, 1008, 468);
+    ctx.strokeStyle = "#e6e1da";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(36, 36, 1008, 468);
 
-    ctx.fillStyle = "#4f46e5";
-    ctx.font = "bold 20px system-ui, sans-serif";
-    ctx.fillText("THE ENGLISH, EXPLAINED · STUDY PROGRESS", 72, 92);
+    ctx.fillStyle = "#5b4bdb";
+    ctx.font = "bold 16px system-ui, sans-serif";
+    ctx.fillText("THE ENGLISH, EXPLAINED · STUDY PROGRESS", 76, 94);
 
-    ctx.fillStyle = "#0f172a";
-    ctx.font = "bold 42px Georgia, serif";
-    ctx.fillText(displayName || "Student", 72, 152);
+    ctx.fillStyle = "#1c1917";
+    ctx.font = "italic 44px Georgia, serif";
+    ctx.fillText(displayName || "Student", 76, 156);
 
-    ctx.fillStyle = "#059669";
-    ctx.font = "bold 64px system-ui, sans-serif";
-    ctx.fillText(`${learnedCount}`, 72, 270);
-    ctx.fillStyle = "#475569";
-    ctx.font = "22px system-ui, sans-serif";
-    ctx.fillText("Learned Words", 72, 308);
+    ctx.fillStyle = "#4d7c6f";
+    ctx.font = "bold 64px Georgia, serif";
+    ctx.fillText(`${learnedCount}`, 76, 272);
+    ctx.fillStyle = "#57534e";
+    ctx.font = "20px system-ui, sans-serif";
+    ctx.fillText("Learned Words", 76, 308);
 
-    ctx.fillStyle = "#e11d48";
-    ctx.font = "bold 64px system-ui, sans-serif";
-    ctx.fillText(`${weakCount}`, 360, 270);
-    ctx.fillStyle = "#475569";
-    ctx.font = "22px system-ui, sans-serif";
+    ctx.fillStyle = "#be5b67";
+    ctx.font = "bold 64px Georgia, serif";
+    ctx.fillText(`${weakCount}`, 360, 272);
+    ctx.fillStyle = "#57534e";
+    ctx.font = "20px system-ui, sans-serif";
     ctx.fillText("Weak Words", 360, 308);
 
-    ctx.fillStyle = "#64748b";
-    ctx.font = "18px system-ui, sans-serif";
-    ctx.fillText(`the-english-explained.vercel.app · ${new Date().toLocaleDateString()}`, 72, 456);
+    ctx.fillStyle = "#78716c";
+    ctx.font = "16px system-ui, sans-serif";
+    ctx.fillText(`the-english-explained.vercel.app · ${new Date().toLocaleDateString()}`, 76, 454);
 
     const a = document.createElement("a");
     a.href = canvas.toDataURL("image/png");
@@ -180,37 +182,39 @@ export function StudyHub({
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
-    ctx.fillStyle = "#faf9f6";
+    ctx.fillStyle = "#faf8f5";
     ctx.fillRect(0, 0, 1080, 540);
-    ctx.strokeStyle = "#c7d2fe";
-    ctx.lineWidth = 4;
-    ctx.strokeRect(28, 28, 1024, 484);
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(36, 36, 1008, 468);
+    ctx.strokeStyle = "#e6e1da";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(36, 36, 1008, 468);
 
-    ctx.fillStyle = "#4f46e5";
-    ctx.font = "bold 20px system-ui, sans-serif";
-    ctx.fillText("THE ENGLISH, EXPLAINED · STUDY PROGRESS", 72, 92);
+    ctx.fillStyle = "#5b4bdb";
+    ctx.font = "bold 16px system-ui, sans-serif";
+    ctx.fillText("THE ENGLISH, EXPLAINED · STUDY PROGRESS", 76, 94);
 
-    ctx.fillStyle = "#0f172a";
-    ctx.font = "bold 42px Georgia, serif";
-    ctx.fillText(displayName || "Student", 72, 152);
+    ctx.fillStyle = "#1c1917";
+    ctx.font = "italic 44px Georgia, serif";
+    ctx.fillText(displayName || "Student", 76, 156);
 
-    ctx.fillStyle = "#059669";
-    ctx.font = "bold 64px system-ui, sans-serif";
-    ctx.fillText(`${learnedCount}`, 72, 270);
-    ctx.fillStyle = "#475569";
-    ctx.font = "22px system-ui, sans-serif";
-    ctx.fillText("Learned Words", 72, 308);
+    ctx.fillStyle = "#4d7c6f";
+    ctx.font = "bold 64px Georgia, serif";
+    ctx.fillText(`${learnedCount}`, 76, 272);
+    ctx.fillStyle = "#57534e";
+    ctx.font = "20px system-ui, sans-serif";
+    ctx.fillText("Learned Words", 76, 308);
 
-    ctx.fillStyle = "#e11d48";
-    ctx.font = "bold 64px system-ui, sans-serif";
-    ctx.fillText(`${weakCount}`, 360, 270);
-    ctx.fillStyle = "#475569";
-    ctx.font = "22px system-ui, sans-serif";
+    ctx.fillStyle = "#be5b67";
+    ctx.font = "bold 64px Georgia, serif";
+    ctx.fillText(`${weakCount}`, 360, 272);
+    ctx.fillStyle = "#57534e";
+    ctx.font = "20px system-ui, sans-serif";
     ctx.fillText("Weak Words", 360, 308);
 
-    ctx.fillStyle = "#64748b";
-    ctx.font = "18px system-ui, sans-serif";
-    ctx.fillText(`the-english-explained.vercel.app · ${new Date().toLocaleDateString()}`, 72, 456);
+    ctx.fillStyle = "#78716c";
+    ctx.font = "16px system-ui, sans-serif";
+    ctx.fillText(`the-english-explained.vercel.app · ${new Date().toLocaleDateString()}`, 76, 454);
 
     const a = document.createElement("a");
     a.href = canvas.toDataURL("image/png");
