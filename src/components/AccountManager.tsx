@@ -108,6 +108,38 @@ export function AccountManager() {
   const [pwnedStatus, setPwnedStatus] = useState<"idle" | "checking" | "safe" | "breached">("idle");
   const [slots, setSlots] = useState<string[]>(Array(10).fill(""));
   const [stats, setStats] = useState({ learned: 0, weak: 0, saved: 0 });
+  const [avatarUrl, setAvatarUrl] = useState("");
+  const [profileBannerUrl, setProfileBannerUrl] = useState("");
+
+  useEffect(() => {
+    try {
+      const a = window.localStorage.getItem("tee_profile_avatar_v1");
+      if (a) setAvatarUrl(a);
+      const b = window.localStorage.getItem("tee_profile_banner_v1");
+      if (b) setProfileBannerUrl(b);
+    } catch {}
+  }, []);
+
+  function handleProfileImage(
+    e: React.ChangeEvent<HTMLInputElement>,
+    key: "tee_profile_avatar_v1" | "tee_profile_banner_v1",
+    setter: (v: string) => void,
+    label: string
+  ) {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const dataUrl = typeof reader.result === "string" ? reader.result : "";
+      if (!dataUrl) return;
+      setter(dataUrl);
+      try {
+        window.localStorage.setItem(key, dataUrl);
+        setStatusMsg(`${label} saved.`);
+      } catch {}
+    };
+    reader.readAsDataURL(file);
+  }
   const [showcaseIdx, setShowcaseIdx] = useState(0);
   const firebaseReady = isFirebaseConfigured();
 
@@ -874,24 +906,91 @@ export function AccountManager() {
                 </div>
               </label>
 
-              <div className="space-y-4 rounded-2xl border border-[var(--hairline)] bg-[var(--surface-bg)] p-5">
-                <div className="flex items-center gap-3">
-                  <UserCircleIcon className="h-10 w-10 text-[var(--accent)]" />
-                  <div>
-                    <p className="m-0 text-sm font-semibold text-[var(--ink)]">
-                      {prefs.displayName || user.displayName || "Student"}
-                    </p>
-                    <p className="m-0 text-xs text-[var(--ink-faint)]">{user.email}</p>
+              <div className="overflow-hidden rounded-2xl border border-[var(--hairline)] bg-[var(--surface-bg)]">
+                {profileBannerUrl && (
+                  <img
+                    src={profileBannerUrl}
+                    alt="Profile banner"
+                    className="h-32 w-full object-cover"
+                  />
+                )}
+                <div className="space-y-4 p-5">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <div className="flex items-center gap-3">
+                      {avatarUrl ? (
+                        <img
+                          src={avatarUrl}
+                          alt="Profile avatar"
+                          className="h-12 w-12 rounded-full border border-[var(--hairline)] object-cover"
+                        />
+                      ) : (
+                        <UserCircleIcon className="h-12 w-12 text-[var(--accent)]" />
+                      )}
+                      <div>
+                        <p className="m-0 text-sm font-semibold text-[var(--ink)]">
+                          {prefs.displayName || user.displayName || "Student"}
+                        </p>
+                        <p className="m-0 text-xs text-[var(--ink-faint)]">{user.email}</p>
+                      </div>
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-2">
+                      <label className="cursor-pointer rounded-full border border-[var(--hairline)] bg-[var(--card-bg)] px-3 py-1.5 text-xs font-medium text-[var(--ink)] hover:border-[var(--accent-border)]">
+                        {avatarUrl ? "Change Avatar" : "Add Avatar"}
+                        <input
+                          type="file"
+                          accept="image/*"
+                          onChange={(e) =>
+                            handleProfileImage(e, "tee_profile_avatar_v1", setAvatarUrl, "Avatar")
+                          }
+                          className="hidden"
+                        />
+                      </label>
+                      <label className="cursor-pointer rounded-full border border-[var(--hairline)] bg-[var(--card-bg)] px-3 py-1.5 text-xs font-medium text-[var(--ink)] hover:border-[var(--accent-border)]">
+                        {profileBannerUrl ? "Change Banner" : "Add Banner"}
+                        <input
+                          type="file"
+                          accept="image/*"
+                          onChange={(e) =>
+                            handleProfileImage(
+                              e,
+                              "tee_profile_banner_v1",
+                              setProfileBannerUrl,
+                              "Banner"
+                            )
+                          }
+                          className="hidden"
+                        />
+                      </label>
+                      {(avatarUrl || profileBannerUrl) && (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setAvatarUrl("");
+                            setProfileBannerUrl("");
+                            try {
+                              window.localStorage.removeItem("tee_profile_avatar_v1");
+                              window.localStorage.removeItem("tee_profile_banner_v1");
+                              setStatusMsg("Profile images removed.");
+                            } catch {}
+                          }}
+                          className="cursor-pointer rounded-full border border-[var(--hairline)] bg-[var(--card-bg)] px-3 py-1.5 text-xs font-medium text-[var(--rose)] hover:bg-[var(--rose-soft)]"
+                        >
+                          Reset
+                        </button>
+                      )}
+                    </div>
                   </div>
+
+                  <button
+                    type="button"
+                    onClick={handleSignOut}
+                    className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-[var(--hairline)] bg-[var(--card-bg)] px-4 py-2 text-xs font-medium text-[var(--ink)] hover:opacity-80"
+                  >
+                    <ArrowRightStartOnRectangleIcon className="h-4 w-4" />
+                    <span>Sign out</span>
+                  </button>
                 </div>
-                <button
-                  type="button"
-                  onClick={handleSignOut}
-                  className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-[var(--hairline)] bg-[var(--card-bg)] px-4 py-2 text-xs font-medium text-[var(--ink)] hover:opacity-80"
-                >
-                  <ArrowRightStartOnRectangleIcon className="h-4 w-4" />
-                  <span>Sign out</span>
-                </button>
               </div>
             </div>
           )}
