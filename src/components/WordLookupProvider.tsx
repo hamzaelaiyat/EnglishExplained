@@ -71,27 +71,30 @@ export function WordLookupProvider({ children }: { children: ReactNode }) {
   pinnedRef.current = pinned;
 
   useEffect(() => {
-    const onMouseMove = (e: MouseEvent) => {
-      if (modalWord || pinnedRef.current) return;
+    const onMouseUp = (e: MouseEvent) => {
+      if (modalWord) return;
       const target = e.target as HTMLElement | null;
       if (target?.closest("[data-lookup-pill]")) return;
+      if (target?.closest("h1, h2, h3, h4, h5, h6, header, nav, button, a, input, textarea, [data-no-lookup]") && !target?.closest("[data-allow-lookup='true']")) {
+        return;
+      }
 
-      const word = extractWordAtPoint(e.clientX, e.clientY);
-      if (word) {
-        if (hideTimer.current) window.clearTimeout(hideTimer.current);
-        setHoverBox({ word, x: e.clientX, y: e.clientY });
-      } else {
-        if (hideTimer.current) window.clearTimeout(hideTimer.current);
-        hideTimer.current = window.setTimeout(() => {
-          setHoverBox(null);
-          setProgress(0);
-        }, 180);
+      const sel = window.getSelection();
+      const raw = sel && !sel.isCollapsed ? sel.toString().trim().replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, "") : "";
+      if (raw && !raw.includes(" ") && raw.length >= 2 && raw.length <= 32) {
+        const range = sel!.getRangeAt(0);
+        const rect = range.getBoundingClientRect();
+        setPinned(false);
+        setHoverBox({ word: raw.toLowerCase(), x: rect.left, y: rect.top });
+      } else if (!pinnedRef.current) {
+        setHoverBox(null);
+        setProgress(0);
       }
     };
 
-    window.addEventListener("mousemove", onMouseMove, { passive: true });
+    window.addEventListener("mouseup", onMouseUp);
     return () => {
-      window.removeEventListener("mousemove", onMouseMove);
+      window.removeEventListener("mouseup", onMouseUp);
       if (hideTimer.current) window.clearTimeout(hideTimer.current);
     };
   }, [modalWord]);
